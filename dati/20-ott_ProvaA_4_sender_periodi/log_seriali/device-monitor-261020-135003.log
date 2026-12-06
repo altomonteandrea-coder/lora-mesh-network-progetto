@@ -1,0 +1,1717 @@
+13:50:06.002 > Error in sending! Cause: unable to deliver
+13:50:06.166 > TX,4724604,1061,1,-1,0,F,5,3,4142,42,-99,9
+13:50:06.245 > 
+13:50:06.246 > SIM -> [{"2":[24.9,54.0],"route":0}]
+13:50:06.246 > No route found to node 1 from node 2
+13:50:06.250 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:50:07.375 > TX,4725815,1062,0,0,0,S,0,1,458,42,-98,8
+13:50:07.693 > 
+13:50:07.693 > SIM -> [{"2":[24.5,54.7],"route":1}]
+13:50:10.057 > TX,4728509,1063,1,-1,0,S,0,1,1910,42,-87,10
+13:50:10.137 > Updating routing table...
+13:50:10.137 > Found route to node 1 via next hop 1
+13:50:10.155 > Checkpoint - route is null for node: 2
+13:50:10.155 > Found route to node 3 via next hop 3
+13:50:10.158 > 
+13:50:10.158 > SIM -> [{"2":[24.6,54.9],"route":1}]
+13:50:12.046 > TX,4730489,1064,1,-1,0,S,0,1,1428,42,-98,9
+13:50:12.125 > 
+13:50:12.125 > SIM -> [{"2":[24.7,54.9],"route":1}]
+13:50:13.144 > TX,4731594,1065,1,-1,0,S,0,1,573,42,-98,9
+13:50:13.224 > 
+13:50:13.224 > SIM -> [{"2":[24.8,54.7],"route":1}]
+13:50:14.423 > TX,4732872,1066,1,-1,0,S,0,0,744,42,-90,9
+13:50:14.503 > 
+13:50:14.503 > SIM -> [{"2":[24.9,54.2],"route":1}]
+13:50:15.502 > TX,4733944,1067,1,-1,0,S,0,1,531,42,-101,9
+13:50:15.659 > 
+13:50:15.659 > SIM -> [{"2":[25.1,54.6],"route":1}]
+13:50:16.692 > TX,4735131,1068,1,-1,0,S,0,1,578,42,-99,7
+13:50:17.225 > 
+13:50:17.227 > SIM -> [{"2":[25.3,54.3],"route":1}]
+13:50:17.821 > TX,4736262,1069,1,-1,0,S,0,0,142,42,-98,8
+13:50:18.442 > Updating routing table...
+13:50:18.443 > Found route to node 1 via next hop 1
+13:50:18.447 > Checkpoint - route is null for node: 2
+13:50:18.448 > Found route to node 3 via next hop 3
+13:50:18.606 > 
+13:50:18.606 > SIM -> [{"2":[25.5,54.2],"route":1}]
+13:50:20.911 > Error in sending! Cause: unable to deliver
+13:50:21.073 > TX,4739510,1070,1,-1,0,F,5,3,2189,42,-99,7
+13:50:21.151 > 
+13:50:21.152 > SIM -> [{"2":[25.5,53.9],"route":0}]
+13:50:21.152 > No route found to node 1 from node 2
+13:50:21.157 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:50:23.128 > TX,4741570,1071,0,0,0,S,0,2,1299,42,-87,10
+13:50:23.209 > 
+13:50:23.209 > SIM -> [{"2":[25.2,54.2],"route":1}]
+13:50:25.358 > TX,4743798,1072,1,-1,0,S,0,3,1687,42,-97,8
+13:50:25.435 > 
+13:50:25.435 > SIM -> [{"2":[25.2,54.4],"route":1}]
+13:50:27.226 > TX,4745667,1073,1,-1,0,S,0,3,1328,42,-99,8
+13:50:27.307 > 
+13:50:27.307 > SIM -> [{"2":[25.5,54.3],"route":1}]
+13:50:29.129 > TX,4747569,1074,1,-1,0,S,0,3,1361,42,-99,7
+13:50:29.203 > 
+13:50:29.209 > SIM -> [{"2":[25.8,54.3],"route":1}]
+13:50:30.252 > TX,4748690,1075,1,-1,0,S,0,1,589,42,-99,8
+13:50:30.330 > Updating routing table...
+13:50:30.331 > Found route to node 1 via next hop 1
+13:50:30.337 > Checkpoint - route is null for node: 2
+13:50:30.337 > Found route to node 3 via next hop 3
+13:50:30.342 > 
+13:50:30.342 > SIM -> [{"2":[25.6,54.0],"route":1}]
+13:50:31.426 > TX,4749864,1076,1,-1,0,S,0,1,631,42,-97,9
+13:50:31.503 > 
+13:50:31.503 > SIM -> [{"2":[25.6,53.8],"route":1}]
+13:50:32.463 > TX,4750901,1077,1,-1,0,S,0,1,504,42,-97,9
+13:50:32.537 > 
+13:50:32.537 > SIM -> [{"2":[25.9,53.4],"route":1}]
+13:50:33.509 > TX,4751948,1078,1,-1,0,S,0,1,514,42,-96,8
+13:50:33.946 > 
+13:50:33.947 > SIM -> [{"2":[26.0,53.8],"route":1}]
+13:50:34.544 > TX,4752982,1079,1,-1,0,S,0,0,143,42,-96,9
+13:50:35.536 > 
+13:50:35.536 > SIM -> [{"2":[25.9,53.3],"route":1}]
+13:50:36.134 > TX,4754574,1080,1,-1,0,S,0,0,142,42,-97,9
+13:50:36.921 > 
+13:50:36.921 > SIM -> [{"2":[25.7,53.3],"route":1}]
+13:50:38.967 > TX,4757409,1081,1,-1,0,S,0,2,1587,42,-97,9
+13:50:39.049 > 
+13:50:39.049 > SIM -> [{"2":[25.9,52.8],"route":1}]
+13:50:40.920 > TX,4759358,1082,1,-1,0,S,0,2,1408,42,-96,9
+13:50:40.985 > 
+13:50:40.999 > SIM -> [{"2":[26.0,53.3],"route":1}]
+13:50:42.988 > TX,4761425,1083,1,-1,0,S,0,2,1526,42,-98,9
+13:50:43.064 > Updating routing table...
+13:50:43.064 > Found route to node 1 via next hop 1
+13:50:43.064 > Checkpoint - route is null for node: 2
+13:50:43.064 > Found route to node 3 via next hop 3
+13:50:43.077 > 
+13:50:43.077 > SIM -> [{"2":[25.8,53.1],"route":1}]
+13:50:44.125 > TX,4762563,1084,1,-1,0,S,0,1,594,42,-97,8
+13:50:44.664 > 
+13:50:44.664 > SIM -> [{"2":[26.0,52.9],"route":1}]
+13:50:45.265 > TX,4763703,1085,1,-1,0,S,0,0,142,42,-97,8
+13:50:46.196 > 
+13:50:46.196 > SIM -> [{"2":[25.7,53.1],"route":1}]
+13:50:47.819 > TX,4766262,1086,1,-1,0,S,0,3,1163,42,-98,9
+13:50:47.900 > 
+13:50:47.900 > SIM -> [{"2":[25.9,53.6],"route":1}]
+13:50:48.499 > TX,4766937,1087,1,-1,0,S,0,0,142,42,-96,8
+13:50:49.225 > 
+13:50:49.226 > SIM -> [{"2":[25.8,54.0],"route":1}]
+13:50:51.161 > TX,4769604,1088,1,-1,0,S,0,1,1477,42,-98,9
+13:50:51.243 > 
+13:50:51.245 > SIM -> [{"2":[25.9,53.7],"route":1}]
+13:50:53.203 > TX,4771644,1089,1,-1,0,S,0,2,1499,42,-98,8
+13:50:53.283 > Updating routing table...
+13:50:53.283 > Found route to node 1 via next hop 1
+13:50:53.283 > Checkpoint - route is null for node: 2
+13:50:53.293 > Found route to node 3 via next hop 3
+13:50:53.297 > 
+13:50:53.297 > SIM -> [{"2":[26.0,54.2],"route":1}]
+13:50:55.364 > Error in sending! Cause: unable to deliver
+13:50:55.533 > TX,4773972,1090,1,-1,0,F,5,3,1960,42,-42,9
+13:50:55.613 > 
+13:50:55.613 > SIM -> [{"2":[26.1,54.4],"route":0}]
+13:50:55.613 > No route found to node 1 from node 2
+13:50:55.620 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:50:59.661 > TX,4778104,1091,0,2,0,N,0,0,0,29,0,0
+13:50:59.741 > 
+13:50:59.741 > SIM -> [{"2":[26.3,54.7],"route":0}]
+13:50:59.741 > No route found to node 1 from node 2
+13:50:59.741 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:51:00.869 > TX,4779310,1092,0,0,0,S,0,1,454,42,-97,8
+13:51:01.430 > 
+13:51:01.430 > SIM -> [{"2":[26.3,54.2],"route":1}]
+13:51:02.747 > TX,4781183,1093,1,-1,0,S,0,1,860,42,-87,8
+13:51:03.097 > 
+13:51:03.097 > SIM -> [{"2":[26.3,54.4],"route":1}]
+13:51:03.699 > TX,4782141,1094,1,-1,0,S,0,0,142,42,-99,8
+13:51:04.005 > Updating routing table...
+13:51:04.005 > Found route to node 1 via next hop 1
+13:51:04.005 > Checkpoint - route is null for node: 2
+13:51:04.021 > Found route to node 3 via next hop 3
+13:51:04.430 > 
+13:51:04.430 > SIM -> [{"2":[26.6,54.1],"route":1}]
+13:51:05.044 > TX,4783481,1095,1,-1,0,S,0,0,143,42,-100,8
+13:51:05.814 > 
+13:51:05.827 > SIM -> [{"2":[26.5,53.8],"route":1}]
+13:51:06.421 > TX,4784858,1096,1,-1,0,S,0,0,142,42,-99,9
+13:51:07.317 > 
+13:51:07.317 > SIM -> [{"2":[26.5,53.3],"route":1}]
+13:51:07.913 > TX,4786351,1097,1,-1,0,S,0,0,142,42,-98,9
+13:51:08.899 > 
+13:51:08.901 > SIM -> [{"2":[26.6,53.0],"route":1}]
+13:51:09.493 > TX,4787935,1098,1,-1,0,S,0,0,142,42,-98,8
+13:51:10.471 > 
+13:51:10.471 > SIM -> [{"2":[26.9,53.3],"route":1}]
+13:51:11.077 > TX,4789518,1099,1,-1,0,S,0,0,142,42,-99,9
+13:51:11.842 > 
+13:51:11.854 > SIM -> [{"2":[26.8,53.3],"route":1}]
+13:51:12.448 > TX,4790886,1100,1,-1,0,S,0,0,142,42,-99,9
+13:51:13.167 > 
+13:51:13.167 > SIM -> [{"2":[26.9,53.1],"route":1}]
+13:51:13.766 > TX,4792212,1101,1,-1,0,S,0,0,142,42,-98,8
+13:51:14.720 > 
+13:51:14.720 > SIM -> [{"2":[26.6,52.6],"route":1}]
+13:51:15.328 > TX,4793764,1102,1,-1,0,S,0,0,142,42,-96,7
+13:51:16.153 > 
+13:51:16.153 > SIM -> [{"2":[26.4,52.3],"route":1}]
+13:51:16.755 > TX,4795191,1103,1,-1,0,S,0,0,142,42,-97,9
+13:51:16.910 > Updating routing table...
+13:51:16.911 > Found route to node 1 via next hop 1
+13:51:16.916 > Checkpoint - route is null for node: 2
+13:51:16.917 > Found route to node 3 via next hop 3
+13:51:17.690 > 
+13:51:17.690 > SIM -> [{"2":[26.6,52.7],"route":1}]
+13:51:18.292 > TX,4796730,1104,1,-1,0,S,0,0,143,42,-96,9
+13:51:19.355 > 
+13:51:19.355 > SIM -> [{"2":[26.3,52.9],"route":1}]
+13:51:19.953 > TX,4798400,1105,1,-1,0,S,0,0,142,42,-95,9
+13:51:20.957 > 
+13:51:20.957 > SIM -> [{"2":[26.0,52.9],"route":1}]
+13:51:21.563 > TX,4800005,1106,1,-1,0,S,0,0,142,42,-103,9
+13:51:22.589 > 
+13:51:22.589 > SIM -> [{"2":[26.0,52.5],"route":1}]
+13:51:23.190 > TX,4801626,1107,1,-1,0,S,0,0,142,42,-99,9
+13:51:24.267 > 
+13:51:24.267 > SIM -> [{"2":[26.1,52.9],"route":1}]
+13:51:27.251 > TX,4805689,1108,1,-1,0,S,0,3,2522,42,-86,8
+13:51:27.331 > 
+13:51:27.331 > SIM -> [{"2":[25.9,53.3],"route":1}]
+13:51:29.367 > Error in sending! Cause: unable to deliver
+13:51:29.530 > TX,4807967,1109,1,-1,0,F,5,3,1923,42,-40,9
+13:51:29.610 > Updating routing table...
+13:51:29.611 > Checkpoint - route is null for node: 1
+13:51:29.617 > Checkpoint - route is null for node: 2
+13:51:29.617 > Found route to node 3 via next hop 3
+13:51:29.618 > 
+13:51:29.618 > SIM -> [{"2":[25.7,52.9],"route":0}]
+13:51:29.618 > No route found to node 1 from node 2
+13:51:29.628 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:51:31.153 > TX,4809588,1110,0,0,0,S,0,1,590,42,-83,10
+13:51:31.230 > 
+13:51:31.232 > SIM -> [{"2":[25.3,52.9],"route":1}]
+13:51:32.242 > TX,4810678,1111,1,-1,0,S,0,1,557,42,-93,9
+13:51:32.318 > 
+13:51:32.318 > SIM -> [{"2":[25.0,52.6],"route":1}]
+13:51:34.097 > TX,4812533,1112,1,-1,0,S,0,1,1313,42,-83,9
+13:51:34.173 > 
+13:51:34.173 > SIM -> [{"2":[24.8,52.8],"route":1}]
+13:51:35.132 > TX,4813568,1113,1,-1,0,S,0,1,501,42,-93,8
+13:51:35.210 > 
+13:51:35.211 > SIM -> [{"2":[25.1,53.2],"route":1}]
+13:51:36.802 > TX,4815238,1114,1,-1,0,S,0,2,1129,42,-97,8
+13:51:36.879 > 
+13:51:36.881 > SIM -> [{"2":[25.4,52.9],"route":1}]
+13:51:38.824 > TX,4817260,1115,1,-1,0,S,0,2,1481,42,-86,9
+13:51:38.894 > Updating routing table...
+13:51:38.894 > Found route to node 1 via next hop 1
+13:51:38.894 > Checkpoint - route is null for node: 2
+13:51:38.909 > Found route to node 3 via next hop 3
+13:51:38.913 > 
+13:51:38.913 > SIM -> [{"2":[25.7,52.6],"route":1}]
+13:51:40.582 > TX,4819029,1116,1,-1,0,S,0,1,1217,42,-90,9
+13:51:40.672 > 
+13:51:40.672 > SIM -> [{"2":[25.4,52.5],"route":1}]
+13:51:42.624 > TX,4821062,1117,1,-1,0,S,0,1,1490,42,-86,10
+13:51:42.700 > 
+13:51:42.700 > SIM -> [{"2":[25.1,52.1],"route":1}]
+13:51:44.931 > Error in sending! Cause: unable to deliver
+13:51:45.093 > TX,4823540,1118,1,-1,0,F,5,3,2121,42,-49,9
+13:51:45.170 > 
+13:51:45.170 > SIM -> [{"2":[25.3,52.6],"route":0}]
+13:51:45.170 > No route found to node 1 from node 2
+13:51:45.189 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:51:49.332 > TX,4827774,1119,0,2,0,N,0,0,0,29,0,0
+13:51:49.417 > 
+13:51:49.421 > SIM -> [{"2":[25.0,53.1],"route":0}]
+13:51:49.421 > No route found to node 1 from node 2
+13:51:49.423 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:51:53.466 > TX,4831905,1120,0,2,0,N,0,0,0,29,0,0
+13:51:53.544 > Updating routing table...
+13:51:53.550 > Checkpoint - route is null for node: 1
+13:51:53.550 > Checkpoint - route is null for node: 2
+13:51:53.550 > Found route to node 3 via next hop 3
+13:51:53.550 > 
+13:51:53.550 > SIM -> [{"2":[24.8,52.8],"route":0}]
+13:51:53.550 > No route found to node 1 from node 2
+13:51:53.566 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:51:54.759 > TX,4833194,1121,0,0,0,S,0,1,526,42,-93,9
+13:51:55.067 > 
+13:51:55.069 > SIM -> [{"2":[25.4,52.2],"route":1}]
+13:51:55.667 > TX,4834102,1122,1,-1,0,S,0,0,142,42,-95,8
+13:51:56.592 > 
+13:51:56.592 > SIM -> [{"2":[25.7,52.6],"route":1}]
+13:51:59.240 > Error in sending! Cause: unable to deliver
+13:51:59.402 > TX,4837837,1123,1,-1,0,F,5,3,2533,42,-96,8
+13:51:59.467 > 
+13:51:59.467 > SIM -> [{"2":[25.5,52.2],"route":0}]
+13:51:59.467 > No route found to node 1 from node 2
+13:51:59.483 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:03.531 > TX,4841969,1124,0,2,0,N,0,0,0,29,0,0
+13:52:03.606 > Updating routing table...
+13:52:03.606 > Checkpoint - route is null for node: 1
+13:52:03.618 > Checkpoint - route is null for node: 2
+13:52:03.618 > Found route to node 3 via next hop 3
+13:52:03.623 > 
+13:52:03.623 > SIM -> [{"2":[25.6,51.9],"route":0}]
+13:52:03.623 > No route found to node 1 from node 2
+13:52:03.629 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:07.676 > TX,4846111,1125,0,2,0,N,0,0,0,29,0,0
+13:52:07.755 > 
+13:52:07.755 > SIM -> [{"2":[25.4,51.8],"route":0}]
+13:52:07.755 > No route found to node 1 from node 2
+13:52:07.761 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:12.209 > TX,4850645,1126,0,2,0,N,0,0,0,29,0,0
+13:52:12.289 > 
+13:52:12.290 > SIM -> [{"2":[25.4,51.8],"route":0}]
+13:52:12.290 > No route found to node 1 from node 2
+13:52:12.295 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:16.342 > TX,4854777,1127,0,2,0,N,0,0,0,29,0,0
+13:52:16.421 > Updating routing table...
+13:52:16.422 > Checkpoint - route is null for node: 1
+13:52:16.426 > Checkpoint - route is null for node: 2
+13:52:16.426 > Found route to node 3 via next hop 3
+13:52:16.426 > 
+13:52:16.426 > SIM -> [{"2":[25.5,51.3],"route":0}]
+13:52:16.426 > No route found to node 1 from node 2
+13:52:16.426 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:17.695 > TX,4856138,1128,0,0,0,S,0,1,598,42,-95,9
+13:52:17.925 > 
+13:52:17.925 > SIM -> [{"2":[25.4,51.4],"route":1}]
+13:52:18.534 > TX,4856969,1129,1,-1,0,S,0,0,142,42,-95,9
+13:52:19.446 > 
+13:52:19.446 > SIM -> [{"2":[25.4,51.6],"route":1}]
+13:52:20.471 > TX,4858909,1130,1,-1,0,S,0,1,565,42,-97,9
+13:52:20.982 > 
+13:52:20.982 > SIM -> [{"2":[25.2,51.2],"route":1}]
+13:52:22.280 > TX,4860722,1131,1,-1,0,S,0,0,844,42,-91,9
+13:52:22.359 > 
+13:52:22.359 > SIM -> [{"2":[25.3,50.7],"route":1}]
+13:52:24.820 > Error in sending! Cause: unable to deliver
+13:52:24.984 > TX,4863417,1132,1,-1,0,F,5,3,2339,42,-43,9
+13:52:25.062 > Updating routing table...
+13:52:25.062 > Checkpoint - route is null for node: 1
+13:52:25.067 > Checkpoint - route is null for node: 2
+13:52:25.067 > Found route to node 3 via next hop 3
+13:52:25.073 > 
+13:52:25.073 > SIM -> [{"2":[25.5,50.2],"route":0}]
+13:52:25.073 > No route found to node 1 from node 2
+13:52:25.073 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:29.123 > TX,4867559,1133,0,2,0,N,0,0,0,29,0,0
+13:52:29.204 > 
+13:52:29.204 > SIM -> [{"2":[25.5,50.6],"route":0}]
+13:52:29.204 > No route found to node 1 from node 2
+13:52:29.206 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:32.223 > TX,4870658,1134,0,0,0,S,0,2,1436,42,-85,10
+13:52:32.289 > 
+13:52:32.302 > SIM -> [{"2":[25.3,50.9],"route":1}]
+13:52:34.353 > TX,4872788,1135,1,-1,0,S,0,1,1590,42,-93,9
+13:52:34.431 > 
+13:52:34.431 > SIM -> [{"2":[25.1,50.6],"route":1}]
+13:52:36.182 > TX,4874615,1136,1,-1,0,S,0,3,1287,42,-96,8
+13:52:36.261 > Updating routing table...
+13:52:36.261 > Found route to node 1 via next hop 1
+13:52:36.266 > Checkpoint - route is null for node: 2
+13:52:36.267 > Found route to node 3 via next hop 3
+13:52:36.272 > 
+13:52:36.272 > SIM -> [{"2":[25.2,50.7],"route":1}]
+13:52:38.790 > Error in sending! Cause: unable to deliver
+13:52:38.953 > TX,4877386,1137,1,-1,0,F,5,3,2403,42,-96,8
+13:52:39.031 > 
+13:52:39.033 > SIM -> [{"2":[25.2,51.2],"route":0}]
+13:52:39.033 > No route found to node 1 from node 2
+13:52:39.037 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:43.073 > TX,4881518,1138,0,2,0,N,0,0,0,29,0,0
+13:52:43.163 > 
+13:52:43.165 > SIM -> [{"2":[25.5,51.1],"route":0}]
+13:52:43.165 > No route found to node 1 from node 2
+13:52:43.169 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:47.213 > TX,4885649,1139,0,2,0,N,0,0,0,29,0,0
+13:52:47.294 > 
+13:52:47.295 > SIM -> [{"2":[25.7,50.8],"route":0}]
+13:52:47.295 > No route found to node 1 from node 2
+13:52:47.296 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:51.335 > TX,4889780,1140,0,2,0,N,0,0,0,29,0,0
+13:52:51.415 > Updating routing table...
+13:52:51.415 > Checkpoint - route is null for node: 1
+13:52:51.431 > Checkpoint - route is null for node: 2
+13:52:51.431 > Found route to node 3 via next hop 3
+13:52:51.437 > 
+13:52:51.437 > SIM -> [{"2":[25.7,50.7],"route":0}]
+13:52:51.437 > No route found to node 1 from node 2
+13:52:51.441 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:54.373 > Error in sending! Cause: unable to deliver
+13:52:54.524 > TX,4892971,1141,0,0,0,F,5,3,2605,42,-96,9
+13:52:54.611 > 
+13:52:54.611 > SIM -> [{"2":[25.6,50.1],"route":0}]
+13:52:54.611 > No route found to node 1 from node 2
+13:52:54.611 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:52:58.669 > TX,4897103,1142,0,2,0,N,0,0,0,29,0,0
+13:52:58.745 > 
+13:52:58.745 > SIM -> [{"2":[25.3,49.9],"route":0}]
+13:52:58.745 > No route found to node 1 from node 2
+13:52:58.752 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:53:02.799 > TX,4901234,1143,0,2,0,N,0,0,0,29,0,0
+13:53:02.880 > Updating routing table...
+13:53:02.880 > Checkpoint - route is null for node: 1
+13:53:02.886 > Checkpoint - route is null for node: 2
+13:53:02.886 > Found route to node 3 via next hop 3
+13:53:02.892 > 
+13:53:02.892 > SIM -> [{"2":[25.4,49.9],"route":0}]
+13:53:02.892 > No route found to node 1 from node 2
+13:53:02.895 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:53:05.093 > Error in sending! Cause: unable to deliver
+13:53:05.255 > TX,4903688,1144,0,0,0,F,5,3,1869,42,-96,8
+13:53:05.333 > 
+13:53:05.334 > SIM -> [{"2":[26.0,50.4],"route":0}]
+13:53:05.334 > No route found to node 1 from node 2
+13:53:05.339 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:53:06.816 > TX,4905250,1145,0,0,0,S,0,1,547,42,-93,9
+13:53:06.893 > 
+13:53:06.893 > SIM -> [{"2":[25.9,50.8],"route":1}]
+13:53:08.554 > TX,4906993,1146,1,-1,0,S,0,3,1202,42,-95,9
+13:53:08.637 > 
+13:53:08.638 > SIM -> [{"2":[26.2,50.4],"route":1}]
+13:53:10.599 > TX,4909032,1147,1,-1,0,S,0,1,1499,42,-95,8
+13:53:10.677 > 
+13:53:10.677 > SIM -> [{"2":[26.3,50.0],"route":1}]
+13:53:11.578 > TX,4910013,1148,1,-1,0,S,0,1,448,42,-93,7
+13:53:12.113 > 
+13:53:12.113 > SIM -> [{"2":[26.3,49.5],"route":1}]
+13:53:14.077 > Error in sending! Cause: unable to deliver
+13:53:14.239 > TX,4912673,1149,1,-1,0,F,5,3,1847,42,-93,8
+13:53:14.307 > Updating routing table...
+13:53:14.307 > Checkpoint - route is null for node: 1
+13:53:14.323 > Checkpoint - route is null for node: 2
+13:53:14.323 > Found route to node 3 via next hop 3
+13:53:14.328 > 
+13:53:14.328 > SIM -> [{"2":[26.0,49.1],"route":0}]
+13:53:14.328 > No route found to node 1 from node 2
+13:53:14.333 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:53:18.377 > TX,4916815,1150,0,2,0,N,0,0,0,29,0,0
+13:53:18.457 > 
+13:53:18.457 > SIM -> [{"2":[25.7,49.0],"route":0}]
+13:53:18.457 > No route found to node 1 from node 2
+13:53:18.457 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:53:19.730 > TX,4918170,1151,0,0,0,S,0,1,603,42,-98,8
+13:53:20.044 > 
+13:53:20.044 > SIM -> [{"2":[25.6,49.8],"route":1}]
+13:53:22.129 > Error in sending! Cause: unable to deliver
+13:53:22.288 > TX,4920723,1152,1,-1,0,F,5,3,1965,42,-42,10
+13:53:22.370 > 
+13:53:22.372 > SIM -> [{"2":[25.4,49.4],"route":0}]
+13:53:22.372 > No route found to node 1 from node 2
+13:53:22.379 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:53:23.550 > TX,4921988,1153,0,0,0,S,0,1,514,42,-96,9
+13:53:23.629 > 
+13:53:23.629 > SIM -> [{"2":[25.8,48.6],"route":1}]
+13:53:24.663 > TX,4923095,1154,1,-1,0,S,0,1,574,42,-98,8
+13:53:24.741 > Updating routing table...
+13:53:24.743 > Found route to node 1 via next hop 1
+13:53:24.748 > Checkpoint - route is null for node: 2
+13:53:24.748 > Found route to node 3 via next hop 3
+13:53:24.753 > 
+13:53:24.753 > SIM -> [{"2":[26.1,48.1],"route":1}]
+13:53:25.705 > TX,4924138,1155,1,-1,0,S,0,1,500,42,-96,9
+13:53:26.118 > 
+13:53:26.120 > SIM -> [{"2":[25.9,47.7],"route":1}]
+13:53:26.717 > TX,4925149,1156,1,-1,0,S,0,0,142,42,-96,9
+13:53:27.647 > 
+13:53:27.647 > SIM -> [{"2":[26.2,47.5],"route":1}]
+13:53:28.245 > TX,4926677,1157,1,-1,0,S,0,0,142,42,-95,9
+13:53:29.101 > 
+13:53:29.101 > SIM -> [{"2":[25.9,47.8],"route":1}]
+13:53:29.698 > TX,4928131,1158,1,-1,0,S,0,0,142,42,-95,7
+13:53:30.504 > 
+13:53:30.506 > SIM -> [{"2":[25.6,47.6],"route":1}]
+13:53:31.099 > TX,4929534,1159,1,-1,0,S,0,0,142,42,-95,9
+13:53:32.119 > 
+13:53:32.120 > SIM -> [{"2":[25.5,47.8],"route":1}]
+13:53:32.717 > TX,4931148,1160,1,-1,0,S,0,0,142,42,-95,8
+13:53:33.743 > 
+13:53:33.745 > SIM -> [{"2":[25.2,48.1],"route":1}]
+13:53:35.572 > TX,4934003,1161,1,-1,0,S,0,1,1364,42,-96,8
+13:53:35.642 > 
+13:53:35.642 > SIM -> [{"2":[25.1,48.3],"route":1}]
+13:53:36.448 > TX,4934880,1162,1,-1,0,S,0,0,344,42,-85,10
+13:53:36.821 > 
+13:53:36.821 > SIM -> [{"2":[24.8,48.0],"route":1}]
+13:53:37.413 > TX,4935850,1163,1,-1,0,S,0,0,142,42,-95,9
+13:53:37.493 > Updating routing table...
+13:53:37.493 > Found route to node 1 via next hop 1
+13:53:37.493 > Checkpoint - route is null for node: 2
+13:53:37.493 > Found route to node 3 via next hop 3
+13:53:38.210 > 
+13:53:38.213 > SIM -> [{"2":[24.6,48.4],"route":1}]
+13:53:38.807 > TX,4937241,1164,1,-1,0,S,0,0,142,42,-96,9
+13:53:39.644 > 
+13:53:39.644 > SIM -> [{"2":[24.6,47.9],"route":1}]
+13:53:40.245 > TX,4938676,1165,1,-1,0,S,0,0,142,42,-96,9
+13:53:41.234 > 
+13:53:41.234 > SIM -> [{"2":[24.8,47.7],"route":1}]
+13:53:41.832 > TX,4940263,1166,1,-1,0,S,0,0,142,42,-95,9
+13:53:42.707 > 
+13:53:42.711 > SIM -> [{"2":[24.6,47.5],"route":1}]
+13:53:43.304 > TX,4941737,1167,1,-1,0,S,0,0,142,42,-96,9
+13:53:44.221 > 
+13:53:44.222 > SIM -> [{"2":[24.9,47.9],"route":1}]
+13:53:44.821 > TX,4943251,1168,1,-1,0,S,0,0,142,42,-93,9
+13:53:45.746 > 
+13:53:45.746 > SIM -> [{"2":[24.7,48.3],"route":1}]
+13:53:47.463 > Error in sending! Cause: unable to deliver
+13:53:47.619 > TX,4946057,1169,1,-1,0,F,5,3,1599,42,-93,9
+13:53:47.697 > 
+13:53:47.709 > SIM -> [{"2":[24.7,47.8],"route":0}]
+13:53:47.709 > No route found to node 1 from node 2
+13:53:47.711 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:53:48.974 > TX,4947407,1170,0,0,0,S,0,1,598,42,-97,9
+13:53:49.041 > Updating routing table...
+13:53:49.041 > Found route to node 1 via next hop 1
+13:53:49.058 > Checkpoint - route is null for node: 2
+13:53:49.058 > Found route to node 3 via next hop 3
+13:53:49.058 > 
+13:53:49.058 > SIM -> [{"2":[24.3,47.6],"route":1}]
+13:53:50.007 > TX,4948438,1171,1,-1,0,S,0,1,488,42,-96,9
+13:53:50.239 > 
+13:53:50.239 > SIM -> [{"2":[24.1,47.5],"route":1}]
+13:53:50.831 > TX,4949268,1172,1,-1,0,S,0,0,142,42,-96,9
+13:53:51.766 > 
+13:53:51.767 > SIM -> [{"2":[24.0,47.3],"route":1}]
+13:53:52.364 > TX,4950795,1173,1,-1,0,S,0,0,142,42,-96,9
+13:53:53.215 > 
+13:53:53.215 > SIM -> [{"2":[24.2,47.6],"route":1}]
+13:53:53.823 > TX,4952254,1174,1,-1,0,S,0,0,142,42,-96,9
+13:53:54.559 > 
+13:53:54.559 > SIM -> [{"2":[24.4,47.6],"route":1}]
+13:53:56.039 > Error in sending! Cause: unable to deliver
+13:53:56.209 > TX,4954641,1175,1,-1,0,F,5,3,1372,42,-47,9
+13:53:56.290 > 
+13:53:56.291 > SIM -> [{"2":[24.2,47.1],"route":0}]
+13:53:56.291 > No route found to node 1 from node 2
+13:53:56.295 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:00.338 > TX,4958775,1176,0,2,0,N,0,0,0,29,0,0
+13:54:00.417 > 
+13:54:00.417 > SIM -> [{"2":[24.2,47.0],"route":0}]
+13:54:00.417 > No route found to node 1 from node 2
+13:54:00.417 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:04.979 > TX,4963410,1177,0,2,0,N,0,0,0,29,0,0
+13:54:05.058 > Updating routing table...
+13:54:05.058 > Checkpoint - route is null for node: 1
+13:54:05.062 > Checkpoint - route is null for node: 2
+13:54:05.062 > Found route to node 3 via next hop 3
+13:54:05.069 > 
+13:54:05.069 > SIM -> [{"2":[24.2,46.8],"route":0}]
+13:54:05.069 > No route found to node 1 from node 2
+13:54:05.072 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:06.203 > TX,4964635,1178,0,0,0,S,0,1,462,42,-98,8
+13:54:06.513 > 
+13:54:06.513 > SIM -> [{"2":[24.1,47.0],"route":1}]
+13:54:07.120 > TX,4965554,1179,1,-1,0,S,0,0,142,42,-99,8
+13:54:07.921 > 
+13:54:07.923 > SIM -> [{"2":[24.4,47.0],"route":1}]
+13:54:11.658 > Error in sending! Cause: unable to deliver
+13:54:11.819 > TX,4970250,1180,1,-1,0,F,5,3,3620,42,-38,9
+13:54:11.899 > 
+13:54:11.899 > SIM -> [{"2":[24.1,47.4],"route":0}]
+13:54:11.899 > No route found to node 1 from node 2
+13:54:11.899 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:16.054 > TX,4974485,1181,0,2,0,N,0,0,0,29,0,0
+13:54:16.127 > Updating routing table...
+13:54:16.127 > Checkpoint - route is null for node: 1
+13:54:16.127 > Checkpoint - route is null for node: 2
+13:54:16.127 > Found route to node 3 via next hop 3
+13:54:16.145 > 
+13:54:16.145 > SIM -> [{"2":[24.3,47.3],"route":0}]
+13:54:16.145 > No route found to node 1 from node 2
+13:54:16.151 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:20.197 > TX,4978627,1182,0,2,0,N,0,0,0,29,0,0
+13:54:20.276 > 
+13:54:20.276 > SIM -> [{"2":[24.1,47.7],"route":0}]
+13:54:20.276 > No route found to node 1 from node 2
+13:54:20.280 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:23.611 > TX,4982040,1183,0,0,0,S,0,3,2653,42,-82,10
+13:54:23.688 > 
+13:54:23.689 > SIM -> [{"2":[24.0,47.3],"route":1}]
+13:54:25.598 > TX,4984027,1184,1,-1,0,S,0,3,1446,42,-95,9
+13:54:25.676 > Updating routing table...
+13:54:25.676 > Found route to node 1 via next hop 1
+13:54:25.682 > Checkpoint - route is null for node: 2
+13:54:25.682 > Found route to node 3 via next hop 3
+13:54:25.687 > 
+13:54:25.687 > SIM -> [{"2":[23.8,47.1],"route":1}]
+13:54:27.552 > TX,4985982,1185,1,-1,0,S,0,3,1403,42,-97,9
+13:54:27.629 > 
+13:54:27.630 > SIM -> [{"2":[24.0,46.8],"route":1}]
+13:54:29.133 > TX,4987570,1186,1,-1,0,S,0,2,1048,42,-88,10
+13:54:29.213 > 
+13:54:29.213 > SIM -> [{"2":[24.1,46.5],"route":1}]
+13:54:31.056 > TX,4989486,1187,1,-1,0,S,0,2,1376,42,-96,9
+13:54:31.133 > 
+13:54:31.133 > SIM -> [{"2":[24.4,46.5],"route":1}]
+13:54:32.956 > TX,4991385,1188,1,-1,0,S,0,2,1358,42,-84,8
+13:54:33.032 > 
+13:54:33.032 > SIM -> [{"2":[24.6,46.1],"route":1}]
+13:54:34.793 > TX,4993222,1189,1,-1,0,S,0,1,1295,42,-96,9
+13:54:34.867 > 
+13:54:34.867 > SIM -> [{"2":[24.8,46.2],"route":1}]
+13:54:37.913 > TX,4996341,1190,1,-1,0,S,0,3,2579,42,-97,9
+13:54:37.985 > Updating routing table...
+13:54:37.985 > Found route to node 1 via next hop 1
+13:54:37.993 > Checkpoint - route is null for node: 2
+13:54:37.993 > Found route to node 3 via next hop 3
+13:54:38.001 > 
+13:54:38.001 > SIM -> [{"2":[24.9,46.4],"route":1}]
+13:54:39.002 > TX,4997431,1191,1,-1,0,S,0,1,545,42,-96,8
+13:54:39.552 > 
+13:54:39.553 > SIM -> [{"2":[24.9,45.9],"route":1}]
+13:54:40.650 > TX,4999084,1192,1,-1,0,S,0,1,646,42,-98,9
+13:54:40.952 > 
+13:54:40.952 > SIM -> [{"2":[25.1,45.9],"route":1}]
+13:54:41.558 > TX,4999992,1193,1,-1,0,S,0,0,142,42,-99,9
+13:54:42.244 > 
+13:54:42.244 > SIM -> [{"2":[24.8,46.2],"route":1}]
+13:54:45.373 > Error in sending! Cause: unable to deliver
+13:54:45.532 > TX,5003967,1194,1,-1,0,F,5,3,3002,42,-42,9
+13:54:45.616 > 
+13:54:45.616 > SIM -> [{"2":[25.1,45.8],"route":0}]
+13:54:45.616 > No route found to node 1 from node 2
+13:54:45.623 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:49.771 > TX,5008201,1195,0,2,0,N,0,0,0,29,0,0
+13:54:49.849 > Updating routing table...
+13:54:49.849 > Checkpoint - route is null for node: 1
+13:54:49.854 > Checkpoint - route is null for node: 2
+13:54:49.854 > Found route to node 3 via next hop 3
+13:54:49.861 > 
+13:54:49.861 > SIM -> [{"2":[25.3,46.2],"route":0}]
+13:54:49.861 > No route found to node 1 from node 2
+13:54:49.869 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:52.326 > Error in sending! Cause: unable to deliver
+13:54:52.486 > TX,5010917,1196,0,0,0,F,5,3,2131,42,-93,8
+13:54:52.566 > 
+13:54:52.566 > SIM -> [{"2":[25.8,45.7],"route":0}]
+13:54:52.566 > No route found to node 1 from node 2
+13:54:52.571 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:54:53.742 > TX,5012171,1197,0,0,0,S,0,1,502,42,-96,8
+13:54:53.818 > 
+13:54:53.820 > SIM -> [{"2":[26.1,46.1],"route":1}]
+13:54:54.863 > TX,5013292,1198,1,-1,0,S,0,1,588,42,-93,9
+13:54:54.940 > 
+13:54:54.941 > SIM -> [{"2":[25.9,46.5],"route":1}]
+13:54:55.872 > TX,5014301,1199,1,-1,0,S,0,1,477,42,-95,8
+13:54:55.949 > 
+13:54:55.949 > SIM -> [{"2":[25.6,46.7],"route":1}]
+13:54:57.024 > TX,5015452,1200,1,-1,0,S,0,1,618,42,-96,8
+13:54:57.331 > 
+13:54:57.331 > SIM -> [{"2":[25.5,46.7],"route":1}]
+13:54:57.934 > TX,5016363,1201,1,-1,0,S,0,0,142,42,-96,9
+13:54:58.000 > Updating routing table...
+13:54:58.016 > Found route to node 1 via next hop 1
+13:54:58.016 > Checkpoint - route is null for node: 2
+13:54:58.016 > Found route to node 3 via next hop 3
+13:54:58.863 > 
+13:54:58.863 > SIM -> [{"2":[25.4,47.1],"route":1}]
+13:54:59.453 > TX,5017888,1202,1,-1,0,S,0,0,142,42,-96,8
+13:55:00.524 > 
+13:55:00.524 > SIM -> [{"2":[25.1,47.4],"route":1}]
+13:55:02.490 > TX,5020922,1203,1,-1,0,S,0,1,1498,42,-97,9
+13:55:02.569 > 
+13:55:02.569 > SIM -> [{"2":[25.0,47.4],"route":1}]
+13:55:04.550 > TX,5022986,1204,1,-1,0,S,0,3,1523,42,-98,9
+13:55:04.634 > 
+13:55:04.638 > SIM -> [{"2":[25.2,47.8],"route":1}]
+13:55:06.538 > TX,5024967,1205,1,-1,0,S,0,1,1440,42,-98,9
+13:55:06.617 > 
+13:55:06.617 > SIM -> [{"2":[25.4,48.3],"route":1}]
+13:55:08.431 > TX,5026860,1206,1,-1,0,S,0,3,1351,42,-95,9
+13:55:08.508 > 
+13:55:08.510 > SIM -> [{"2":[25.6,48.3],"route":1}]
+13:55:10.215 > TX,5028643,1207,1,-1,0,S,0,1,1242,42,-99,9
+13:55:10.291 > Updating routing table...
+13:55:10.291 > Found route to node 1 via next hop 1
+13:55:10.291 > Checkpoint - route is null for node: 2
+13:55:10.291 > Found route to node 3 via next hop 3
+13:55:10.300 > 
+13:55:10.300 > SIM -> [{"2":[25.8,48.5],"route":1}]
+13:55:13.566 > Error in sending! Cause: unable to deliver
+13:55:13.732 > TX,5032163,1208,1,-1,0,F,5,3,3154,42,-98,9
+13:55:13.814 > 
+13:55:13.816 > SIM -> [{"2":[25.6,48.6],"route":0}]
+13:55:13.816 > No route found to node 1 from node 2
+13:55:13.820 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:55:17.641 > TX,5036072,1209,0,0,0,S,0,2,2236,42,-90,9
+13:55:17.722 > 
+13:55:17.722 > SIM -> [{"2":[25.6,48.9],"route":1}]
+13:55:19.603 > TX,5038032,1210,1,-1,0,S,0,3,1412,42,-97,8
+13:55:19.680 > 
+13:55:19.680 > SIM -> [{"2":[25.3,48.4],"route":1}]
+13:55:21.514 > Error in sending! Cause: unable to deliver
+13:55:21.673 > TX,5040105,1211,1,-1,0,F,5,3,1717,42,-51,10
+13:55:21.755 > Updating routing table...
+13:55:21.756 > Checkpoint - route is null for node: 1
+13:55:21.757 > Checkpoint - route is null for node: 2
+13:55:21.757 > Found route to node 3 via next hop 3
+13:55:21.767 > 
+13:55:21.767 > SIM -> [{"2":[25.3,48.4],"route":0}]
+13:55:21.767 > No route found to node 1 from node 2
+13:55:21.772 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:55:24.277 > TX,5042708,1212,0,0,0,S,0,2,1485,42,-85,9
+13:55:24.359 > 
+13:55:24.359 > SIM -> [{"2":[25.6,49.0],"route":1}]
+13:55:26.143 > TX,5044570,1213,1,-1,0,S,0,1,1311,42,-90,9
+13:55:26.217 > 
+13:55:26.217 > SIM -> [{"2":[25.3,48.7],"route":1}]
+13:55:28.166 > TX,5046593,1214,1,-1,0,S,0,2,1475,42,-95,9
+13:55:28.243 > 
+13:55:28.243 > SIM -> [{"2":[25.2,48.7],"route":1}]
+13:55:29.215 > TX,5047642,1215,1,-1,0,S,0,1,508,42,-96,8
+13:55:29.279 > 
+13:55:29.295 > SIM -> [{"2":[25.2,48.7],"route":1}]
+13:55:31.160 > TX,5049586,1216,1,-1,0,S,0,3,1395,42,-96,9
+13:55:31.236 > 
+13:55:31.237 > SIM -> [{"2":[24.9,48.5],"route":1}]
+13:55:32.335 > TX,5050763,1217,1,-1,0,S,0,1,636,42,-96,9
+13:55:32.410 > Updating routing table...
+13:55:32.410 > Found route to node 1 via next hop 1
+13:55:32.410 > Checkpoint - route is null for node: 2
+13:55:32.410 > Found route to node 3 via next hop 3
+13:55:32.427 > 
+13:55:32.427 > SIM -> [{"2":[25.1,48.3],"route":1}]
+13:55:33.346 > TX,5051782,1218,1,-1,0,S,0,1,467,42,-96,9
+13:55:33.426 > 
+13:55:33.426 > SIM -> [{"2":[25.0,48.7],"route":1}]
+13:55:34.440 > TX,5052867,1219,1,-1,0,S,0,0,545,42,-96,9
+13:55:34.961 > 
+13:55:34.962 > SIM -> [{"2":[25.1,48.5],"route":1}]
+13:55:35.567 > TX,5053994,1220,1,-1,0,S,0,0,142,42,-96,9
+13:55:36.419 > 
+13:55:36.419 > SIM -> [{"2":[25.4,48.9],"route":1}]
+13:55:37.027 > TX,5055454,1221,1,-1,0,S,0,0,142,42,-96,9
+13:55:37.968 > 
+13:55:37.968 > SIM -> [{"2":[25.4,49.4],"route":1}]
+13:55:40.115 > TX,5058544,1222,1,-1,0,S,0,2,1676,42,-92,10
+13:55:40.194 > 
+13:55:40.194 > SIM -> [{"2":[25.6,48.9],"route":1}]
+13:55:41.181 > TX,5059622,1223,1,-1,0,S,0,1,538,42,-96,9
+13:55:41.260 > 
+13:55:41.260 > SIM -> [{"2":[25.9,48.5],"route":1}]
+13:55:43.108 > TX,5061534,1224,1,-1,0,S,0,3,1363,42,-96,9
+13:55:43.174 > 
+13:55:43.174 > SIM -> [{"2":[25.7,48.7],"route":1}]
+13:55:45.047 > TX,5063480,1225,1,-1,0,S,0,3,1397,42,-95,9
+13:55:45.131 > Updating routing table...
+13:55:45.133 > Found route to node 1 via next hop 1
+13:55:45.141 > Checkpoint - route is null for node: 2
+13:55:45.147 > Found route to node 3 via next hop 3
+13:55:45.147 > 
+13:55:45.147 > SIM -> [{"2":[25.9,49.0],"route":1}]
+13:55:47.447 > Error in sending! Cause: unable to deliver
+13:55:47.610 > TX,5066036,1226,1,-1,0,F,5,3,2191,42,-48,9
+13:55:47.689 > 
+13:55:47.689 > SIM -> [{"2":[25.8,48.6],"route":0}]
+13:55:47.689 > No route found to node 1 from node 2
+13:55:47.695 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:55:51.844 > TX,5070271,1227,0,2,0,N,0,0,0,29,0,0
+13:55:51.922 > 
+13:55:51.922 > SIM -> [{"2":[25.7,48.7],"route":0}]
+13:55:51.922 > No route found to node 1 from node 2
+13:55:51.925 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:55:53.558 > TX,5071991,1228,0,0,0,S,0,1,596,42,-95,8
+13:55:53.643 > 
+13:55:53.643 > SIM -> [{"2":[25.8,48.2],"route":1}]
+13:55:55.799 > Error in sending! Cause: unable to deliver
+13:55:55.958 > TX,5074394,1229,1,-1,0,F,5,3,2046,42,-51,9
+13:55:56.038 > 
+13:55:56.038 > SIM -> [{"2":[25.5,48.2],"route":0}]
+13:55:56.038 > No route found to node 1 from node 2
+13:55:56.049 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:00.200 > TX,5078628,1230,0,2,0,N,0,0,0,29,0,0
+13:56:00.274 > Updating routing table...
+13:56:00.274 > Checkpoint - route is null for node: 1
+13:56:00.274 > Checkpoint - route is null for node: 2
+13:56:00.274 > Found route to node 3 via next hop 3
+13:56:00.290 > 
+13:56:00.290 > SIM -> [{"2":[25.5,48.1],"route":0}]
+13:56:00.290 > No route found to node 1 from node 2
+13:56:00.290 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:01.430 > TX,5079857,1231,0,0,0,S,0,1,457,42,-97,9
+13:56:01.666 > CFGCHG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=0,CAD_ms=500,retries=1,ack_timeout_ms=200-400(default RadioHead),period_ms=1500,upd=0,sensor=SIMULATO,singlehop=1,multihop=1,node=2
+13:56:01.989 > 
+13:56:01.989 > SIM -> [{"2":[25.8,48.0],"route":1}]
+13:56:02.923 > Error in sending! Cause: unable to deliver
+13:56:03.081 > TX,5081519,1232,1,-1,0,F,5,1,817,42,-98,9
+13:56:03.416 > 
+13:56:03.416 > SIM -> [{"2":[25.6,47.5],"route":0}]
+13:56:03.416 > No route found to node 1 from node 2
+13:56:03.416 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:07.471 > TX,5085898,1233,0,2,0,N,0,0,0,29,0,0
+13:56:07.549 > Updating routing table...
+13:56:07.549 > Checkpoint - route is null for node: 1
+13:56:07.549 > Checkpoint - route is null for node: 2
+13:56:07.549 > Found route to node 3 via next hop 3
+13:56:07.562 > 
+13:56:07.562 > SIM -> [{"2":[25.5,47.1],"route":0}]
+13:56:07.562 > No route found to node 1 from node 2
+13:56:07.565 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:11.715 > TX,5090142,1234,0,2,0,N,0,0,0,29,0,0
+13:56:11.791 > 
+13:56:11.791 > SIM -> [{"2":[25.5,47.6],"route":0}]
+13:56:11.791 > No route found to node 1 from node 2
+13:56:11.791 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:16.047 > TX,5094476,1235,0,2,0,N,0,0,0,29,0,0
+13:56:16.129 > 
+13:56:16.129 > SIM -> [{"2":[25.2,47.7],"route":0}]
+13:56:16.129 > No route found to node 1 from node 2
+13:56:16.134 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:18.492 > TX,5096919,1236,0,0,0,S,0,1,501,42,-97,9
+13:56:18.560 > 
+13:56:18.560 > SIM -> [{"2":[25.3,48.5],"route":1}]
+13:56:19.490 > Error in sending! Cause: unable to deliver
+13:56:19.649 > TX,5098083,1237,1,-1,0,F,5,1,807,42,-97,9
+13:56:19.728 > Updating routing table...
+13:56:19.728 > Checkpoint - route is null for node: 1
+13:56:19.739 > Checkpoint - route is null for node: 2
+13:56:19.739 > Found route to node 3 via next hop 3
+13:56:19.744 > 
+13:56:19.744 > SIM -> [{"2":[25.5,48.5],"route":0}]
+13:56:19.744 > No route found to node 1 from node 2
+13:56:19.744 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:21.005 > TX,5099435,1238,0,0,0,S,0,1,581,42,-98,9
+13:56:21.085 > 
+13:56:21.085 > SIM -> [{"2":[25.0,48.6],"route":1}]
+13:56:22.285 > Error in sending! Cause: unable to deliver
+13:56:22.451 > TX,5100877,1239,1,-1,0,F,5,1,1086,42,-55,9
+13:56:22.530 > 
+13:56:22.530 > SIM -> [{"2":[25.0,48.2],"route":0}]
+13:56:22.530 > No route found to node 1 from node 2
+13:56:22.536 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:27.074 > TX,5105511,1240,0,2,0,N,0,0,0,29,0,0
+13:56:27.162 > 
+13:56:27.165 > SIM -> [{"2":[25.2,48.3],"route":0}]
+13:56:27.165 > No route found to node 1 from node 2
+13:56:27.169 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:28.732 > TX,5107156,1241,0,0,0,S,0,1,512,42,-97,9
+13:56:28.797 > 
+13:56:28.797 > SIM -> [{"2":[24.8,48.1],"route":1}]
+13:56:29.730 > Error in sending! Cause: unable to deliver
+13:56:29.880 > TX,5108318,1242,1,-1,0,F,5,1,806,42,-99,9
+13:56:30.449 > 
+13:56:30.449 > SIM -> [{"2":[24.7,47.9],"route":0}]
+13:56:30.449 > No route found to node 1 from node 2
+13:56:30.449 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:34.509 > TX,5112935,1243,0,2,0,N,0,0,0,29,0,0
+13:56:34.589 > Updating routing table...
+13:56:34.589 > Checkpoint - route is null for node: 1
+13:56:34.589 > Checkpoint - route is null for node: 2
+13:56:34.589 > Found route to node 3 via next hop 3
+13:56:34.600 > 
+13:56:34.600 > SIM -> [{"2":[24.5,48.3],"route":0}]
+13:56:34.600 > No route found to node 1 from node 2
+13:56:34.605 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:38.651 > TX,5117077,1244,0,2,0,N,0,0,0,29,0,0
+13:56:38.729 > 
+13:56:38.729 > SIM -> [{"2":[24.7,48.6],"route":0}]
+13:56:38.729 > No route found to node 1 from node 2
+13:56:38.734 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:42.782 > TX,5121209,1245,0,2,0,N,0,0,0,29,0,0
+13:56:42.860 > Updating routing table...
+13:56:42.860 > Checkpoint - route is null for node: 1
+13:56:42.866 > Checkpoint - route is null for node: 2
+13:56:42.866 > Found route to node 3 via next hop 3
+13:56:42.874 > 
+13:56:42.874 > SIM -> [{"2":[25.0,48.4],"route":0}]
+13:56:42.874 > No route found to node 1 from node 2
+13:56:42.880 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:44.124 > TX,5122549,1246,0,0,0,S,0,1,570,42,-95,9
+13:56:44.430 > 
+13:56:44.430 > SIM -> [{"2":[24.8,48.2],"route":1}]
+13:56:45.026 > TX,5123465,1247,1,-1,0,S,0,0,142,42,-95,9
+13:56:45.974 > 
+13:56:45.981 > SIM -> [{"2":[24.8,48.4],"route":1}]
+13:56:47.549 > Error in sending! Cause: unable to deliver
+13:56:47.703 > TX,5126142,1248,1,-1,0,F,5,1,1462,42,-53,9
+13:56:47.791 > 
+13:56:47.791 > SIM -> [{"2":[24.9,47.9],"route":0}]
+13:56:47.791 > No route found to node 1 from node 2
+13:56:47.801 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:49.784 > Error in sending! Cause: unable to deliver
+13:56:49.947 > TX,5128371,1249,0,0,0,F,5,1,814,42,-55,9
+13:56:50.027 > 
+13:56:50.028 > SIM -> [{"2":[25.2,47.5],"route":0}]
+13:56:50.028 > No route found to node 1 from node 2
+13:56:50.029 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:51.606 > TX,5130031,1250,0,0,0,S,0,1,506,42,-97,9
+13:56:51.683 > 
+13:56:51.684 > SIM -> [{"2":[25.1,47.4],"route":1}]
+13:56:52.484 > TX,5130915,1251,1,-1,0,S,0,0,344,42,-85,10
+13:56:52.566 > 
+13:56:52.568 > SIM -> [{"2":[24.8,47.9],"route":1}]
+13:56:53.516 > Error in sending! Cause: unable to deliver
+13:56:53.686 > TX,5132110,1252,1,-1,0,F,5,1,832,42,-97,9
+13:56:53.757 > Updating routing table...
+13:56:53.757 > Checkpoint - route is null for node: 1
+13:56:53.771 > Checkpoint - route is null for node: 2
+13:56:53.771 > Found route to node 3 via next hop 3
+13:56:53.773 > 
+13:56:53.773 > SIM -> [{"2":[24.6,48.3],"route":0}]
+13:56:53.773 > No route found to node 1 from node 2
+13:56:53.773 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:56:55.412 > Error in sending! Cause: unable to deliver
+13:56:55.582 > TX,5134006,1253,0,0,0,F,5,1,1302,42,-95,9
+13:56:55.660 > 
+13:56:55.660 > SIM -> [{"2":[24.7,48.2],"route":0}]
+13:56:55.660 > No route found to node 1 from node 2
+13:56:55.662 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:00.114 > TX,5138540,1254,0,2,0,N,0,0,0,29,0,0
+13:57:00.194 > 
+13:57:00.195 > SIM -> [{"2":[24.6,48.7],"route":0}]
+13:57:00.195 > No route found to node 1 from node 2
+13:57:00.198 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:01.227 > TX,5139656,1255,0,5,1,N,0,0,0,29,0,0
+13:57:01.600 > 
+13:57:01.600 > SIM -> [{"2":[24.3,48.7],"route":0}]
+13:57:01.600 > No route found to node 1 from node 2
+13:57:01.602 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:05.653 > TX,5144078,1256,0,2,0,N,0,0,0,29,0,0
+13:57:05.732 > Updating routing table...
+13:57:05.733 > Checkpoint - route is null for node: 1
+13:57:05.739 > Checkpoint - route is null for node: 2
+13:57:05.739 > Found route to node 3 via next hop 3
+13:57:05.740 > 
+13:57:05.740 > SIM -> [{"2":[24.0,48.6],"route":0}]
+13:57:05.740 > No route found to node 1 from node 2
+13:57:05.749 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:09.795 > TX,5148220,1257,0,2,0,N,0,0,0,29,0,0
+13:57:09.869 > 
+13:57:09.875 > SIM -> [{"2":[23.8,48.6],"route":0}]
+13:57:09.875 > No route found to node 1 from node 2
+13:57:09.878 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:11.001 > TX,5149429,1258,0,0,0,S,0,1,450,42,-97,9
+13:57:11.564 > 
+13:57:11.564 > SIM -> [{"2":[24.3,48.8],"route":1}]
+13:57:12.562 > Error in sending! Cause: unable to deliver
+13:57:12.731 > TX,5151156,1259,1,-1,0,F,5,1,883,42,-49,9
+13:57:13.058 > 
+13:57:13.062 > SIM -> [{"2":[24.1,48.8],"route":0}]
+13:57:13.062 > No route found to node 1 from node 2
+13:57:13.064 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:17.114 > TX,5155539,1260,0,2,0,N,0,0,0,29,0,0
+13:57:17.194 > Updating routing table...
+13:57:17.195 > Checkpoint - route is null for node: 1
+13:57:17.200 > Checkpoint - route is null for node: 2
+13:57:17.200 > Found route to node 3 via next hop 3
+13:57:17.205 > 
+13:57:17.205 > SIM -> [{"2":[23.8,48.6],"route":0}]
+13:57:17.205 > No route found to node 1 from node 2
+13:57:17.211 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:18.429 > TX,5156851,1261,0,0,0,S,0,1,542,42,-97,9
+13:57:18.648 > 
+13:57:18.648 > SIM -> [{"2":[24.3,49.0],"route":1}]
+13:57:19.263 > TX,5157690,1262,1,-1,0,S,0,0,142,42,-98,9
+13:57:20.036 > 
+13:57:20.036 > SIM -> [{"2":[24.2,48.9],"route":1}]
+13:57:20.965 > Error in sending! Cause: unable to deliver
+13:57:21.128 > TX,5159561,1263,1,-1,0,F,5,1,816,42,-53,9
+13:57:21.546 > 
+13:57:21.546 > SIM -> [{"2":[24.5,48.9],"route":0}]
+13:57:21.546 > No route found to node 1 from node 2
+13:57:21.554 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:22.710 > TX,5161135,1264,0,0,0,S,0,1,483,42,-99,8
+13:57:23.019 > 
+13:57:23.019 > SIM -> [{"2":[24.5,48.5],"route":1}]
+13:57:23.614 > TX,5162049,1265,1,-1,0,S,0,0,142,42,-96,9
+13:57:24.604 > 
+13:57:24.604 > SIM -> [{"2":[24.4,48.4],"route":1}]
+13:57:25.413 > TX,5163836,1266,1,-1,0,S,0,0,344,42,-97,9
+13:57:26.154 > 
+13:57:26.154 > SIM -> [{"2":[24.5,48.8],"route":1}]
+13:57:27.109 > TX,5165531,1267,1,-1,0,S,0,1,482,42,-96,9
+13:57:27.652 > Updating routing table...
+13:57:27.652 > Found route to node 1 via next hop 1
+13:57:27.652 > Checkpoint - route is null for node: 2
+13:57:27.652 > Found route to node 3 via next hop 3
+13:57:27.676 > 
+13:57:27.676 > SIM -> [{"2":[24.2,49.3],"route":1}]
+13:57:28.695 > Error in sending! Cause: unable to deliver
+13:57:28.868 > TX,5167291,1268,1,-1,0,F,5,1,913,42,-101,9
+13:57:29.101 > 
+13:57:29.102 > SIM -> [{"2":[24.2,49.6],"route":0}]
+13:57:29.102 > No route found to node 1 from node 2
+13:57:29.108 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:33.153 > TX,5171577,1269,0,2,0,N,0,0,0,29,0,0
+13:57:33.232 > 
+13:57:33.232 > SIM -> [{"2":[24.5,50.1],"route":0}]
+13:57:33.232 > No route found to node 1 from node 2
+13:57:33.238 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:34.733 > TX,5173157,1270,0,0,1,S,0,0,141,42,-100,9
+13:57:34.807 > 
+13:57:34.807 > SIM -> [{"2":[24.5,50.3],"route":1}]
+13:57:35.708 > Error in sending! Cause: unable to deliver
+13:57:35.877 > TX,5174301,1271,1,-1,0,F,5,1,780,42,-101,9
+13:57:36.234 > 
+13:57:36.248 > SIM -> [{"2":[24.8,50.8],"route":0}]
+13:57:36.248 > No route found to node 1 from node 2
+13:57:36.248 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:40.297 > TX,5178723,1272,0,2,0,N,0,0,0,29,0,0
+13:57:40.378 > Updating routing table...
+13:57:40.378 > Checkpoint - route is null for node: 1
+13:57:40.379 > Checkpoint - route is null for node: 2
+13:57:40.379 > Found route to node 3 via next hop 3
+13:57:40.387 > 
+13:57:40.387 > SIM -> [{"2":[25.0,51.3],"route":0}]
+13:57:40.387 > No route found to node 1 from node 2
+13:57:40.395 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:44.440 > TX,5182865,1273,0,2,0,N,0,0,0,29,0,0
+13:57:44.519 > 
+13:57:44.519 > SIM -> [{"2":[25.0,51.4],"route":0}]
+13:57:44.519 > No route found to node 1 from node 2
+13:57:44.519 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:48.571 > TX,5186997,1274,0,2,0,N,0,0,0,29,0,0
+13:57:48.651 > 
+13:57:48.651 > SIM -> [{"2":[25.1,51.2],"route":0}]
+13:57:48.651 > No route found to node 1 from node 2
+13:57:48.655 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:50.009 > TX,5188435,1275,0,0,1,S,0,0,141,42,-97,9
+13:57:50.089 > Updating routing table...
+13:57:50.091 > Found route to node 1 via next hop 1
+13:57:50.093 > Checkpoint - route is null for node: 2
+13:57:50.093 > Found route to node 3 via next hop 3
+13:57:50.102 > 
+13:57:50.102 > SIM -> [{"2":[24.9,50.9],"route":1}]
+13:57:51.407 > TX,5189830,1276,1,-1,0,S,0,0,844,42,-96,9
+13:57:51.477 > 
+13:57:51.477 > SIM -> [{"2":[25.2,50.5],"route":1}]
+13:57:52.798 > Error in sending! Cause: unable to deliver
+13:57:52.959 > TX,5191390,1277,1,-1,0,F,5,1,1197,42,-87,10
+13:57:53.121 > 
+13:57:53.121 > SIM -> [{"2":[25.4,50.4],"route":0}]
+13:57:53.121 > No route found to node 1 from node 2
+13:57:53.127 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:57:57.177 > TX,5195600,1278,0,2,0,N,0,0,0,29,0,0
+13:57:57.256 > 
+13:57:57.256 > SIM -> [{"2":[25.3,50.1],"route":0}]
+13:57:57.256 > No route found to node 1 from node 2
+13:57:57.260 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:01.309 > TX,5199732,1279,0,2,0,N,0,0,0,29,0,0
+13:58:01.384 > 
+13:58:01.384 > SIM -> [{"2":[25.2,49.9],"route":0}]
+13:58:01.384 > No route found to node 1 from node 2
+13:58:01.391 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:05.440 > TX,5203863,1280,0,2,0,N,0,0,0,29,0,0
+13:58:05.519 > Updating routing table...
+13:58:05.519 > Checkpoint - route is null for node: 1
+13:58:05.525 > Checkpoint - route is null for node: 2
+13:58:05.525 > Found route to node 3 via next hop 3
+13:58:05.530 > 
+13:58:05.530 > SIM -> [{"2":[25.2,50.1],"route":0}]
+13:58:05.530 > No route found to node 1 from node 2
+13:58:05.536 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:06.838 > TX,5205259,1281,0,0,0,S,0,1,626,42,-95,9
+13:58:07.146 > 
+13:58:07.147 > SIM -> [{"2":[25.3,49.7],"route":1}]
+13:58:07.746 > TX,5206174,1282,1,-1,0,S,0,0,143,42,-95,9
+13:58:08.656 > 
+13:58:08.656 > SIM -> [{"2":[25.4,49.8],"route":1}]
+13:58:09.265 > TX,5207689,1283,1,-1,0,S,0,0,142,42,-95,8
+13:58:10.265 > 
+13:58:10.265 > SIM -> [{"2":[25.6,49.7],"route":1}]
+13:58:10.863 > TX,5209295,1284,1,-1,0,S,0,0,142,42,-99,9
+13:58:11.622 > 
+13:58:11.622 > SIM -> [{"2":[25.9,49.4],"route":1}]
+13:58:12.219 > TX,5210655,1285,1,-1,0,S,0,0,142,42,-93,8
+13:58:12.465 > Updating routing table...
+13:58:12.465 > Found route to node 1 via next hop 1
+13:58:12.472 > Checkpoint - route is null for node: 2
+13:58:12.472 > Found route to node 3 via next hop 3
+13:58:13.023 > 
+13:58:13.024 > SIM -> [{"2":[26.1,49.3],"route":1}]
+13:58:13.627 > TX,5212051,1286,1,-1,0,S,0,0,143,42,-96,8
+13:58:14.678 > 
+13:58:14.678 > SIM -> [{"2":[25.8,48.9],"route":1}]
+13:58:15.285 > TX,5213705,1287,1,-1,0,S,0,0,142,42,-98,9
+13:58:16.298 > 
+13:58:16.298 > SIM -> [{"2":[26.1,49.2],"route":1}]
+13:58:17.407 > Error in sending! Cause: unable to deliver
+13:58:17.572 > TX,5216000,1288,1,-1,0,F,5,1,993,42,-53,8
+13:58:17.889 > 
+13:58:17.892 > SIM -> [{"2":[26.3,48.9],"route":0}]
+13:58:17.892 > No route found to node 1 from node 2
+13:58:17.893 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:21.941 > TX,5220364,1289,0,2,0,N,0,0,0,29,0,0
+13:58:22.021 > 
+13:58:22.022 > SIM -> [{"2":[26.6,48.7],"route":0}]
+13:58:22.022 > No route found to node 1 from node 2
+13:58:22.025 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:26.073 > TX,5224495,1290,0,2,0,N,0,0,0,29,0,0
+13:58:26.153 > Updating routing table...
+13:58:26.153 > Checkpoint - route is null for node: 1
+13:58:26.160 > Checkpoint - route is null for node: 2
+13:58:26.160 > Found route to node 3 via next hop 3
+13:58:26.162 > 
+13:58:26.162 > SIM -> [{"2":[26.5,49.2],"route":0}]
+13:58:26.162 > No route found to node 1 from node 2
+13:58:26.169 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:30.216 > TX,5228638,1291,0,2,0,N,0,0,0,29,0,0
+13:58:30.293 > 
+13:58:30.293 > SIM -> [{"2":[26.8,49.6],"route":0}]
+13:58:30.293 > No route found to node 1 from node 2
+13:58:30.293 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:31.296 > Error in sending! Cause: unable to deliver
+13:58:31.478 > TX,5229899,1292,0,0,0,F,5,1,680,42,-100,9
+13:58:31.923 > 
+13:58:31.923 > SIM -> [{"2":[26.7,49.2],"route":0}]
+13:58:31.923 > No route found to node 1 from node 2
+13:58:31.923 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:33.877 > TX,5232297,1293,0,0,0,S,0,1,469,42,-100,8
+13:58:33.955 > Updating routing table...
+13:58:33.958 > Found route to node 1 via next hop 1
+13:58:33.961 > Checkpoint - route is null for node: 2
+13:58:33.963 > Found route to node 3 via next hop 3
+13:58:33.966 > 
+13:58:33.966 > SIM -> [{"2":[26.3,49.0],"route":1}]
+13:58:35.022 > TX,5233443,1294,1,-1,0,S,0,1,594,42,-98,8
+13:58:35.100 > 
+13:58:35.101 > SIM -> [{"2":[26.4,48.5],"route":1}]
+13:58:36.129 > TX,5234551,1295,1,-1,0,S,0,1,567,42,-95,8
+13:58:36.360 > 
+13:58:36.360 > SIM -> [{"2":[26.6,48.4],"route":1}]
+13:58:36.967 > TX,5235388,1296,1,-1,0,S,0,0,142,42,-96,9
+13:58:37.688 > 
+13:58:37.689 > SIM -> [{"2":[26.8,48.7],"route":1}]
+13:58:38.874 > TX,5237296,1297,1,-1,0,S,0,1,722,42,-97,9
+13:58:39.318 > 
+13:58:39.318 > SIM -> [{"2":[27.1,48.7],"route":1}]
+13:58:39.921 > TX,5238345,1298,1,-1,0,S,0,0,142,42,-96,9
+13:58:40.872 > 
+13:58:40.877 > SIM -> [{"2":[27.0,48.3],"route":1}]
+13:58:41.474 > TX,5239902,1299,1,-1,0,S,0,0,142,42,-96,9
+13:58:42.217 > 
+13:58:42.217 > SIM -> [{"2":[27.2,47.8],"route":1}]
+13:58:42.832 > TX,5241253,1300,1,-1,0,S,0,0,142,42,-97,9
+13:58:43.059 > Updating routing table...
+13:58:43.059 > Found route to node 1 via next hop 1
+13:58:43.071 > Checkpoint - route is null for node: 2
+13:58:43.074 > Found route to node 3 via next hop 3
+13:58:44.639 > 
+13:58:44.639 > SIM -> [{"2":[27.3,47.8],"route":1}]
+13:58:45.658 > TX,5244078,1301,1,-1,0,S,0,1,553,42,-96,9
+13:58:45.734 > 
+13:58:45.734 > SIM -> [{"2":[27.1,47.5],"route":1}]
+13:58:46.781 > TX,5245202,1302,1,-1,0,S,0,1,584,42,-93,9
+13:58:46.848 > 
+13:58:46.848 > SIM -> [{"2":[27.2,48.0],"route":1}]
+13:58:47.897 > TX,5246318,1303,1,-1,0,S,0,1,576,42,-96,9
+13:58:48.037 > 
+13:58:48.052 > SIM -> [{"2":[27.1,47.5],"route":1}]
+13:58:49.111 > TX,5247532,1304,1,-1,0,S,0,1,597,42,-95,9
+13:58:49.418 > 
+13:58:49.418 > SIM -> [{"2":[27.3,47.8],"route":1}]
+13:58:50.026 > TX,5248446,1305,1,-1,0,S,0,0,142,42,-93,9
+13:58:51.052 > 
+13:58:51.052 > SIM -> [{"2":[27.3,47.3],"route":1}]
+13:58:51.658 > TX,5250079,1306,1,-1,0,S,0,0,142,42,-95,9
+13:58:52.399 > 
+13:58:52.415 > SIM -> [{"2":[27.2,46.8],"route":1}]
+13:58:53.005 > TX,5251439,1307,1,-1,0,S,0,0,142,42,-96,9
+13:58:53.932 > 
+13:58:53.932 > SIM -> [{"2":[27.3,46.7],"route":1}]
+13:58:54.926 > Error in sending! Cause: unable to deliver
+13:58:55.104 > TX,5253524,1308,1,-1,0,F,5,1,878,42,-96,9
+13:58:55.179 > Updating routing table...
+13:58:55.179 > Checkpoint - route is null for node: 1
+13:58:55.186 > Checkpoint - route is null for node: 2
+13:58:55.186 > Found route to node 3 via next hop 3
+13:58:55.425 > 
+13:58:55.425 > SIM -> [{"2":[27.0,46.5],"route":0}]
+13:58:55.425 > No route found to node 1 from node 2
+13:58:55.431 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:58:59.473 > TX,5257899,1309,0,2,0,N,0,0,0,29,0,0
+13:58:59.554 > 
+13:58:59.554 > SIM -> [{"2":[27.3,46.8],"route":0}]
+13:58:59.554 > No route found to node 1 from node 2
+13:58:59.564 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:03.601 > TX,5262032,1310,0,2,0,N,0,0,0,29,0,0
+13:59:03.677 > 
+13:59:03.677 > SIM -> [{"2":[27.5,46.4],"route":0}]
+13:59:03.677 > No route found to node 1 from node 2
+13:59:03.695 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:05.723 > Error in sending! Cause: unable to deliver
+13:59:05.893 > TX,5264313,1311,0,0,0,F,5,1,804,42,-95,9
+13:59:05.971 > 
+13:59:05.971 > SIM -> [{"2":[27.3,46.6],"route":0}]
+13:59:05.971 > No route found to node 1 from node 2
+13:59:05.978 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:10.023 > TX,5268445,1312,0,2,0,N,0,0,0,29,0,0
+13:59:10.102 > Updating routing table...
+13:59:10.102 > Checkpoint - route is null for node: 1
+13:59:10.109 > Checkpoint - route is null for node: 2
+13:59:10.109 > Found route to node 3 via next hop 3
+13:59:10.111 > 
+13:59:10.111 > SIM -> [{"2":[27.6,46.9],"route":0}]
+13:59:10.111 > No route found to node 1 from node 2
+13:59:10.111 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:14.166 > TX,5272587,1313,0,2,0,N,0,0,0,29,0,0
+13:59:14.245 > 
+13:59:14.245 > SIM -> [{"2":[27.9,46.9],"route":0}]
+13:59:14.245 > No route found to node 1 from node 2
+13:59:14.250 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:18.297 > TX,5276719,1314,0,2,0,N,0,0,0,29,0,0
+13:59:18.378 > Updating routing table...
+13:59:18.379 > Checkpoint - route is null for node: 1
+13:59:18.384 > Checkpoint - route is null for node: 2
+13:59:18.384 > Found route to node 3 via next hop 3
+13:59:18.388 > 
+13:59:18.388 > SIM -> [{"2":[27.9,46.8],"route":0}]
+13:59:18.388 > No route found to node 1 from node 2
+13:59:18.394 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:22.440 > TX,5280861,1315,0,2,0,N,0,0,0,29,0,0
+13:59:22.520 > 
+13:59:22.521 > SIM -> [{"2":[27.9,46.8],"route":0}]
+13:59:22.521 > No route found to node 1 from node 2
+13:59:22.526 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:23.805 > TX,5282225,1316,0,5,1,N,0,0,0,29,0,0
+13:59:23.961 > 
+13:59:23.961 > SIM -> [{"2":[27.6,46.8],"route":0}]
+13:59:23.961 > No route found to node 1 from node 2
+13:59:23.967 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:28.004 > TX,5286434,1317,0,2,0,N,0,0,0,29,0,0
+13:59:28.083 > 
+13:59:28.083 > SIM -> [{"2":[27.7,46.5],"route":0}]
+13:59:28.083 > No route found to node 1 from node 2
+13:59:28.099 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:32.146 > TX,5290565,1318,0,2,0,N,0,0,0,29,0,0
+13:59:32.218 > Updating routing table...
+13:59:32.226 > Checkpoint - route is null for node: 1
+13:59:32.228 > Checkpoint - route is null for node: 2
+13:59:32.228 > Found route to node 3 via next hop 3
+13:59:32.236 > 
+13:59:32.236 > SIM -> [{"2":[27.5,46.2],"route":0}]
+13:59:32.236 > No route found to node 1 from node 2
+13:59:32.241 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:36.288 > TX,5294707,1319,0,2,0,N,0,0,0,29,0,0
+13:59:36.366 > 
+13:59:36.368 > SIM -> [{"2":[27.3,45.9],"route":0}]
+13:59:36.368 > No route found to node 1 from node 2
+13:59:36.372 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:40.820 > TX,5299241,1320,0,2,0,N,0,0,0,29,0,0
+13:59:40.900 > Updating routing table...
+13:59:40.902 > Checkpoint - route is null for node: 1
+13:59:40.904 > Checkpoint - route is null for node: 2
+13:59:40.904 > Found route to node 3 via next hop 3
+13:59:40.904 > 
+13:59:40.904 > SIM -> [{"2":[27.5,45.6],"route":0}]
+13:59:40.904 > No route found to node 1 from node 2
+13:59:40.918 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:44.963 > TX,5303383,1321,0,2,0,N,0,0,0,29,0,0
+13:59:45.043 > 
+13:59:45.043 > SIM -> [{"2":[27.8,45.8],"route":0}]
+13:59:45.043 > No route found to node 1 from node 2
+13:59:45.049 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:46.279 > TX,5304697,1322,0,0,0,S,0,1,555,42,-109,3
+13:59:46.429 > 
+13:59:46.434 > SIM -> [{"2":[27.6,46.1],"route":1}]
+13:59:47.401 > TX,5305820,1323,1,-1,0,S,0,1,498,42,-112,-1
+13:59:47.762 > 
+13:59:47.762 > SIM -> [{"2":[27.3,46.2],"route":1}]
+13:59:48.364 > TX,5306797,1324,1,-1,0,S,0,0,142,42,-125,-3
+13:59:49.287 > 
+13:59:49.287 > SIM -> [{"2":[27.2,46.6],"route":1}]
+13:59:50.152 > Error in sending! Cause: unable to deliver
+13:59:50.317 > TX,5308747,1325,1,-1,0,F,5,1,754,42,-125,-3
+13:59:50.397 > Updating routing table...
+13:59:50.397 > Checkpoint - route is null for node: 1
+13:59:50.413 > Checkpoint - route is null for node: 2
+13:59:50.413 > Found route to node 3 via next hop 3
+13:59:50.773 > 
+13:59:50.773 > SIM -> [{"2":[27.4,46.8],"route":0}]
+13:59:50.773 > No route found to node 1 from node 2
+13:59:50.779 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+13:59:52.076 > TX,5310502,1326,0,0,0,S,0,1,627,42,-104,6
+13:59:52.457 > 
+13:59:52.458 > SIM -> [{"2":[26.9,46.3],"route":1}]
+13:59:53.069 > TX,5311488,1327,1,-1,0,S,0,0,142,42,-103,9
+13:59:53.965 > 
+13:59:53.980 > SIM -> [{"2":[26.6,45.8],"route":1}]
+13:59:54.591 > TX,5313010,1328,1,-1,0,S,0,0,142,42,-104,8
+13:59:55.410 > 
+13:59:55.410 > SIM -> [{"2":[26.3,46.2],"route":1}]
+13:59:56.025 > TX,5314443,1329,1,-1,0,S,0,0,142,42,-106,7
+13:59:57.040 > 
+13:59:57.041 > SIM -> [{"2":[26.3,46.2],"route":1}]
+13:59:57.654 > TX,5316072,1330,1,-1,0,S,0,0,142,42,-103,6
+13:59:58.480 > 
+13:59:58.480 > SIM -> [{"2":[26.5,46.7],"route":1}]
+13:59:59.090 > TX,5317512,1331,1,-1,0,S,0,0,142,42,-105,6
+13:59:59.867 > 
+13:59:59.873 > SIM -> [{"2":[26.5,46.6],"route":1}]
+14:00:00.479 > TX,5318897,1332,1,-1,0,S,0,0,143,42,-108,2
+14:00:01.273 > 
+14:00:01.273 > SIM -> [{"2":[26.5,46.4],"route":1}]
+14:00:01.885 > TX,5320304,1333,1,-1,0,S,0,0,143,42,-106,6
+14:00:01.965 > Updating routing table...
+14:00:01.966 > Found route to node 1 via next hop 1
+14:00:01.971 > Checkpoint - route is null for node: 2
+14:00:01.971 > Found route to node 3 via next hop 3
+14:00:02.654 > 
+14:00:02.654 > SIM -> [{"2":[26.8,46.7],"route":1}]
+14:00:03.268 > TX,5321685,1334,1,-1,0,S,0,0,143,42,-105,4
+14:00:04.055 > 
+14:00:04.055 > SIM -> [{"2":[27.0,46.8],"route":1}]
+14:00:04.661 > TX,5323079,1335,1,-1,0,S,0,0,143,42,-103,8
+14:00:05.632 > 
+14:00:05.633 > SIM -> [{"2":[27.3,46.3],"route":1}]
+14:00:06.245 > TX,5324663,1336,1,-1,0,S,0,0,143,42,-104,6
+14:00:07.161 > 
+14:00:07.161 > SIM -> [{"2":[27.6,46.8],"route":1}]
+14:00:07.777 > TX,5326195,1337,1,-1,0,S,0,0,142,42,-105,8
+14:00:08.843 > 
+14:00:08.843 > SIM -> [{"2":[27.8,46.3],"route":1}]
+14:00:10.645 > TX,5329074,1338,1,-1,0,S,0,1,1339,42,-106,9
+14:00:10.725 > 
+14:00:10.725 > SIM -> [{"2":[27.7,46.0],"route":1}]
+14:00:11.650 > TX,5330078,1339,1,-1,0,S,0,1,463,42,-105,7
+14:00:11.729 > 
+14:00:11.729 > SIM -> [{"2":[27.5,45.9],"route":1}]
+14:00:12.827 > TX,5331248,1340,1,-1,0,S,0,1,622,42,-106,8
+14:00:13.135 > 
+14:00:13.135 > SIM -> [{"2":[27.3,46.0],"route":1}]
+14:00:13.752 > TX,5332175,1341,1,-1,0,S,0,0,142,42,-105,7
+14:00:14.224 > Updating routing table...
+14:00:14.224 > Found route to node 1 via next hop 1
+14:00:14.224 > Checkpoint - route is null for node: 2
+14:00:14.224 > Found route to node 3 via next hop 3
+14:00:14.789 > 
+14:00:14.791 > SIM -> [{"2":[27.0,46.2],"route":1}]
+14:00:15.395 > TX,5333820,1342,1,-1,0,S,0,0,142,42,-111,4
+14:00:16.403 > 
+14:00:16.403 > SIM -> [{"2":[26.7,46.1],"route":1}]
+14:00:17.279 > Error in sending! Cause: unable to deliver
+14:00:17.456 > TX,5335872,1343,1,-1,0,F,5,1,762,42,-109,5
+14:00:17.772 > 
+14:00:17.772 > SIM -> [{"2":[26.7,46.1],"route":0}]
+14:00:17.772 > No route found to node 1 from node 2
+14:00:17.781 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:00:19.830 > TX,5338253,1344,0,0,0,S,0,1,472,42,-108,4
+14:00:19.900 > 
+14:00:19.915 > SIM -> [{"2":[26.5,46.1],"route":1}]
+14:00:20.914 > TX,5339331,1345,1,-1,0,S,0,1,536,42,-108,6
+14:00:20.989 > 
+14:00:20.989 > SIM -> [{"2":[26.8,46.4],"route":1}]
+14:00:21.972 > TX,5340395,1346,1,-1,0,S,0,1,516,42,-111,5
+14:00:22.052 > 
+14:00:22.052 > SIM -> [{"2":[26.6,46.1],"route":1}]
+14:00:23.037 > TX,5341467,1347,1,-1,0,S,0,1,524,42,-109,5
+14:00:23.731 > 
+14:00:23.731 > SIM -> [{"2":[26.4,46.3],"route":1}]
+14:00:24.345 > TX,5342761,1348,1,-1,0,S,0,0,142,42,-105,7
+14:00:25.353 > 
+14:00:25.353 > SIM -> [{"2":[26.6,46.3],"route":1}]
+14:00:26.360 > Error in sending! Cause: unable to deliver
+14:00:26.541 > TX,5344962,1349,1,-1,0,F,5,1,898,42,-114,0
+14:00:26.918 > 
+14:00:26.920 > SIM -> [{"2":[26.8,46.2],"route":0}]
+14:00:26.920 > No route found to node 1 from node 2
+14:00:26.920 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:00:30.967 > TX,5349384,1350,0,2,0,N,0,0,0,29,0,0
+14:00:31.037 > Updating routing table...
+14:00:31.037 > Checkpoint - route is null for node: 1
+14:00:31.037 > Checkpoint - route is null for node: 2
+14:00:31.037 > Found route to node 3 via next hop 3
+14:00:31.055 > 
+14:00:31.055 > SIM -> [{"2":[26.9,45.9],"route":0}]
+14:00:31.055 > No route found to node 1 from node 2
+14:00:31.062 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:00:35.108 > TX,5353526,1351,0,2,0,N,0,0,0,29,0,0
+14:00:35.186 > 
+14:00:35.192 > SIM -> [{"2":[26.7,46.0],"route":0}]
+14:00:35.192 > No route found to node 1 from node 2
+14:00:35.192 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:00:39.240 > TX,5357658,1352,0,2,0,N,0,0,0,29,0,0
+14:00:39.313 > Updating routing table...
+14:00:39.313 > Checkpoint - route is null for node: 1
+14:00:39.313 > Checkpoint - route is null for node: 2
+14:00:39.313 > Found route to node 3 via next hop 3
+14:00:39.329 > 
+14:00:39.329 > SIM -> [{"2":[27.0,45.7],"route":0}]
+14:00:39.329 > No route found to node 1 from node 2
+14:00:39.329 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:00:41.496 > TX,5359914,1353,0,0,1,S,0,1,591,42,-113,5
+14:00:41.575 > 
+14:00:41.575 > SIM -> [{"2":[26.4,45.8],"route":1}]
+14:00:42.559 > TX,5360983,1354,1,-1,0,S,0,1,521,42,-109,6
+14:00:42.644 > 
+14:00:42.645 > SIM -> [{"2":[26.2,46.0],"route":1}]
+14:00:43.639 > TX,5362056,1355,1,-1,0,S,0,1,525,42,-107,6
+14:00:43.711 > 
+14:00:43.718 > SIM -> [{"2":[26.4,46.5],"route":1}]
+14:00:44.727 > TX,5363147,1356,1,-1,0,S,0,1,543,42,-105,3
+14:00:45.202 > 
+14:00:45.202 > SIM -> [{"2":[26.5,46.9],"route":1}]
+14:00:45.816 > TX,5364234,1357,1,-1,0,S,0,0,142,42,-106,5
+14:00:46.875 > 
+14:00:46.875 > SIM -> [{"2":[26.2,47.0],"route":1}]
+14:00:47.482 > TX,5365906,1358,1,-1,0,S,0,0,142,42,-105,3
+14:00:48.491 > 
+14:00:48.491 > SIM -> [{"2":[26.5,46.5],"route":1}]
+14:00:49.108 > TX,5367524,1359,1,-1,0,S,0,0,142,42,-100,7
+14:00:49.262 > Updating routing table...
+14:00:49.262 > Found route to node 1 via next hop 1
+14:00:49.269 > Checkpoint - route is null for node: 2
+14:00:49.269 > Found route to node 3 via next hop 3
+14:00:49.919 > 
+14:00:49.926 > SIM -> [{"2":[26.5,46.5],"route":1}]
+14:00:51.200 > Error in sending! Cause: unable to deliver
+14:00:51.370 > TX,5369790,1360,1,-1,0,F,5,1,1163,42,-101,8
+14:00:51.530 > 
+14:00:51.530 > SIM -> [{"2":[26.8,46.4],"route":0}]
+14:00:51.530 > No route found to node 1 from node 2
+14:00:51.530 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:00:53.172 > TX,5371589,1361,0,0,0,S,0,1,605,42,-99,8
+14:00:53.249 > 
+14:00:53.250 > SIM -> [{"2":[26.7,45.6],"route":1}]
+14:00:54.236 > TX,5372652,1362,1,-1,0,S,0,1,515,42,-103,5
+14:00:54.463 > 
+14:00:54.468 > SIM -> [{"2":[26.5,46.1],"route":1}]
+14:00:55.080 > TX,5373497,1363,1,-1,0,S,0,0,142,42,-108,3
+14:00:56.105 > 
+14:00:56.105 > SIM -> [{"2":[26.2,45.8],"route":1}]
+14:00:56.709 > TX,5375128,1364,1,-1,0,S,0,0,142,42,-98,9
+14:00:57.457 > 
+14:00:57.457 > SIM -> [{"2":[26.5,45.3],"route":1}]
+14:00:59.222 > Error in sending! Cause: unable to deliver
+14:00:59.392 > TX,5377808,1365,1,-1,0,F,5,1,1646,42,-45,9
+14:00:59.470 > 
+14:00:59.470 > SIM -> [{"2":[26.6,45.4],"route":0}]
+14:00:59.470 > No route found to node 1 from node 2
+14:00:59.473 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:03.509 > TX,5381940,1366,0,2,0,N,0,0,0,29,0,0
+14:01:03.602 > Updating routing table...
+14:01:03.603 > Checkpoint - route is null for node: 1
+14:01:03.608 > Checkpoint - route is null for node: 2
+14:01:03.608 > Found route to node 3 via next hop 3
+14:01:03.614 > 
+14:01:03.614 > SIM -> [{"2":[26.4,45.8],"route":0}]
+14:01:03.614 > No route found to node 1 from node 2
+14:01:03.620 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:07.666 > TX,5386082,1367,0,2,0,N,0,0,0,29,0,0
+14:01:07.743 > 
+14:01:07.745 > SIM -> [{"2":[26.4,45.7],"route":0}]
+14:01:07.745 > No route found to node 1 from node 2
+14:01:07.750 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:11.797 > TX,5390214,1368,0,2,0,N,0,0,0,29,0,0
+14:01:11.877 > 
+14:01:11.877 > SIM -> [{"2":[26.4,46.1],"route":0}]
+14:01:11.877 > No route found to node 1 from node 2
+14:01:11.881 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:13.081 > TX,5391497,1369,0,0,0,S,0,1,524,42,-106,3
+14:01:13.157 > Updating routing table...
+14:01:13.157 > Found route to node 1 via next hop 1
+14:01:13.166 > Checkpoint - route is null for node: 2
+14:01:13.166 > Found route to node 3 via next hop 3
+14:01:13.400 > 
+14:01:13.400 > SIM -> [{"2":[26.3,45.8],"route":1}]
+14:01:14.014 > TX,5392430,1370,1,-1,0,S,0,0,142,42,-102,5
+14:01:14.728 > 
+14:01:14.728 > SIM -> [{"2":[26.6,46.3],"route":1}]
+14:01:16.798 > Error in sending! Cause: unable to deliver
+14:01:16.974 > TX,5395390,1371,1,-1,0,F,5,1,1958,42,-48,10
+14:01:17.051 > 
+14:01:17.051 > SIM -> [{"2":[26.6,46.2],"route":0}]
+14:01:17.051 > No route found to node 1 from node 2
+14:01:17.059 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:18.427 > TX,5396856,1372,0,0,0,S,0,1,496,42,-104,8
+14:01:18.517 > 
+14:01:18.519 > SIM -> [{"2":[26.6,46.2],"route":1}]
+14:01:19.558 > TX,5397975,1373,1,-1,0,S,0,1,578,42,-105,6
+14:01:19.633 > 
+14:01:19.633 > SIM -> [{"2":[26.6,46.2],"route":1}]
+14:01:20.648 > Error in sending! Cause: unable to deliver
+14:01:20.826 > TX,5399241,1374,1,-1,0,F,5,1,903,42,-48,9
+14:01:20.905 > 
+14:01:20.905 > SIM -> [{"2":[26.5,45.7],"route":0}]
+14:01:20.905 > No route found to node 1 from node 2
+14:01:20.910 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:22.055 > TX,5400470,1375,0,0,0,S,0,1,462,42,-112,7
+14:01:22.132 > 
+14:01:22.132 > SIM -> [{"2":[27.1,45.8],"route":1}]
+14:01:23.219 > TX,5401636,1376,1,-1,0,S,0,1,618,42,-109,2
+14:01:23.707 > 
+14:01:23.709 > SIM -> [{"2":[27.4,45.4],"route":1}]
+14:01:24.313 > TX,5402737,1377,1,-1,0,S,0,0,142,42,-109,4
+14:01:25.044 > 
+14:01:25.048 > SIM -> [{"2":[27.3,45.9],"route":1}]
+14:01:25.654 > TX,5404072,1378,1,-1,0,S,0,0,142,42,-111,2
+14:01:25.730 > Updating routing table...
+14:01:25.730 > Found route to node 1 via next hop 1
+14:01:25.730 > Checkpoint - route is null for node: 2
+14:01:25.730 > Found route to node 3 via next hop 3
+14:01:26.469 > 
+14:01:26.469 > SIM -> [{"2":[27.1,45.7],"route":1}]
+14:01:27.069 > TX,5405498,1379,1,-1,0,S,0,0,142,42,-112,5
+14:01:27.926 > 
+14:01:27.926 > SIM -> [{"2":[26.9,46.1],"route":1}]
+14:01:29.985 > TX,5408414,1380,1,-1,0,S,0,1,1599,42,-106,6
+14:01:30.069 > 
+14:01:30.078 > SIM -> [{"2":[26.6,46.3],"route":1}]
+14:01:31.448 > Error in sending! Cause: unable to deliver
+14:01:31.626 > TX,5410045,1381,1,-1,0,F,5,1,1269,42,-113,6
+14:01:31.709 > 
+14:01:31.709 > SIM -> [{"2":[26.3,46.6],"route":0}]
+14:01:31.709 > No route found to node 1 from node 2
+14:01:31.709 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:36.056 > TX,5414479,1382,0,2,0,N,0,0,0,29,0,0
+14:01:36.142 > 
+14:01:36.142 > SIM -> [{"2":[26.5,46.2],"route":0}]
+14:01:36.142 > No route found to node 1 from node 2
+14:01:36.148 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:40.195 > TX,5418611,1383,0,2,0,N,0,0,0,29,0,0
+14:01:40.275 > Updating routing table...
+14:01:40.275 > Checkpoint - route is null for node: 1
+14:01:40.277 > Checkpoint - route is null for node: 2
+14:01:40.277 > Found route to node 3 via next hop 3
+14:01:40.286 > 
+14:01:40.286 > SIM -> [{"2":[26.3,46.2],"route":0}]
+14:01:40.286 > No route found to node 1 from node 2
+14:01:40.291 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:41.564 > TX,5419980,1384,0,0,0,S,0,1,598,42,-106,4
+14:01:41.639 > 
+14:01:41.639 > SIM -> [{"2":[26.5,46.0],"route":1}]
+14:01:42.617 > Error in sending! Cause: unable to deliver
+14:01:42.787 > TX,5421201,1385,1,-1,0,F,5,1,858,42,-106,4
+14:01:43.097 > 
+14:01:43.097 > SIM -> [{"2":[26.3,45.6],"route":0}]
+14:01:43.097 > No route found to node 1 from node 2
+14:01:43.104 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:47.150 > TX,5425566,1386,0,2,0,N,0,0,0,29,0,0
+14:01:47.229 > 
+14:01:47.229 > SIM -> [{"2":[26.0,45.7],"route":0}]
+14:01:47.229 > No route found to node 1 from node 2
+14:01:47.237 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:48.859 > TX,5427275,1387,0,0,0,S,0,1,524,42,-108,0
+14:01:48.937 > 
+14:01:48.937 > SIM -> [{"2":[26.5,46.0],"route":1}]
+14:01:49.916 > Error in sending! Cause: unable to deliver
+14:01:50.097 > TX,5428512,1388,1,-1,0,F,5,1,873,42,-53,9
+14:01:50.177 > Updating routing table...
+14:01:50.177 > Checkpoint - route is null for node: 1
+14:01:50.183 > Checkpoint - route is null for node: 2
+14:01:50.183 > Found route to node 3 via next hop 3
+14:01:50.249 > 
+14:01:50.265 > SIM -> [{"2":[26.2,46.2],"route":0}]
+14:01:50.265 > No route found to node 1 from node 2
+14:01:50.265 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:01:51.867 > TX,5430282,1389,0,0,0,S,0,1,613,42,-109,4
+14:01:51.935 > 
+14:01:51.935 > SIM -> [{"2":[26.3,46.8],"route":1}]
+14:01:52.936 > TX,5431349,1390,1,-1,0,S,0,1,519,42,-109,4
+14:01:53.297 > 
+14:01:53.297 > SIM -> [{"2":[26.4,46.7],"route":1}]
+14:01:53.915 > TX,5432330,1391,1,-1,0,S,0,0,142,42,-108,5
+14:01:54.916 > 
+14:01:54.916 > SIM -> [{"2":[26.1,46.3],"route":1}]
+14:01:55.529 > TX,5433949,1392,1,-1,0,S,0,0,142,42,-101,7
+14:01:56.360 > 
+14:01:56.360 > SIM -> [{"2":[25.9,46.6],"route":1}]
+14:01:56.975 > TX,5435401,1393,1,-1,0,S,0,0,143,42,-100,9
+14:01:57.704 > 
+14:01:57.704 > SIM -> [{"2":[26.2,46.6],"route":1}]
+14:01:58.317 > TX,5436731,1394,1,-1,0,S,0,0,142,42,-100,9
+14:01:59.035 > 
+14:01:59.035 > SIM -> [{"2":[26.2,46.5],"route":1}]
+14:01:59.632 > TX,5438057,1395,1,-1,0,S,0,0,143,42,-100,8
+14:02:00.430 > 
+14:02:00.432 > SIM -> [{"2":[26.5,46.7],"route":1}]
+14:02:01.043 > TX,5439458,1396,1,-1,0,S,0,0,142,42,-100,9
+14:02:01.354 > Updating routing table...
+14:02:01.354 > Found route to node 1 via next hop 1
+14:02:01.360 > Checkpoint - route is null for node: 2
+14:02:01.360 > Found route to node 3 via next hop 3
+14:02:02.113 > 
+14:02:02.113 > SIM -> [{"2":[26.3,46.8],"route":1}]
+14:02:02.726 > TX,5441140,1397,1,-1,0,S,0,0,142,42,-100,7
+14:02:03.598 > 
+14:02:03.598 > SIM -> [{"2":[26.1,46.9],"route":1}]
+14:02:04.605 > TX,5443021,1398,1,-1,0,S,0,0,544,42,-107,5
+14:02:05.278 > 
+14:02:05.278 > SIM -> [{"2":[26.1,47.3],"route":1}]
+14:02:06.973 > Error in sending! Cause: unable to deliver
+14:02:07.146 > TX,5445559,1399,1,-1,0,F,5,1,1578,42,-43,10
+14:02:07.223 > 
+14:02:07.223 > SIM -> [{"2":[26.2,46.9],"route":0}]
+14:02:07.223 > No route found to node 1 from node 2
+14:02:07.230 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:11.276 > TX,5449691,1400,0,2,0,N,0,0,0,29,0,0
+14:02:11.356 > 
+14:02:11.357 > SIM -> [{"2":[26.2,46.7],"route":0}]
+14:02:11.357 > No route found to node 1 from node 2
+14:02:11.362 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:15.408 > TX,5453822,1401,0,2,0,N,0,0,0,29,0,0
+14:02:15.487 > Updating routing table...
+14:02:15.487 > Checkpoint - route is null for node: 1
+14:02:15.489 > Checkpoint - route is null for node: 2
+14:02:15.489 > Found route to node 3 via next hop 3
+14:02:15.489 > 
+14:02:15.489 > SIM -> [{"2":[26.5,46.7],"route":0}]
+14:02:15.489 > No route found to node 1 from node 2
+14:02:15.504 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:19.550 > TX,5457964,1402,0,2,0,N,0,0,0,29,0,0
+14:02:19.628 > 
+14:02:19.632 > SIM -> [{"2":[26.2,46.3],"route":0}]
+14:02:19.632 > No route found to node 1 from node 2
+14:02:19.636 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:23.681 > TX,5462097,1403,0,2,0,N,0,0,0,29,0,0
+14:02:23.762 > 
+14:02:23.762 > SIM -> [{"2":[25.9,46.0],"route":0}]
+14:02:23.762 > No route found to node 1 from node 2
+14:02:23.768 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:25.560 > Error in sending! Cause: unable to deliver
+14:02:25.726 > TX,5464142,1404,0,0,0,F,5,1,1464,42,-49,9
+14:02:25.803 > Updating routing table...
+14:02:25.803 > Checkpoint - route is null for node: 1
+14:02:25.814 > Checkpoint - route is null for node: 2
+14:02:25.814 > Found route to node 3 via next hop 3
+14:02:25.817 > 
+14:02:25.817 > SIM -> [{"2":[25.4,46.0],"route":0}]
+14:02:25.817 > No route found to node 1 from node 2
+14:02:25.817 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:30.273 > TX,5468687,1405,0,2,0,N,0,0,0,29,0,0
+14:02:30.350 > 
+14:02:30.350 > SIM -> [{"2":[25.6,45.7],"route":0}]
+14:02:30.350 > No route found to node 1 from node 2
+14:02:30.359 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:34.394 > TX,5472819,1406,0,2,0,N,0,0,0,29,0,0
+14:02:34.485 > 
+14:02:34.485 > SIM -> [{"2":[25.9,45.6],"route":0}]
+14:02:34.485 > No route found to node 1 from node 2
+14:02:34.491 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:35.774 > TX,5474186,1407,0,0,0,S,0,1,608,42,-100,9
+14:02:35.851 > Updating routing table...
+14:02:35.851 > Found route to node 1 via next hop 1
+14:02:35.860 > Checkpoint - route is null for node: 2
+14:02:35.860 > Found route to node 3 via next hop 3
+14:02:35.866 > 
+14:02:35.866 > SIM -> [{"2":[25.9,46.1],"route":1}]
+14:02:36.966 > TX,5475382,1408,1,-1,0,S,0,0,644,42,-88,9
+14:02:37.509 > 
+14:02:37.509 > SIM -> [{"2":[26.0,45.8],"route":1}]
+14:02:38.529 > Error in sending! Cause: unable to deliver
+14:02:38.696 > TX,5477114,1409,1,-1,0,F,5,1,902,42,-98,8
+14:02:39.098 > 
+14:02:39.099 > SIM -> [{"2":[26.0,45.5],"route":0}]
+14:02:39.099 > No route found to node 1 from node 2
+14:02:39.102 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:43.151 > TX,5481564,1410,0,2,0,N,0,0,0,29,0,0
+14:02:43.227 > 
+14:02:43.227 > SIM -> [{"2":[26.2,45.6],"route":0}]
+14:02:43.227 > No route found to node 1 from node 2
+14:02:43.227 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:44.392 > TX,5482806,1411,0,0,0,S,0,1,483,42,-105,7
+14:02:44.815 > 
+14:02:44.815 > SIM -> [{"2":[26.5,45.2],"route":1}]
+14:02:45.436 > TX,5483854,1412,1,-1,0,S,0,0,143,42,-107,5
+14:02:46.425 > 
+14:02:46.426 > SIM -> [{"2":[26.5,45.0],"route":1}]
+14:02:47.399 > Error in sending! Cause: unable to deliver
+14:02:47.567 > TX,5485988,1413,1,-1,0,F,5,1,864,42,-51,9
+14:02:47.654 > Updating routing table...
+14:02:47.654 > Checkpoint - route is null for node: 1
+14:02:47.660 > Checkpoint - route is null for node: 2
+14:02:47.660 > Found route to node 3 via next hop 3
+14:02:47.971 > 
+14:02:47.971 > SIM -> [{"2":[26.5,44.5],"route":0}]
+14:02:47.971 > No route found to node 1 from node 2
+14:02:47.971 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:52.026 > TX,5490439,1414,0,2,0,N,0,0,0,29,0,0
+14:02:52.104 > 
+14:02:52.104 > SIM -> [{"2":[26.3,44.7],"route":0}]
+14:02:52.104 > No route found to node 1 from node 2
+14:02:52.104 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:02:53.631 > TX,5492052,1415,0,0,0,S,0,1,478,42,-103,9
+14:02:53.717 > 
+14:02:53.717 > SIM -> [{"2":[26.6,44.4],"route":1}]
+14:02:54.641 > TX,5493066,1416,1,-1,0,S,0,1,473,42,-104,8
+14:02:54.806 > 
+14:02:54.806 > SIM -> [{"2":[26.5,44.5],"route":1}]
+14:02:55.814 > TX,5494235,1417,1,-1,0,S,0,1,544,42,-101,9
+14:02:56.213 > 
+14:02:56.213 > SIM -> [{"2":[26.4,44.0],"route":1}]
+14:02:56.821 > TX,5495239,1418,1,-1,0,S,0,0,142,42,-101,9
+14:02:57.643 > Updating routing table...
+14:02:57.643 > Found route to node 1 via next hop 1
+14:02:57.659 > Checkpoint - route is null for node: 2
+14:02:57.659 > Found route to node 3 via next hop 3
+14:02:57.659 > 
+14:02:57.659 > SIM -> [{"2":[26.1,44.4],"route":1}]
+14:02:58.271 > TX,5496683,1419,1,-1,0,S,0,0,142,42,-99,9
+14:02:58.976 > 
+14:02:58.976 > SIM -> [{"2":[25.9,44.9],"route":1}]
+14:02:59.916 > TX,5498328,1420,1,-1,0,S,0,1,473,42,-99,8
+14:03:00.548 > 
+14:03:00.548 > SIM -> [{"2":[25.8,45.4],"route":1}]
+14:03:01.392 > Error in sending! Cause: unable to deliver
+14:03:01.569 > TX,5499980,1421,1,-1,0,F,5,1,726,42,-99,9
+14:03:01.937 > 
+14:03:01.937 > SIM -> [{"2":[25.5,45.6],"route":0}]
+14:03:01.937 > No route found to node 1 from node 2
+14:03:01.940 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:03:06.448 > TX,5504861,1422,0,2,0,N,0,0,0,29,0,0
+14:03:06.527 > 
+14:03:06.527 > SIM -> [{"2":[25.4,45.3],"route":0}]
+14:03:06.527 > No route found to node 1 from node 2
+14:03:06.533 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:03:10.566 > TX,5508992,1423,0,2,0,N,0,0,0,29,0,0
+14:03:10.646 > Updating routing table...
+14:03:10.646 > Checkpoint - route is null for node: 1
+14:03:10.662 > Checkpoint - route is null for node: 2
+14:03:10.662 > Found route to node 3 via next hop 3
+14:03:10.671 > 
+14:03:10.671 > SIM -> [{"2":[25.1,45.2],"route":0}]
+14:03:10.671 > No route found to node 1 from node 2
+14:03:10.677 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:03:14.720 > TX,5513134,1424,0,2,0,N,0,0,0,29,0,0
+14:03:14.802 > 
+14:03:14.803 > SIM -> [{"2":[24.8,45.5],"route":0}]
+14:03:14.803 > No route found to node 1 from node 2
+14:03:14.808 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:03:18.846 > TX,5517266,1425,0,2,0,N,0,0,0,29,0,0
+14:03:18.931 > 
+14:03:18.931 > SIM -> [{"2":[24.8,45.7],"route":0}]
+14:03:18.931 > No route found to node 1 from node 2
+14:03:18.931 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+14:03:20.164 > TX,5518576,1426,0,0,0,S,0,1,551,42,-98,9
+14:03:20.625 > 
+14:03:20.628 > SIM -> [{"2":[24.6,45.8],"route":1}]
+14:03:21.223 > TX,5519643,1427,1,-1,0,S,0,0,142,42,-99,9
+14:03:22.014 > 
+14:03:22.014 > SIM -> [{"2":[24.9,45.4],"route":1}]
+14:03:22.621 > TX,5521032,1428,1,-1,0,S,0,0,143,42,-98,9
+14:03:22.699 > Updating routing table...
+14:03:22.699 > Found route to node 1 via next hop 1
+14:03:22.704 > Checkpoint - route is null for node: 2
+14:03:22.705 > Found route to node 3 via next hop 3
+14:03:23.656 > 
+14:03:23.656 > SIM -> [{"2":[24.7,45.8],"route":1}]
+14:03:24.261 > TX,5522673,1429,1,-1,0,S,0,0,142,42,-97,7
+14:03:25.127 > 
+14:03:25.129 > SIM -> [{"2":[24.9,45.5],"route":1}]
+14:03:25.740 > TX,5524152,1430,1,-1,0,S,0,0,142,42,-100,8
+14:03:26.461 > 
+14:03:26.461 > SIM -> [{"2":[24.6,45.9],"route":1}]
+14:03:27.070 > TX,5525485,1431,1,-1,0,S,0,0,142,42,-101,4
+14:03:27.800 > 
+14:03:27.807 > SIM -> [{"2":[24.5,46.2],"route":1}]
+14:03:28.418 > TX,5526828,1432,1,-1,0,S,0,0,142,42,-102,8
+14:03:29.411 > 
+14:03:29.415 > SIM -> [{"2":[24.7,46.4],"route":1}]
+14:03:30.015 > TX,5528429,1433,1,-1,0,S,0,0,142,42,-100,5
+14:03:30.949 > 
+14:03:30.949 > SIM -> [{"2":[25.0,45.9],"route":1}]
+14:03:31.561 > TX,5529977,1434,1,-1,0,S,0,0,142,42,-100,7
+14:03:32.560 > 
+14:03:32.560 > SIM -> [{"2":[25.1,46.4],"route":1}]
+14:03:33.185 > TX,5531595,1435,1,-1,0,S,0,0,143,42,-101,7
+14:03:34.144 > 
+14:03:34.144 > SIM -> [{"2":[25.4,46.2],"route":1}]

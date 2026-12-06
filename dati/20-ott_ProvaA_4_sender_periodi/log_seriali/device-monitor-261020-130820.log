@@ -1,0 +1,3248 @@
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2575078,2,4,-43,9
+From  2 -> received this: temp
+RX,2583261,2,4,-43,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.1],"route":1}]
+TX,2585527,162,1,-1,0,S,0,0,142,42,-91,9
+[RX] Listening...
+UPD,2585712,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2592051,2,4,-44,10
+From  2 -> received this: temp
+CFGCHG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=8000,upd=1,sensor=DHT22,singlehop=1,multihop=1,node=3
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2600944,2,4,-38,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.1],"route":1}]
+TX,2603165,163,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2603350,2,0,0,85
+RX,2608838,2,4,-39,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,2611469,164,1,-1,0,S,0,0,142,42,-91,9
+[RX] Listening...
+UPD,2611653,2,0,0,84
+RX,2616342,2,4,-44,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.1],"route":1}]
+TX,2619191,165,1,-1,0,S,0,0,279,42,-89,8
+[RX] Listening...
+UPD,2619537,2,0,0,246
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2625080,2,4,-43,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,2626072,166,1,-1,0,S,0,0,142,42,-92,9
+[RX] Listening...
+UPD,2626256,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2633282,2,4,-43,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,2634824,167,1,-1,0,S,0,0,246,42,-91,9
+[RX] Listening...
+UPD,2635009,2,0,0,85
+RX,2640423,2,4,-43,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,2643231,168,1,-1,0,S,0,0,250,42,-91,9
+[RX] Listening...
+UPD,2643416,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2647707,2,4,-39,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,2651720,169,1,-1,0,S,0,0,268,42,-89,9
+[RX] Listening...
+UPD,2651905,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2654757,2,4,-41,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.1],"route":1}]
+TX,2659953,170,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2660138,2,0,0,85
+RX,2662757,2,4,-41,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.9],"route":1}]
+TX,2667065,171,1,-1,0,S,0,0,142,42,-91,9
+[RX] Listening...
+UPD,2667250,2,0,0,85
+RX,2670823,2,4,-43,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,2676003,172,1,-1,0,S,0,0,275,42,-91,9
+[RX] Listening...
+UPD,2676188,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2678960,2,4,-41,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.7,65.9],"route":1}]
+TX,2684169,173,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2684381,2,0,0,112
+RX,2686881,2,4,-42,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,2692361,174,1,-1,0,S,0,0,142,42,-90,8
+[RX] Listening...
+UPD,2692545,2,0,0,84
+RX,2694210,2,4,-41,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,2700655,175,1,-1,0,S,0,0,142,42,-88,8
+[RX] Listening...
+UPD,2700839,2,0,0,84
+RX,2703245,2,4,-41,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,2708424,176,1,-1,0,S,0,0,233,42,-90,9
+[RX] Listening...
+UPD,2708875,2,0,0,351
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2711810,2,4,-42,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,2716532,177,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2716717,2,0,0,85
+RX,2719749,2,4,-42,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,2723787,178,1,-1,0,S,0,0,318,42,-90,9
+[RX] Listening...
+UPD,2723972,2,0,0,85
+RX,2727138,2,4,-42,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,2732362,179,1,-1,0,S,0,0,142,42,-88,8
+[RX] Listening...
+UPD,2732558,2,0,0,96
+RX,2734823,2,4,-42,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,2740723,180,1,-1,0,S,0,0,142,42,-87,8
+[RX] Listening...
+UPD,2740907,2,0,0,84
+RX,2742159,2,4,-42,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,2748999,181,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2751585,2,0,3,2486
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,2757668,182,1,-1,0,S,0,0,271,42,-89,9
+[RX] Listening...
+UPD,2759242,2,5,3,1474
+MH - Error in sending! Cause: unable to deliver
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,2760001,2,4,-41,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+TX,2764577,183,1,-1,0,S,0,0,143,42,-88,8
+[RX] Listening...
+UPD,2766209,2,5,3,1532
+MH - Error in sending! Cause: unable to deliver
+RX,2766444,2,4,-40,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+TX,2774598,184,1,-1,0,S,0,1,1337,42,-90,9
+[RX] Listening...
+UPD,2778742,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+TX,2782091,185,1,-1,0,S,0,2,816,42,-90,9
+[RX] Listening...
+UPD,2786235,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+TX,2789511,186,1,-1,0,S,0,2,873,42,-90,9
+[RX] Listening...
+UPD,2793655,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,2796306,187,1,-1,0,S,0,1,615,42,-90,9
+[RX] Listening...
+UPD,2800450,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,2803712,2,4,-41,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,2804858,188,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2805166,2,0,0,208
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,2814022,189,1,-1,0,S,0,3,1828,42,-90,9
+[RX] Listening...
+UPD,2814206,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,2821411,190,1,-1,0,S,0,0,1046,42,-80,10
+[RX] Listening...
+UPD,2821596,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,2829345,191,1,-1,0,S,0,0,143,42,-90,8
+[RX] Listening...
+UPD,2829529,2,0,0,85
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,2836571,192,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2837893,2,0,2,1223
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,66.0],"route":1}]
+TX,2844271,193,1,-1,0,S,0,0,310,42,-86,8
+[RX] Listening...
+UPD,2845587,2,0,2,1216
+
+DHT22 -> [{"3":[24.4,66.0],"route":1}]
+TX,2851578,194,1,-1,0,S,0,0,143,42,-87,8
+[RX] Listening...
+UPD,2853661,2,0,2,1983
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,66.0],"route":1}]
+TX,2858649,195,1,-1,0,S,0,0,143,42,-90,9
+[RX] Listening...
+UPD,2859782,2,0,1,1034
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,2865694,196,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2865878,2,0,0,84
+RX,2868806,2,4,-42,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,2873984,197,1,-1,0,S,0,0,142,42,-90,8
+[RX] Listening...
+UPD,2874168,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2876705,2,4,-42,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,2881079,198,1,-1,0,S,0,0,143,42,-90,9
+[RX] Listening...
+UPD,2881263,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2885102,2,4,-40,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,2889113,199,1,-1,0,S,0,0,173,42,-91,9
+[RX] Listening...
+UPD,2889298,2,0,0,85
+RX,2893530,2,4,-39,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.8],"route":1}]
+TX,2896135,200,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2896319,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2901466,2,4,-39,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,2903980,201,1,-1,0,S,0,0,143,42,-90,9
+[RX] Listening...
+UPD,2904164,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2908926,2,4,-43,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.9],"route":1}]
+TX,2911148,202,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2911333,2,0,0,85
+RX,2916875,2,4,-40,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.8],"route":1}]
+TX,2918321,203,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2918505,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.8],"route":1}]
+TX,2925762,204,1,-1,0,S,0,0,544,42,-89,9
+[RX] Listening...
+UPD,2926482,2,0,1,620
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.9],"route":1}]
+TX,2934674,205,1,-1,0,S,0,2,957,42,-91,9
+[RX] Listening...
+UPD,2934858,2,0,0,85
+
+DHT22 -> [{"3":[24.5,66.0],"route":1}]
+TX,2941230,206,1,-1,0,S,0,0,226,42,-90,9
+[RX] Listening...
+UPD,2942698,2,0,2,1368
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.8],"route":1}]
+TX,2948727,207,1,-1,0,S,0,0,229,42,-90,9
+[RX] Listening...
+UPD,2949985,2,0,1,1157
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.8],"route":1}]
+TX,2957509,208,1,-1,0,S,0,2,862,42,-89,9
+[RX] Listening...
+UPD,2957693,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.8],"route":1}]
+TX,2966118,209,1,-1,0,S,0,1,518,42,-91,9
+[RX] Listening...
+UPD,2966302,2,0,0,85
+RX,2973273,2,4,-43,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.2],"route":1}]
+TX,2974818,210,1,-1,0,S,0,0,218,42,-88,8
+[RX] Listening...
+UPD,2975003,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,2980410,2,4,-47,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,2981763,211,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,2981947,2,0,0,84
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+TX,2989694,212,1,-1,0,S,0,2,953,42,-91,9
+[RX] Listening...
+UPD,2991833,2,0,3,2039
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+TX,2996260,213,1,-1,0,S,0,0,183,42,-90,9
+[RX] Listening...
+UPD,2997300,2,0,1,940
+RX,2998410,2,4,-39,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,3004254,214,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3005571,2,5,3,1218
+MH - Error in sending! Cause: unable to deliver
+RX,3005775,2,4,-44,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.1],"route":1}]
+TX,3011522,215,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3011830,2,0,0,208
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,3013558,2,4,-44,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.1],"route":1}]
+TX,3019685,216,1,-1,0,S,0,0,142,42,-88,8
+[RX] Listening...
+UPD,3021413,2,5,3,1629
+MH - Error in sending! Cause: unable to deliver
+RX,3021910,2,4,-44,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3028642,217,1,-1,0,S,0,1,640,42,-91,9
+[RX] Listening...
+UPD,3033688,2,2,0,4946
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,3037645,218,1,-1,0,S,0,2,873,42,-90,9
+[RX] Listening...
+UPD,3041789,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3045398,219,1,-1,0,F,5,3,1632,42,-90,9
+[RX] Listening...
+UPD,3049542,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,3051585,2,4,-44,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,66.1],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3053524,220,0,0,0,S,0,1,512,42,-90,9
+[RX] Listening...
+UPD,3053904,2,0,0,281
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,3058662,2,4,-45,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3061127,221,1,-1,0,S,0,0,142,42,-87,8
+[RX] Listening...
+UPD,3061312,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,3068215,2,4,-41,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3069714,222,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3069898,2,0,0,84
+RX,3072525,2,4,-45,9
+From  2 -> received this: temp
+RX,3077010,2,4,-45,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3078002,223,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3078186,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,3080776,2,4,-44,12
+From  2 -> received this: temp
+RX,3084689,2,4,-40,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.3],"route":1}]
+TX,3086067,224,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3086252,2,0,0,85
+CFGCHG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=4000,upd=1,sensor=DHT22,singlehop=1,multihop=1,node=3
+CFGCHG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=4000,upd=1,sensor=DHT22,singlehop=1,multihop=1,node=3
+RX,3088995,2,4,-45,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3093402,225,1,-1,0,S,0,1,489,42,-90,9
+[RX] Listening...
+UPD,3095222,2,0,3,1720
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,3097650,226,1,-1,0,S,0,1,586,42,-90,9
+[RX] Listening...
+UPD,3097834,2,0,0,85
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3103135,227,1,-1,0,F,5,3,2446,42,-39,10
+[RX] Listening...
+UPD,3103319,2,0,0,84
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,66.0],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3106032,228,0,0,0,S,0,1,481,42,-90,9
+[RX] Listening...
+UPD,3106216,2,0,0,85
+RX,3108003,2,4,-43,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3109552,229,1,-1,0,S,0,1,546,42,-90,9
+[RX] Listening...
+UPD,3111964,2,0,2,2312
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3113505,230,1,-1,0,S,0,0,255,42,-88,8
+[RX] Listening...
+UPD,3113689,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3117496,231,1,-1,0,S,0,1,526,42,-90,8
+[RX] Listening...
+UPD,3117680,2,0,0,84
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3121228,232,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3122695,2,0,3,1367
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3125192,233,1,-1,0,S,0,0,150,42,-91,9
+[RX] Listening...
+UPD,3125376,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,3127387,2,4,-47,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3129229,234,1,-1,0,S,0,1,598,42,-90,9
+[RX] Listening...
+UPD,3130591,2,5,3,1262
+MH - Error in sending! Cause: unable to deliver
+RX,3131424,2,4,-45,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3132611,235,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3132795,2,0,0,84
+RX,3135516,2,4,-45,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3136661,236,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3136845,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,3139256,2,4,-50,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3140944,237,1,-1,0,S,0,0,316,42,-90,9
+[RX] Listening...
+UPD,3141129,2,0,0,85
+RX,3143337,2,4,-50,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.2],"route":1}]
+TX,3144668,238,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3144852,2,0,0,84
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3148281,239,1,-1,0,S,0,0,244,42,-89,9
+[RX] Listening...
+UPD,3148876,2,0,1,495
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3152569,240,1,-1,0,S,0,1,1023,42,-89,8
+[RX] Listening...
+UPD,3152754,2,0,0,85
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,3156059,241,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3157529,2,0,3,1371
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3159707,242,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3159891,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,3162557,2,4,-49,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3165266,243,1,-1,0,F,5,3,1722,42,-48,9
+[RX] Listening...
+UPD,3166580,2,5,3,1214
+MH - Error in sending! Cause: unable to deliver
+RX,3166615,2,4,-48,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3171520,244,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,3175663,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3179811,245,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,3183954,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3188102,246,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,3190183,2,0,0,1982
+
+DHT22 -> [{"3":[24.6,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3191413,247,0,0,0,S,0,1,469,42,-90,9
+[RX] Listening...
+UPD,3193030,2,5,3,1518
+MH - Error in sending! Cause: unable to deliver
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3194098,248,1,-1,0,S,0,1,533,42,-86,9
+[RX] Listening...
+UPD,3198242,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3199883,249,1,-1,0,S,0,2,1086,42,-90,9
+[RX] Listening...
+UPD,3204027,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3204704,250,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3208848,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3209536,251,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3213680,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+TX,3214357,252,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3218501,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3219189,253,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3223333,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3224010,254,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3228153,2,2,0,4043
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3228830,255,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3232974,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3233662,256,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3237806,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3238483,257,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3242627,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3243315,258,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3247459,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3248136,259,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3252280,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3252968,260,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3257112,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3257789,261,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3261932,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3262609,262,1,-1,0,S,0,0,142,42,-88,9
+[RX] Listening...
+UPD,3266752,2,2,0,4043
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3267440,263,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3271584,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3272261,264,1,-1,0,S,0,0,142,42,-88,8
+[RX] Listening...
+UPD,3276404,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3277092,265,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3281236,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.3],"route":1}]
+TX,3281913,266,1,-1,0,S,0,0,142,42,-89,8
+[RX] Listening...
+UPD,3286056,2,2,0,4043
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3286744,267,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3290888,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3291565,268,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3295708,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3296400,269,1,-1,0,S,0,0,143,42,-89,9
+[RX] Listening...
+UPD,3300543,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3301220,270,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3305363,2,2,0,4043
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3306040,271,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3310183,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3310871,272,1,-1,0,S,0,0,142,42,-88,8
+[RX] Listening...
+UPD,3315015,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3315692,273,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3319835,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3320523,274,1,-1,0,S,0,0,142,42,-89,8
+[RX] Listening...
+UPD,3324667,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3325344,275,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3329488,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3330165,276,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3334308,2,2,0,4043
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3334996,277,1,-1,0,S,0,0,142,42,-92,9
+[RX] Listening...
+UPD,3339140,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3339817,278,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3343961,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3344649,279,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3348793,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3349470,280,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3353614,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3354302,281,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3358446,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.2],"route":1}]
+TX,3359123,282,1,-1,0,S,0,0,143,42,-90,9
+[RX] Listening...
+UPD,3363267,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3363944,283,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3368087,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3368775,284,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3372919,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3373596,285,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3377739,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,3378427,286,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3382571,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,3383248,287,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3387392,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,3388080,288,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3392224,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,66.0],"route":1}]
+TX,3392901,289,1,-1,0,S,0,0,142,42,-91,9
+[RX] Listening...
+UPD,3397044,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,3397721,290,1,-1,0,S,0,0,142,42,-92,9
+[RX] Listening...
+UPD,3401865,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,3402553,291,1,-1,0,S,0,0,142,42,-92,9
+[RX] Listening...
+UPD,3406697,2,2,0,4044
+MH - Error in sending! Cause: no route
+CFGCHG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=2000,upd=1,sensor=DHT22,singlehop=1,multihop=1,node=3
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,3409406,292,1,-1,0,S,0,0,142,42,-90,8
+[RX] Listening...
+UPD,3413550,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,3414227,293,1,-1,0,S,0,0,142,42,-87,8
+[RX] Listening...
+UPD,3418371,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3419048,294,1,-1,0,S,0,0,142,42,-91,8
+[RX] Listening...
+UPD,3423192,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,3423880,295,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3428023,2,2,0,4043
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,3428700,296,1,-1,0,S,0,0,142,42,-89,9
+[RX] Listening...
+UPD,3432843,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.3],"route":1}]
+TX,3433531,297,1,-1,0,S,0,0,142,42,-92,7
+[RX] Listening...
+UPD,3437675,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3438352,298,1,-1,0,S,0,0,142,42,-93,9
+[RX] Listening...
+UPD,3442496,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3443173,299,1,-1,0,S,0,0,142,42,-91,9
+[RX] Listening...
+UPD,3447316,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3448007,300,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3452151,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3452827,301,1,-1,0,S,0,0,142,42,-90,9
+[RX] Listening...
+UPD,3456971,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: lettura anomala -12.3 scartata (ultimo valido 24.6)
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3457662,302,1,-1,0,S,0,0,142,42,-91,9
+[RX] Listening...
+UPD,3461806,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3462484,303,1,-1,0,S,0,0,142,42,-92,9
+[RX] Listening...
+UPD,3466628,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3467318,304,1,-1,0,S,0,0,142,42,-92,9
+[RX] Listening...
+UPD,3471462,2,2,0,4044
+MH - Error in sending! Cause: no route
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3472140,305,1,-1,0,S,0,0,142,42,-91,9
+[RX] Listening...
+UPD,3476284,2,2,0,4044
+MH - Error in sending! Cause: no route
+CMD sconosciuto. Validi: period N | retries N | upd on|off | status
+CFGCHG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=2000,upd=0,sensor=DHT22,singlehop=1,multihop=1,node=3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3476983,306,1,-1,0,S,0,0,142,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3480131,307,1,-1,0,S,0,2,1052,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3482028,308,1,-1,0,S,0,2,1044,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3483355,309,1,-1,0,S,0,0,142,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3485333,310,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3487317,311,1,-1,0,S,0,0,142,42,-89,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3489294,312,1,-1,0,S,0,0,142,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3492153,313,1,-1,0,S,0,2,815,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3493438,314,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3495678,315,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3497470,316,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3499644,317,1,-1,0,S,0,0,142,42,-89,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3502376,318,1,-1,0,S,0,1,1054,42,-79,10
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3503284,319,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3505261,320,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3507155,321,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3509138,322,1,-1,0,S,0,0,142,42,-89,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3511985,323,1,-1,0,S,0,2,859,42,-91,9
+RX,3512228,2,4,-45,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3513753,324,1,-1,0,S,0,1,473,42,-92,9
+RX,3513787,2,4,-45,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3515810,325,1,-1,0,S,0,1,637,42,-90,9
+RX,3516746,2,4,-45,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3517971,326,1,-1,0,S,0,1,528,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3519265,327,1,-1,0,S,0,0,142,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3522230,328,1,-1,0,S,0,3,1261,42,-86,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3523650,329,1,-1,0,S,0,2,890,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3524903,330,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3526777,331,1,-1,0,S,0,0,264,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3528934,332,1,-1,0,S,0,1,459,42,-91,9
+RX,3529097,2,4,-45,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3530910,333,1,-1,0,S,0,1,499,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,3531031,2,4,-45,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3533412,334,1,-1,0,S,0,2,1118,42,-91,9
+RX,3533446,2,4,-45,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3535729,335,1,-1,0,S,0,3,1350,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3537296,336,1,-1,0,S,0,2,1031,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3538288,337,1,-1,0,S,0,0,174,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3540163,338,1,-1,0,S,0,0,237,42,-90,10
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3542038,339,1,-1,0,S,0,0,157,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3543913,340,1,-1,0,S,0,0,265,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3545793,341,1,-1,0,S,0,0,166,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3548742,342,1,-1,0,S,0,2,969,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3551703,343,1,-1,0,F,5,3,2023,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3555841,344,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3557755,345,0,0,0,S,0,1,535,42,-93,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3561011,346,1,-1,0,S,0,3,2719,42,-82,10
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3563218,347,1,-1,0,S,0,3,1663,42,-82,10
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3564285,348,1,-1,0,S,0,1,531,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3565259,349,1,-1,0,S,0,0,444,42,-81,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3570088,350,1,-1,0,F,5,3,3530,42,-43,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3571725,351,0,0,0,S,0,1,461,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3573681,352,1,-1,0,S,0,1,1418,42,-80,10
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3575887,353,1,-1,0,F,5,3,1855,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3578629,354,0,0,0,S,0,2,1627,42,-80,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3580668,355,1,-1,0,S,0,3,1485,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3582709,356,1,-1,0,S,0,3,1498,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3584816,357,1,-1,0,S,0,3,1565,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3586884,358,1,-1,0,S,0,3,1525,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3588733,359,1,-1,0,F,5,3,1498,42,-91,9
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3592875,360,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.7,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3594285,361,0,0,0,S,0,1,510,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3596254,362,1,-1,0,S,0,1,754,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3598229,363,1,-1,0,S,0,1,941,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3600203,364,1,-1,0,S,0,2,922,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3601197,365,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3603345,366,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3606221,367,1,-1,0,S,0,2,927,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3608455,368,1,-1,0,S,0,2,1044,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3609358,369,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3612058,370,1,-1,0,S,0,2,852,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3613262,371,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3615293,372,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3618723,373,1,-1,0,F,5,3,1550,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3622932,374,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.7,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3627069,375,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3631217,376,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3633151,377,0,0,1,S,0,1,469,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3634104,378,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3637009,379,1,-1,0,S,0,1,889,42,-80,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3640030,380,1,-1,0,S,0,3,1874,42,-81,10
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3642032,381,1,-1,0,S,0,3,1459,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3643868,382,1,-1,0,S,0,1,1291,42,-79,10
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3645763,383,1,-1,0,S,0,3,1359,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3647798,384,1,-1,0,S,0,2,1492,42,-77,10
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3648923,385,1,-1,0,S,0,1,589,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3649750,386,1,-1,0,S,0,0,142,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3652935,387,1,-1,0,F,5,3,1749,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3654228,388,0,0,0,S,0,1,538,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3655131,389,1,-1,0,S,0,0,142,42,-89,8
+
+DHT22 -> [{"3":[24.8,65.5],"route":1}]
+TX,3658181,390,1,-1,0,S,0,1,1010,42,-90,9
+
+DHT22 -> [{"3":[24.8,65.5],"route":1}]
+TX,3660104,391,1,-1,0,S,0,2,976,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3662973,392,1,-1,0,F,5,3,1839,42,-40,9
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3667121,393,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3671259,394,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3675397,395,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3676964,396,0,0,0,S,0,1,473,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3679182,397,1,-1,0,S,0,1,1224,42,-80,10
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3680273,398,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3682375,399,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3685363,400,1,-1,0,S,0,2,1254,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3688353,401,1,-1,0,S,0,2,2369,42,-79,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3689371,402,1,-1,0,S,0,1,471,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3691232,403,1,-1,0,S,0,3,1325,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3695009,404,1,-1,0,F,5,3,3417,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+Error in sending! Cause: unable to deliver
+TX,3698064,405,0,0,0,F,5,3,1970,42,-90,6
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3699766,406,0,0,0,S,0,1,506,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3701740,407,1,-1,0,S,0,1,1436,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3702806,408,1,-1,0,S,0,1,530,42,-93,9
+
+DHT22 -> [{"3":[24.7,65.4],"route":1}]
+TX,3704703,409,1,-1,0,S,0,2,1359,42,-95,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3707089,410,1,-1,0,S,0,3,1688,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3708268,411,1,-1,0,S,0,1,644,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3710169,412,1,-1,0,S,0,1,520,42,-93,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3712075,413,1,-1,0,S,0,1,615,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3713951,414,1,-1,0,S,0,1,531,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3717042,415,1,-1,0,S,0,1,1531,42,-79,10
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3718930,416,1,-1,0,S,0,3,1267,42,-89,9
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3720815,417,1,-1,0,S,0,3,1349,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3722743,418,1,-1,0,S,0,3,1307,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3723947,419,1,-1,0,S,0,1,587,42,-87,8
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3726087,420,1,-1,0,S,0,1,552,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3727620,421,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3729709,422,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3732380,423,1,-1,0,S,0,1,564,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3735956,424,1,-1,0,S,0,2,1921,42,-79,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,3738259,425,1,-1,0,S,0,2,1749,42,-77,10
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3740066,426,1,-1,0,S,0,3,1265,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3741958,427,1,-1,0,S,0,3,1355,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3743008,428,1,-1,0,S,0,1,515,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3743941,429,1,-1,0,S,0,0,142,42,-89,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3746834,430,1,-1,0,S,0,0,1044,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3748736,431,1,-1,0,S,0,0,1046,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3750842,432,1,-1,0,S,0,1,1332,42,-89,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3751752,433,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3753796,434,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3755689,435,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3757865,436,1,-1,0,S,0,0,142,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3759647,437,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3763716,438,1,-1,0,F,5,3,2232,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3765042,439,0,0,0,S,0,1,571,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3766164,440,1,-1,0,S,0,1,593,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3767432,441,1,-1,0,S,0,0,142,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3771156,442,1,-1,0,S,0,1,1625,42,-93,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3773095,443,1,-1,0,S,0,1,1385,42,-84,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3775105,444,1,-1,0,S,0,3,1473,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3777003,445,1,-1,0,S,0,1,1352,42,-82,10
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3778812,446,1,-1,0,S,0,3,1273,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3781077,447,1,-1,0,S,0,3,1643,42,-82,10
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3783418,448,1,-1,0,F,5,3,1982,42,-91,9
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3785198,449,0,0,0,S,0,1,611,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3786314,450,1,-1,0,S,0,1,586,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3787536,451,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3789663,452,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3791725,453,1,-1,0,S,0,0,142,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3793604,454,1,-1,0,S,0,0,260,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3795588,455,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3797473,456,1,-1,0,S,0,0,163,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3799458,457,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3801347,458,1,-1,0,S,0,0,251,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3803427,459,1,-1,0,S,0,0,142,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3806240,460,1,-1,0,S,0,2,849,42,-95,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3808987,461,1,-1,0,F,5,3,1692,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3811711,462,0,0,2,S,0,1,506,42,-93,8
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3812712,463,1,-1,0,S,0,1,465,42,-95,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,3813613,464,1,-1,0,S,0,0,142,42,-95,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3815496,465,1,-1,0,S,0,0,185,42,-93,10
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3818598,466,1,-1,0,S,0,1,1163,42,-93,8
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3820725,467,1,-1,0,S,0,2,1094,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3821551,468,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3824808,469,1,-1,0,F,5,3,1589,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3829175,470,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3830557,471,0,0,0,S,0,1,618,42,-90,9
+CFGCHG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=1500,upd=0,sensor=DHT22,singlehop=1,multihop=1,node=3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3834466,472,1,-1,0,S,0,2,1273,42,-83,10
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3835482,473,1,-1,0,S,0,1,487,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3836390,474,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3838361,475,1,-1,0,S,0,1,591,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3839269,476,1,-1,0,S,0,0,142,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3842221,477,1,-1,0,F,5,3,1758,42,-41,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3846360,478,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3847566,479,0,0,0,S,0,1,452,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3848467,480,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3849816,481,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3851146,482,1,-1,0,S,0,0,143,42,-92,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3852669,483,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3854626,484,1,-1,0,S,0,1,763,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3856368,485,1,-1,0,S,0,1,976,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3858273,486,1,-1,0,S,0,1,1368,42,-83,10
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3861235,487,1,-1,0,S,0,2,2419,42,-81,10
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3863099,488,1,-1,0,S,0,1,1319,42,-80,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,3865122,489,1,-1,0,S,0,3,1476,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3867188,490,1,-1,0,S,0,3,1523,42,-80,10
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3869546,491,1,-1,0,F,5,3,1998,42,-81,10
+
+DHT22 -> [{"3":[24.7,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3870827,492,0,0,0,S,0,1,526,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3871757,493,1,-1,0,S,0,0,142,42,-93,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3874823,494,1,-1,0,S,0,2,1712,42,-85,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3875824,495,1,-1,0,S,0,1,454,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3876698,496,1,-1,0,S,0,0,344,42,-81,10
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3877752,497,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3879244,498,1,-1,0,S,0,0,143,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3880766,499,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3883598,500,1,-1,0,S,0,2,1334,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3884593,501,1,-1,0,S,0,1,459,42,-93,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3887494,502,1,-1,0,S,0,3,2363,42,-83,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3889359,503,1,-1,0,S,0,3,1312,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3891260,504,1,-1,0,S,0,1,1362,42,-83,10
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3893969,505,1,-1,0,F,5,3,2348,42,-48,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3898106,506,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3899409,507,0,0,0,S,0,1,538,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,3900416,508,1,-1,0,S,0,0,143,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3903212,509,1,-1,0,S,0,0,1346,42,-80,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3904190,510,1,-1,0,S,0,1,449,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3906316,511,1,-1,0,S,0,1,1505,42,-95,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3908037,512,1,-1,0,S,0,3,1175,42,-95,8
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3909950,513,1,-1,0,S,0,3,1377,42,-92,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3911792,514,1,-1,0,S,0,3,1287,42,-93,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3913458,515,1,-1,0,S,0,2,1128,42,-85,10
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3916437,516,1,-1,0,F,5,3,2619,42,-47,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3918542,517,0,0,0,S,0,2,1342,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3920715,518,1,-1,0,S,0,2,1630,42,-92,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3921877,519,1,-1,0,S,0,1,615,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3922884,520,1,-1,0,S,0,1,478,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3924062,521,1,-1,0,S,0,1,643,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3925174,522,1,-1,0,S,0,1,583,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3926081,523,1,-1,0,S,0,0,142,42,-91,8
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3927473,524,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3930907,525,1,-1,0,F,5,3,2159,42,-40,10
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3935558,526,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.7,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3939798,527,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.7,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3941085,528,0,0,0,S,0,1,532,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3941911,529,1,-1,0,S,0,0,142,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3943913,530,1,-1,0,S,0,2,815,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3945861,531,1,-1,0,S,0,1,1257,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3947866,532,1,-1,0,S,0,2,1460,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3949772,533,1,-1,0,S,0,3,1362,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3951745,534,1,-1,0,S,0,2,1437,42,-82,10
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3953541,535,1,-1,0,S,0,2,1250,42,-80,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3956081,536,1,-1,0,F,5,3,2187,42,-91,9
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3960230,537,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3963554,538,0,0,0,S,0,3,1767,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.5],"route":1}]
+TX,3966663,539,1,-1,0,S,0,2,2565,42,-79,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3968873,540,1,-1,0,F,5,3,1839,42,-42,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,3972119,541,0,0,3,S,0,1,560,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3974072,542,1,-1,0,S,0,3,1415,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.8],"route":1}]
+TX,3975922,543,1,-1,0,S,0,2,1307,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.8],"route":1}]
+TX,3977782,544,1,-1,0,S,0,3,1323,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3979667,545,1,-1,0,S,0,1,1331,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3981757,546,1,-1,0,S,0,2,1554,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3983669,547,1,-1,0,S,0,2,1368,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,3985658,548,1,-1,0,S,0,1,1452,42,-92,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3987764,549,1,-1,0,S,0,2,1562,42,-81,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3989488,550,1,-1,0,S,0,1,1168,42,-86,10
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3992388,551,1,-1,0,S,0,2,2363,42,-80,10
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,3994391,552,1,-1,0,S,0,3,1460,42,-80,10
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,3997150,553,1,-1,0,F,5,3,2398,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4001288,554,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4003040,555,0,0,0,S,0,1,643,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4005145,556,1,-1,0,F,5,3,1751,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4006541,557,0,0,0,S,0,1,641,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4009063,558,1,-1,0,F,5,3,2169,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4013202,559,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4016083,560,0,0,2,S,0,1,457,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.9],"route":1}]
+TX,4017167,561,1,-1,0,S,0,1,548,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.9],"route":1}]
+TX,4018210,562,1,-1,0,S,0,0,142,42,-89,9
+
+DHT22 -> [{"3":[24.7,65.8],"route":1}]
+TX,4019849,563,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.8],"route":1}]
+TX,4021290,564,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,4022610,565,1,-1,0,S,0,0,142,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,4024261,566,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,4025757,567,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,4027178,568,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,4028610,569,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,4030237,570,1,-1,0,S,0,0,142,42,-88,8
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,4032253,571,1,-1,0,S,0,0,744,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.7],"route":1}]
+TX,4033382,572,1,-1,0,S,0,1,523,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,4034412,573,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,4035733,574,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,4037110,575,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,4038655,576,1,-1,0,S,0,0,143,42,-90,8
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,4040179,577,1,-1,0,S,0,0,142,42,-88,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,4041495,578,1,-1,0,S,0,0,143,42,-91,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4045217,579,1,-1,0,F,5,3,2498,42,-90,9
+
+DHT22 -> [{"3":[24.7,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4046445,580,0,0,0,S,0,1,473,42,-92,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.6],"route":1}]
+TX,4048362,581,1,-1,0,S,0,3,1368,42,-95,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,4049377,582,1,-1,0,S,0,1,480,42,-93,8
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4052183,583,1,-1,0,F,5,3,2000,42,-95,9
+
+DHT22 -> [{"3":[24.6,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4056624,584,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4060772,585,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4064911,586,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4066172,587,0,0,0,S,0,1,506,42,-91,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,4067075,588,1,-1,0,S,0,0,142,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,4069097,589,1,-1,0,S,0,1,544,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,4070000,590,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4072815,591,1,-1,0,F,5,3,1666,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4077755,592,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4081892,593,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4086040,594,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4087282,595,0,0,0,S,0,1,488,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,4089285,596,1,-1,0,S,0,2,1236,42,-82,10
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,4090318,597,1,-1,0,S,0,1,497,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,4091995,598,1,-1,0,S,0,3,1139,42,-93,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,4092787,599,1,-1,0,S,0,0,244,42,-82,10
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,4093688,600,1,-1,0,S,0,0,142,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,4095371,601,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,4098400,602,1,-1,0,S,0,2,811,42,-93,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+TX,4099506,603,1,-1,0,S,0,1,576,42,-93,9
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,4100337,604,1,-1,0,S,0,0,142,42,-93,9
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,4101909,605,1,-1,0,S,0,0,143,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,4103346,606,1,-1,0,S,0,0,142,42,-92,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,4107205,607,1,-1,0,S,0,1,2346,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,4108944,608,1,-1,0,S,0,3,1195,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,4110095,609,1,-1,0,S,0,1,622,42,-93,9
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,4111255,610,1,-1,0,S,0,1,547,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,4113098,611,1,-1,0,S,0,0,1044,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4115054,612,1,-1,0,S,0,1,1412,42,-93,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4116139,613,1,-1,0,S,0,1,556,42,-93,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4118036,614,1,-1,0,S,0,3,1265,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4119954,615,1,-1,0,S,0,3,1381,42,-91,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4121779,616,1,-1,0,S,0,3,1282,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4122932,617,1,-1,0,S,0,1,623,42,-91,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4124710,618,1,-1,0,S,0,3,1236,42,-91,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4126594,619,1,-1,0,S,0,0,1346,42,-82,10
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4127598,620,1,-1,0,S,0,1,468,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4128873,621,1,-1,0,S,0,0,744,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4129715,622,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4131214,623,1,-1,0,S,0,0,143,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4132839,624,1,-1,0,S,0,0,142,42,-93,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4134478,625,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4136054,626,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4139994,627,1,-1,0,F,5,3,2841,42,-92,9
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4144142,628,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.5,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4145671,629,0,0,1,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4146497,630,1,-1,0,S,0,0,143,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4150627,631,1,-1,0,S,0,3,2719,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4152577,632,1,-1,0,F,5,3,1591,42,-92,9
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4154381,633,0,0,0,S,0,1,537,42,-92,9
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+TX,4156247,634,1,-1,0,S,0,2,1328,42,-81,10
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4159009,635,1,-1,0,S,0,2,2217,42,-86,10
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4160124,636,1,-1,0,S,0,1,579,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4161285,637,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4162669,638,1,-1,0,S,0,0,142,42,-92,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4164218,639,1,-1,0,S,0,0,143,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4166990,640,1,-1,0,S,0,3,1378,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4167662,641,1,-1,0,S,0,0,143,42,-91,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4168957,642,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4172635,643,1,-1,0,F,5,3,2521,42,-41,10
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4177375,644,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4181524,645,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4182794,646,0,0,0,S,0,1,515,42,-95,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4183697,647,1,-1,0,S,0,0,143,42,-92,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4185170,648,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4187033,649,1,-1,0,S,0,1,608,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4188219,650,1,-1,0,S,0,0,143,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4191239,651,1,-1,0,F,5,3,1766,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4192553,652,0,0,0,S,0,1,558,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4194369,653,1,-1,0,S,0,1,1277,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4197863,654,1,-1,0,F,5,3,3135,42,-41,10
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4199572,655,0,0,0,S,0,1,613,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4200627,656,1,-1,0,S,0,1,525,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4201579,657,1,-1,0,S,0,0,143,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4203235,658,1,-1,0,S,0,0,142,42,-91,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4204834,659,1,-1,0,S,0,0,143,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4208247,660,1,-1,0,F,5,3,2292,42,-92,9
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4210765,661,0,0,0,S,0,3,1744,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4214122,662,1,-1,0,F,5,3,2999,42,-41,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4215499,663,0,0,0,S,0,1,622,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4216449,664,1,-1,0,S,0,0,143,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4220314,665,1,-1,0,F,5,3,2518,42,-41,10
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4222010,666,0,0,0,S,0,1,585,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4223161,667,1,-1,0,S,0,1,621,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4225031,668,1,-1,0,S,0,1,1328,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4226934,669,1,-1,0,S,0,1,1366,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4228923,670,1,-1,0,S,0,1,1447,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4231016,671,1,-1,0,F,5,3,1740,42,-41,10
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+Error in sending! Cause: unable to deliver
+TX,4233440,672,0,0,0,F,5,3,1835,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4237578,673,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.4,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4241717,674,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4242920,675,0,0,0,S,0,1,450,42,-92,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4243910,676,1,-1,0,S,0,0,142,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4245791,677,1,-1,0,S,0,1,577,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4247717,678,1,-1,0,S,0,2,1154,42,-89,9
+
+DHT22 -> [{"3":[24.3,65.9],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4250431,679,1,-1,0,F,5,3,2354,42,-40,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4251688,680,0,0,0,S,0,1,502,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4253473,681,1,-1,0,S,0,3,1248,42,-93,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4256579,682,1,-1,0,S,0,3,2562,42,-82,10
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4258473,683,1,-1,0,F,5,3,1525,42,-97,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4260193,684,0,0,0,S,0,1,583,42,-93,9
+
+DHT22 -> [{"3":[24.3,65.9],"route":1}]
+TX,4262087,685,1,-1,0,S,0,3,1356,42,-96,9
+
+DHT22 -> [{"3":[24.3,65.9],"route":1}]
+TX,4263849,686,1,-1,0,S,0,3,1218,42,-92,9
+
+DHT22 -> [{"3":[24.3,65.9],"route":1}]
+TX,4264848,687,1,-1,0,S,0,1,469,42,-91,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4265874,688,1,-1,0,S,0,1,490,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4267020,689,1,-1,0,S,0,1,529,42,-91,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4268099,690,1,-1,0,S,0,0,142,42,-92,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4269720,691,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.3,65.9],"route":1}]
+TX,4272696,692,1,-1,0,S,0,3,1749,42,-91,9
+
+DHT22: lettura anomala 12.1 scartata (ultimo valido 24.3)
+DHT22 -> [{"3":[24.3,65.9],"route":1}]
+TX,4274694,693,1,-1,0,S,0,3,1445,42,-91,9
+
+DHT22: lettura anomala 12.1 scartata (ultimo valido 24.3)
+DHT22 -> [{"3":[24.3,65.9],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4277100,694,1,-1,0,F,5,3,2052,42,-40,9
+
+DHT22 -> [{"3":[24.3,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4281740,695,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4283024,696,0,0,0,S,0,1,519,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.9],"route":1}]
+TX,4283927,697,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4285247,698,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4288047,699,1,-1,0,S,0,2,1502,42,-85,10
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4289696,700,1,-1,0,S,0,2,1106,42,-77,10
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4290730,701,1,-1,0,S,0,1,505,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4292587,702,1,-1,0,S,0,3,1305,42,-82,10
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4294552,703,1,-1,0,S,0,1,1426,42,-89,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4296495,704,1,-1,0,S,0,3,1399,42,-89,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4298443,705,1,-1,0,S,0,2,1412,42,-77,10
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4301025,706,1,-1,0,F,5,3,2221,42,-44,10
+
+DHT22 -> [{"3":[24.4,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4305162,707,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4306398,708,0,0,0,S,0,1,471,42,-89,9
+
+DHT22 -> [{"3":[24.4,65.8],"route":1}]
+TX,4308187,709,1,-1,0,S,0,2,839,42,-89,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4309222,710,1,-1,0,S,0,0,344,42,-77,10
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4310273,711,1,-1,0,S,0,0,142,42,-89,9
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4311828,712,1,-1,0,S,0,0,142,42,-89,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.7],"route":1}]
+TX,4313310,713,1,-1,0,S,0,0,143,42,-89,9
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4314708,714,1,-1,0,S,0,0,143,42,-87,8
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4316278,715,1,-1,0,S,0,0,143,42,-89,9
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4317603,716,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4318923,717,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4320309,718,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4321627,719,1,-1,0,S,0,0,143,42,-89,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4323521,720,1,-1,0,S,0,0,312,42,-89,8
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4324649,721,1,-1,0,S,0,0,143,42,-88,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4326074,722,1,-1,0,S,0,0,142,42,-88,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4327568,723,1,-1,0,S,0,0,142,42,-89,8
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4328903,724,1,-1,0,S,0,0,143,42,-88,9
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4330427,725,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4331824,726,1,-1,0,S,0,0,142,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4333309,727,1,-1,0,S,0,0,142,42,-89,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4334789,728,1,-1,0,S,0,0,142,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4336323,729,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4337896,730,1,-1,0,S,0,0,143,42,-90,9
+
+DHT22 -> [{"3":[24.4,65.6],"route":1}]
+TX,4339481,731,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4342439,732,1,-1,0,S,0,3,1486,42,-88,9
+
+DHT22 -> [{"3":[24.5,65.6],"route":1}]
+TX,4344507,733,1,-1,0,S,0,1,1525,42,-89,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4346430,734,1,-1,0,S,0,3,1369,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4347485,735,1,-1,0,S,0,1,525,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4348605,736,1,-1,0,S,0,1,585,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4349610,737,1,-1,0,S,0,1,476,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4350690,738,1,-1,0,S,0,1,545,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4351673,739,1,-1,0,S,0,0,142,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4353052,740,1,-1,0,S,0,0,142,42,-88,8
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4354421,741,1,-1,0,S,0,0,142,42,-88,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4357248,742,1,-1,0,F,5,3,1755,42,-89,8
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4358520,743,0,0,0,S,0,1,506,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4360495,744,1,-1,0,S,0,3,1438,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4362616,745,1,-1,0,S,0,2,1577,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4363997,746,1,-1,0,S,0,0,844,42,-80,10
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4365061,747,1,-1,0,S,0,1,535,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4366162,748,1,-1,0,S,0,1,566,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4367327,749,1,-1,0,S,0,1,626,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4368289,750,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4369810,751,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4371311,752,1,-1,0,S,0,0,142,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4374508,753,1,-1,0,S,0,2,1675,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4376288,754,1,-1,0,S,0,3,1235,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4377354,755,1,-1,0,S,0,1,537,42,-87,8
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4378523,756,1,-1,0,S,0,1,622,42,-89,6
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4380738,757,1,-1,0,F,5,3,1861,42,-83,10
+
+DHT22 -> [{"3":[24.5,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4384875,758,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.5,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4386497,759,0,0,0,S,0,1,568,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4388379,760,1,-1,0,S,0,3,1345,42,-90,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4390391,761,1,-1,0,S,0,3,1457,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4392282,762,1,-1,0,S,0,0,1346,42,-80,10
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4394971,763,1,-1,0,F,5,3,2336,42,-89,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4399211,764,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.4],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4400522,765,0,0,0,S,0,1,546,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+TX,4402699,766,1,-1,0,S,0,2,1563,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4404516,767,1,-1,0,S,0,1,1271,42,-80,10
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4406614,768,1,-1,0,S,0,2,1561,42,-80,9
+
+DHT22 -> [{"3":[24.5,65.5],"route":1}]
+TX,4408699,769,1,-1,0,S,0,2,1541,42,-80,10
+
+DHT22 -> [{"3":[24.5,65.4],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4411403,770,1,-1,0,F,5,3,2343,42,-44,9
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.3],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4415551,771,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.5,65.3],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4419689,772,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4423827,773,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.3],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4425413,774,0,5,3,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.3],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4426622,775,0,0,0,S,0,1,461,42,-89,9
+
+DHT22 -> [{"3":[24.6,65.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4429251,776,1,-1,0,F,5,3,2270,42,-90,9
+
+DHT22 -> [{"3":[24.5,65.3],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4433389,777,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4435889,778,0,0,0,S,0,1,615,42,-91,9
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,4436974,779,1,-1,0,S,0,1,540,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.7],"route":1}]
+TX,4438010,780,1,-1,0,S,0,1,507,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.9],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,4440179,781,1,-1,0,F,5,3,1809,42,-90,9
+
+DHT22 -> [{"3":[24.6,65.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4444317,782,0,2,0,N,0,0,0,29,0,0
+
+DHT22 -> [{"3":[24.6,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,4448455,783,0,2,0,N,0,0,0,29,0,0
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire

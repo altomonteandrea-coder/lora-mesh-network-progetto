@@ -1,0 +1,18 @@
+timestamp_utc,nota
+2026-10-19T15:55:25.358224+00:00,ping off
+2026-10-19T15:55:53.682144+00:00,"nessuna stagnola, ping off, gateway nell'altra stanza"
+2026-10-19T15:57:20.652034+00:00,"riferimento ok, RSSI -81 ora 17:57"
+2026-10-19T16:12:06.990478+00:00,passo 1: involucro metallizzato sull'antenna del nodo 3 ore 18:10
+2026-10-19T16:20:20.636813+00:00,"passo 2: solo 1 strato di stagnola sull'antenna del nodo 3, ore 18:19"
+2026-10-19T16:24:00.602293+00:00,passo 3: antenna del nodo 3 svitata ore 18:25
+2026-10-19T16:26:54.656370+00:00,"18:24:44 gateway riavviato/ping tornato acceso, rimandato ping off alle ..."
+2026-10-19T16:34:03.480454+00:00,"passo 4: antenna del nodo 3 svitata, ore 18:34"
+2026-10-19T16:36:37.974598+00:00,ping on
+2026-10-19T17:30:03.530725+00:00,ping off
+2026-10-19T17:30:48.138876+00:00,riavvito antenna 19:30 
+2026-10-19T17:35:19.105922+00:00,"19:35 nessun pacchetto dal 19:24, gateway da riavviare"
+2026-10-19T17:41:17.709517+00:00,"19:40 ping off rimandato, pacchetti diretti ripresi"
+2026-10-20T07:48:31.394682+00:00,ping off
+2026-10-20T07:50:13.806574+00:00,nodo3 antenna svitata
+2026-10-20T08:21:12.514691+00:00,nodo3 antenna riavvitata
+2026-10-20T08:27:18.721819+00:00,fine prova B diretto stabile

@@ -1,0 +1,274 @@
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7446297,1658,0,0,0,F,5,0,463,42,-27,9
+[RX] Listening...
+UPD,7446481,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,7450623,1659,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,7450807,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7451794,1660,0,0,0,F,5,0,367,42,-18,9
+[RX] Listening...
+UPD,7451979,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7453811,1661,0,0,0,F,5,0,331,42,-17,9
+[RX] Listening...
+UPD,7453996,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7456195,1662,0,0,0,F,5,0,441,42,-16,9
+[RX] Listening...
+UPD,7456419,2,0,0,124
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,7461114,1663,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,7461659,2,5,0,446
+MH - Error in sending! Cause: unable to deliver
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7462841,1664,0,0,0,F,5,0,431,42,-17,9
+[RX] Listening...
+UPD,7463575,2,0,0,634
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7464582,1665,0,0,0,F,5,0,387,42,-17,9
+[RX] Listening...
+UPD,7464767,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,7466903,1666,0,5,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,7467087,2,0,0,84
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,7471424,1667,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,7471608,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7472712,1668,0,0,0,F,5,0,484,42,-17,9
+[RX] Listening...
+UPD,7472956,2,0,0,144
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7475358,1669,0,0,0,F,5,0,428,42,-17,9
+[RX] Listening...
+UPD,7475543,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7477039,1670,0,0,0,F,5,0,478,42,-17,9
+[RX] Listening...
+UPD,7477524,2,5,0,386
+MH - Error in sending! Cause: unable to deliver
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7479054,1671,0,0,0,F,5,0,503,42,-27,9
+[RX] Listening...
+UPD,7479648,2,0,0,495
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7480546,1672,0,0,0,F,5,0,308,42,-17,9
+[RX] Listening...
+UPD,7480731,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7483550,1673,0,0,0,F,5,0,455,42,-16,9
+[RX] Listening...
+UPD,7483735,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7484858,1674,0,0,0,F,5,0,503,42,-17,9
+[RX] Listening...
+UPD,7485083,2,0,0,125
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7486483,1675,0,0,0,F,5,0,498,42,-17,9
+[RX] Listening...
+UPD,7486668,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7489291,1676,0,0,0,F,5,0,350,42,-17,9
+[RX] Listening...
+UPD,7489476,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7490529,1677,0,0,0,F,5,0,433,42,-27,9
+[RX] Listening...
+UPD,7490714,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,7495536,1678,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,7495720,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7496702,1679,0,0,0,F,5,0,362,42,-17,9
+[RX] Listening...
+UPD,7496887,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7498795,1680,0,0,0,F,5,0,428,42,-17,9
+[RX] Listening...
+UPD,7498980,2,0,0,85
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7501486,1681,0,0,0,F,5,0,441,42,-17,9
+[RX] Listening...
+UPD,7501671,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7502577,1682,0,0,0,F,5,0,316,42,-55,9
+[RX] Listening...
+UPD,7502762,2,0,0,85
+RX,7503081,1,4,-27,9
+From  1 -> received this: ping
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.5,66.5],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,7504721,1683,0,0,0,F,5,0,338,42,-17,9
+[RX] Listening...
+UPD,7504906,2,0,0,85
+

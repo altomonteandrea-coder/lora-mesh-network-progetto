@@ -1,0 +1,98 @@
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+RX,111813,3,4,-49,9
+From  3 -> received this: temp
+
+SIM -> [{"2":[23.9,49.9],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,117030,7,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,117957,3,0,2,827
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+
+SIM -> [{"2":[23.8,49.6],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,131102,8,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,132615,3,5,3,1413
+MH - Error in sending! Cause: unable to deliver
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+SIM -> [{"2":[23.8,49.8],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,145411,9,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,145720,3,0,0,209
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 188777542, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+getMaxAllocHeap: 114676 bytes
+SENSORE SIMULATO: i valori NON sono misure reali
+LoRa Mesh Node 2
+Starting LoRa initialization...
+RF95 init succeeded
+Mesh manager init succeeded
+RF95 & Mesh ready
+CFG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=1,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=16000,upd=1,sensor=SIMULATO,singlehop=1,multihop=1,node=2
+FORMAT,TX=ms,ciclo,rotta_inizio,sonda,sonda_retx,esito,errore,retx,durata_ms,len,rssi,snr|UPD=ms,dest,errore,retx,durata_ms|RX=ms,from,len,rssi,snr
+COMANDI: period N | retries N | upd on|off | status
+FreeHeap after setup : 345524
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,7530,3,4,-44,9
+From  3 -> received this: temp
+
+SIM -> [{"2":[23.9,50.2],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,22429,1,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,22614,3,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+RX,23852,3,4,-47,10
+From  3 -> received this: temp
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+
+SIM -> [{"2":[23.8,50.1],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,37872,2,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,38428,3,0,1,456
+RX,38688,3,4,-45,9
+From  3 -> received this: temp

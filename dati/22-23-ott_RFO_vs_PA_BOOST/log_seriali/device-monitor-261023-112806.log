@@ -1,0 +1,1129 @@
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 188777542, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+getMaxAllocHeap: 114676 bytes
+DHT22 inizializzato
+DHT22: prima lettura valida 24.5 C (umidita 65.6 %)
+LoRa Mesh Node 3
+Starting LoRa initialization...
+RF95 init succeeded
+Mesh manager init succeeded
+RF95 & Mesh ready
+CFG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=1,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=16000,upd=1,sensor=DHT22,singlehop=1,multihop=1,node=3
+FORMAT,TX=ms,ciclo,rotta_inizio,sonda,sonda_retx,esito,errore,retx,durata_ms,len,rssi,snr|UPD=ms,dest,errore,retx,durata_ms|RX=ms,from,len,rssi,snr
+COMANDI: period N | retries N | upd on|off | status
+FreeHeap after setup : 345260
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,4499,1,4,-38,9
+From  1 -> received this: ping
+RX,16895,1,4,-36,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":1}]
+TX,21205,1,1,-1,0,S,0,0,142,42,-44,8
+[RX] Listening...
+UPD,25348,2,2,0,4044
+MH - Error in sending! Cause: no route
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 188777542, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+getMaxAllocHeap: 114676 bytes
+DHT22 inizializzato
+DHT22: tentativo 1 senza frame valido (t=0.0 h=0.0)
+DHT22: tentativo 2 senza frame valido (t=nan h=nan)
+DHT22: tentativo 3 senza frame valido (t=0.0 h=0.0)
+DHT22: tentativo 4 senza frame valido (t=0.0 h=0.0)
+DHT22: tentativo 5 senza frame valido (t=nan h=nan)
+LoRa Mesh Node 3
+Starting LoRa initialization...
+RF95 init succeeded
+Mesh manager init succeeded
+RF95 & Mesh ready
+CFG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=1,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=16000,upd=1,sensor=DHT22,singlehop=1,multihop=1,node=3
+FORMAT,TX=ms,ciclo,rotta_inizio,sonda,sonda_retx,esito,errore,retx,durata_ms,len,rssi,snr|UPD=ms,dest,errore,retx,durata_ms|RX=ms,from,len,rssi,snr
+COMANDI: period N | retries N | upd on|off | status
+FreeHeap after setup : 345492
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,12901,1,4,-39,9
+From  1 -> received this: ping
+RX,24120,1,4,-39,10
+From  1 -> received this: ping
+
+DHT22: frame non valido (t=0.0 h=0.0), uso ultimo valore valido
+DHT22 -> [{"3":[25.0,50.0],"route":1}]
+DHT22: nessuna lettura valida finora, dato non inviato
+TX,26813,1,1,-1,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,30957,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,36518,1,4,-37,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[25.0,50.0],"route":1}]
+DHT22: nessuna lettura valida finora, dato non inviato
+TX,41197,2,1,-1,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,45341,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,46553,1,4,-36,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,56596,1,4,-37,9
+From  1 -> received this: ping
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[25.0,50.0],"route":1}]
+DHT22: nessuna lettura valida finora, dato non inviato
+TX,57252,3,1,-1,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,61396,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,70173,1,4,-40,10
+From  1 -> received this: ping
+
+DHT22: frame non valido (t=0.0 h=0.0), uso ultimo valore valido
+DHT22 -> [{"3":[25.0,50.0],"route":1}]
+DHT22: nessuna lettura valida finora, dato non inviato
+TX,73572,4,1,-1,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,77716,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,80209,1,4,-36,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,66.4],"route":1}]
+TX,90647,5,1,-1,0,S,0,0,142,42,-43,8
+[RX] Listening...
+UPD,94791,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,103824,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.8,68.1],"route":1}]
+TX,108188,6,1,-1,0,S,0,0,142,42,-48,9
+[RX] Listening...
+UPD,112332,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,114803,1,4,-37,10
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=0.0 h=0.0), uso ultimo valore valido
+DHT22 -> [{"3":[24.8,68.1],"route":1}]
+TX,125140,7,1,-1,0,S,0,1,559,42,-47,9
+[RX] Listening...
+UPD,129284,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,137714,1,4,-35,9
+From  1 -> received this: ping
+
+DHT22: frame non valido (t=0.0 h=0.0), uso ultimo valore valido
+DHT22 -> [{"3":[24.8,68.1],"route":1}]
+TX,139186,8,1,-1,0,S,0,0,142,42,-21,9
+[RX] Listening...
+UPD,143330,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,148166,1,4,-35,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.9,72.1],"route":1}]
+TX,155204,9,1,-1,0,S,0,0,142,42,-44,8
+[RX] Listening...
+UPD,159348,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,160642,1,4,-35,10
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[25.1,66.8],"route":1}]
+TX,171576,10,1,-1,0,S,0,0,142,42,-45,9
+[RX] Listening...
+UPD,175720,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,183076,1,4,-41,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[25.2,64.7],"route":1}]
+TX,188885,11,1,-1,0,S,0,0,142,42,-20,9
+[RX] Listening...
+UPD,193029,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,193742,1,4,-34,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[25.1,64.5],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,205723,12,1,-1,0,F,5,3,1536,42,-34,10
+[RX] Listening...
+UPD,209867,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,215941,1,4,-36,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[25.0,64.6],"route":1}]
+TX,219387,13,1,-1,0,S,0,0,143,42,-45,9
+[RX] Listening...
+UPD,223531,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,226002,1,4,-34,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.9,64.8],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,238373,14,1,-1,0,F,5,3,1723,42,-35,9
+[RX] Listening...
+UPD,242517,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,248015,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.8,65.0],"route":1}]
+TX,253781,15,1,-1,0,S,0,0,143,42,-52,9
+[RX] Listening...
+UPD,257925,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,259218,1,4,-43,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.8,65.0],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,272657,16,1,-1,0,F,5,3,1751,42,-38,9
+[RX] Listening...
+UPD,276801,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,281592,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.7,65.2],"route":1}]
+TX,285723,17,1,-1,0,S,0,0,142,42,-49,8
+[RX] Listening...
+UPD,289867,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,292330,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.7,65.3],"route":1}]
+TX,300531,18,1,-1,0,S,0,0,142,42,-44,8
+[RX] Listening...
+UPD,304675,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,305581,1,4,-37,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,316793,1,4,-43,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.6,65.5],"route":1}]
+TX,318735,19,1,-1,0,S,0,2,1115,42,-53,9
+[RX] Listening...
+UPD,322878,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,328871,1,4,-39,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.6,65.6],"route":1}]
+TX,335349,20,1,-1,0,S,0,0,230,42,-49,9
+[RX] Listening...
+UPD,339493,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,340618,1,4,-38,9
+From  1 -> received this: ping
+RX,351831,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,352861,21,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,357005,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,363003,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.3],"route":1}]
+TX,369023,22,1,-1,0,S,0,0,213,42,-49,6
+[RX] Listening...
+UPD,373167,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,375913,1,4,-39,9
+From  1 -> received this: ping
+RX,385948,1,4,-38,10
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.4,65.4],"route":1}]
+TX,386978,23,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,391122,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,398308,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.4],"route":1}]
+TX,403052,24,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,407196,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,408483,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.5],"route":1}]
+TX,419067,25,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,423211,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,433278,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.4,65.5],"route":1}]
+TX,435797,26,1,-1,0,S,0,0,142,42,-50,9
+[RX] Listening...
+UPD,439941,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,444760,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.3,65.6],"route":1}]
+TX,452856,27,1,-1,0,S,0,0,143,42,-47,8
+[RX] Listening...
+UPD,457000,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,457606,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.3,65.8],"route":1}]
+TX,470285,28,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,474429,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,480498,1,4,-42,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.3,65.9],"route":1}]
+TX,487413,29,1,-1,0,S,0,1,544,42,-50,9
+[RX] Listening...
+UPD,491557,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,65.9],"route":1}]
+TX,501782,30,1,-1,0,S,0,0,142,42,-48,9
+[RX] Listening...
+UPD,505926,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,513255,1,4,-39,10
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,516201,31,1,-1,0,S,0,0,143,42,-47,8
+[RX] Listening...
+UPD,520345,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,525182,1,4,-39,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,532644,32,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,536788,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,546437,1,4,-39,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,65.9],"route":1}]
+TX,549666,33,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,553810,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,558634,1,4,-42,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.3,66.0],"route":1}]
+TX,565686,34,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,569830,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,570835,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,580876,1,4,-39,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,66.1],"route":1}]
+TX,582637,35,1,-1,0,S,0,0,177,42,-48,9
+[RX] Listening...
+UPD,586781,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,592783,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,66.1],"route":1}]
+TX,597636,36,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,601780,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,603064,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.1],"route":1}]
+TX,612815,37,1,-1,0,S,0,0,141,42,-45,8
+[RX] Listening...
+UPD,616959,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,624316,1,4,-39,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,629371,38,1,-1,0,S,0,0,143,42,-50,9
+[RX] Listening...
+UPD,633515,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,638339,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,646132,39,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,650276,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,661949,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,66.1],"route":1}]
+TX,663869,40,1,-1,0,S,0,0,142,42,-48,9
+[RX] Listening...
+UPD,668013,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,674027,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,65.9],"route":1}]
+TX,679598,41,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,683742,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,686205,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,65.9],"route":1}]
+TX,693603,42,1,-1,0,S,0,0,142,42,-45,8
+[RX] Listening...
+UPD,697747,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,699032,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,709553,43,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,713697,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,722642,1,4,-39,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,725228,44,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,729372,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,734192,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,740171,45,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,744315,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,746784,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.1],"route":1}]
+TX,756653,46,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,760797,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,771853,47,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,775997,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,780894,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.1],"route":1}]
+TX,789319,48,1,-1,0,S,0,0,142,42,-45,9
+[RX] Listening...
+UPD,793463,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,793968,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,804008,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,66.1],"route":1}]
+TX,805478,49,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,809622,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,816804,1,4,-38,10
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.1],"route":1}]
+TX,823390,50,1,-1,0,S,0,0,142,42,-47,8
+[RX] Listening...
+UPD,827534,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,827939,1,4,-37,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,838349,51,1,-1,0,S,0,0,141,42,-49,9
+[RX] Listening...
+UPD,842493,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,850802,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,66.0],"route":1}]
+TX,855499,52,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,859643,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,860928,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,869720,53,1,-1,0,S,0,0,205,42,-49,9
+[RX] Listening...
+UPD,873864,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,886112,54,1,-1,0,S,0,0,141,42,-49,9
+[RX] Listening...
+UPD,890256,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,896325,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,901164,55,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,905308,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,907773,1,4,-38,10
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,917509,56,1,-1,0,S,0,0,141,42,-49,9
+[RX] Listening...
+UPD,921653,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,930201,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,933140,57,1,-1,0,S,0,0,303,42,-49,9
+[RX] Listening...
+UPD,937283,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,940931,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,949358,58,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,953502,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,953708,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,963760,1,4,-37,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.0,66.1],"route":1}]
+TX,964721,59,1,-1,0,S,0,0,142,42,-48,9
+[RX] Listening...
+UPD,968865,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,973686,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,979585,60,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,983729,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,985015,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,994107,61,1,-1,0,S,0,0,141,42,-48,9
+[RX] Listening...
+UPD,998251,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.0],"route":1}]
+TX,1010954,62,1,-1,0,S,0,2,1603,42,-49,9
+[RX] Listening...
+UPD,1015097,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1019807,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.0],"route":1}]
+TX,1026628,63,1,-1,0,S,0,0,142,42,-49,8
+[RX] Listening...
+UPD,1030772,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,1031378,1,4,-36,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,66.1],"route":1}]
+TX,1042928,64,1,-1,0,S,0,0,141,42,-48,9
+[RX] Listening...
+UPD,1047072,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1054319,1,4,-39,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,65.9],"route":1}]
+TX,1057566,65,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,1061710,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,1065351,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,65.9],"route":1}]
+TX,1072798,66,1,-1,0,S,0,0,142,42,-49,9
+[RX] Listening...
+UPD,1076942,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,1077046,1,4,-36,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,65.9],"route":1}]
+TX,1087644,67,1,-1,0,S,0,0,142,42,-47,9
+[RX] Listening...
+UPD,1091788,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1099477,1,4,-36,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.1,65.9],"route":1}]
+TX,1102417,68,1,-1,0,S,0,0,215,42,-43,9
+[RX] Listening...
+UPD,1106560,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1111385,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,65.8],"route":1}]
+TX,1119334,69,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,1123478,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,1124383,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1134424,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.1,65.8],"route":1}]
+TX,1136815,70,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,1140959,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1144599,1,4,-37,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,65.9],"route":1}]
+TX,1151192,71,1,-1,0,S,0,0,142,42,-48,9
+[RX] Listening...
+UPD,1155336,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1167034,1,4,-38,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,65.7],"route":1}]
+TX,1168178,72,1,-1,0,S,0,0,143,42,-48,9
+[RX] Listening...
+UPD,1172322,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1177141,1,4,-37,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.2,65.8],"route":1}]
+TX,1182453,73,1,-1,0,S,0,0,143,42,-48,9
+[RX] Listening...
+UPD,1186597,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1189066,1,4,-37,8
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.2,65.8],"route":1}]
+TX,1198632,74,1,-1,0,S,0,0,141,42,-48,9
+[RX] Listening...
+UPD,1202776,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1212676,1,4,-37,9
+From  1 -> received this: ping
+
+DHT22 -> [{"3":[24.1,65.8],"route":1}]
+TX,1216337,75,1,-1,0,S,0,0,143,42,-49,9
+[RX] Listening...
+UPD,1220481,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,1225305,1,4,-38,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.1,65.7],"route":1}]
+TX,1230782,76,1,-1,0,S,0,0,143,42,-44,8
+[RX] Listening...
+UPD,1234926,2,2,0,4044
+MH - Error in sending! Cause: no route
+RX,1238567,1,4,-38,9
+From  1 -> received this: ping

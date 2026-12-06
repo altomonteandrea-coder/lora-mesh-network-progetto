@@ -1,0 +1,274 @@
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,125568,7,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,125752,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 188777542, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+getMaxAllocHeap: 114676 bytes
+DHT22 inizializzato
+DHT22: prima lettura valida 24.5 C (umidita 65.7 %)
+LoRa Mesh Node 3
+Starting LoRa initialization...
+RF95 init succeeded
+Mesh manager init succeeded
+RF95 & Mesh ready
+CFG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=16000,upd=1,sensor=DHT22,singlehop=1,multihop=1,node=3
+FORMAT,TX=ms,ciclo,rotta_inizio,sonda,sonda_retx,esito,errore,retx,durata_ms,len,rssi,snr|UPD=ms,dest,errore,retx,durata_ms|RX=ms,from,len,rssi,snr
+COMANDI: period N | retries N | upd on|off | status
+FreeHeap after setup : 345260
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,10497,2,4,-127,-8
+From  2 -> received this: temp
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,24680,1,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,24864,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,41002,2,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,41186,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,55838,3,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,56022,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,71330,4,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,72665,2,5,3,1236
+MH - Error in sending! Cause: unable to deliver
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,85448,5,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,89591,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,100396,6,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,104539,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,114896,7,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,119039,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,129326,8,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,129634,2,0,0,209
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,135707,2,4,-122,-4
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,146143,9,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,147223,2,0,3,981
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,151004,2,4,-124,-8
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.6],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,160600,10,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,160784,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,167858,2,4,-124,-6
+From  2 -> received this: temp
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,178181,11,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,178365,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,182192,2,4,-119,-3
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,195806,12,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,195990,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,196811,2,4,-124,-5
+From  2 -> received this: temp
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,211748,13,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,213116,2,5,3,1269
+MH - Error in sending! Cause: unable to deliver
+RX,213179,2,4,-124,-7
+From  2 -> received this: temp
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,226181,14,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,230324,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.5,65.7],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,243631,15,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,247774,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,66.3],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,258516,16,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,262659,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[24.6,66.2],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,274835,17,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,278978,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,279370,2,4,-124,-6
+From  2 -> received this: temp

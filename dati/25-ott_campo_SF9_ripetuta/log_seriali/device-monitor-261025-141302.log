@@ -1,0 +1,807 @@
+14:13:10.306 > Gateway - Updating routing table...
+14:13:10.308 > Gateway - No route to node: 1
+14:13:10.310 > Gateway - No route to node: 2
+14:13:10.310 > Gateway - No route to node: 3
+14:13:19.595 > Gateway - Updating routing table...
+14:13:19.595 > Gateway - No route to node: 1
+14:13:19.601 > Gateway - No route to node: 2
+14:13:19.601 > Gateway - No route to node: 3
+14:13:31.204 > Gateway - Updating routing table...
+14:13:31.204 > Gateway - No route to node: 1
+14:13:31.204 > Gateway - No route to node: 2
+14:13:31.204 > Gateway - No route to node: 3
+14:13:42.806 > Gateway - Updating routing table...
+14:13:42.806 > Gateway - No route to node: 1
+14:13:42.821 > Gateway - No route to node: 2
+14:13:42.821 > Gateway - No route to node: 3
+14:13:55.587 > Gateway - Updating routing table...
+14:13:55.588 > Gateway - No route to node: 1
+14:13:55.590 > Gateway - No route to node: 2
+14:13:55.590 > Gateway - No route to node: 3
+14:13:59.008 > CFGCHG,freq_MHz=868.0,SF=9,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=241-482,toa_dati45B_ms=349,toa_ack_ms=124,ldro=0,ping=0,ping_interval_ms=11500,node=1
+14:14:07.208 > Gateway - Updating routing table...
+14:14:07.209 > Gateway - No route to node: 1
+14:14:07.215 > Gateway - No route to node: 2
+14:14:07.215 > Gateway - No route to node: 3
+14:14:09.101 > 
+14:14:09.105 > [RX] Raw message from Node 3: temp
+14:14:09.105 > RX,77631,3,4,-50,13,0
+14:14:09.105 > Failed format check (messaggio non riconosciuto)
+14:14:10.233 > 
+14:14:10.236 > [RX] Raw message from Node 3: [{"3":[23.2,52.3],"route":1}][dest1,next1]
+14:14:10.241 > RX,78764,3,42,-47,13,1
+14:14:10.241 > Node ID in message: 3
+14:14:10.468 > 1
+14:14:18.877 > Gateway - Updating routing table...
+14:14:18.877 > Gateway - No route to node: 1
+14:14:18.883 > Gateway - No route to node: 2
+14:14:18.883 > Gateway - Found route to node 3 via next hop 3
+14:14:29.167 > 
+14:14:29.168 > [RX] Raw message from Node 3: [{"3":[23.1,52.5],"route":1}][dest1,next1]
+14:14:29.173 > RX,97696,3,42,-48,13,1
+14:14:29.173 > Node ID in message: 3
+14:14:29.388 > 1
+14:14:29.683 > Gateway - Updating routing table...
+14:14:29.684 > Gateway - No route to node: 1
+14:14:29.689 > Gateway - No route to node: 2
+14:14:29.689 > Gateway - Found route to node 3 via next hop 3
+14:14:39.038 > Gateway - Updating routing table...
+14:14:39.039 > Gateway - No route to node: 1
+14:14:39.040 > Gateway - No route to node: 2
+14:14:39.040 > Gateway - Found route to node 3 via next hop 3
+14:14:48.176 > 
+14:14:48.176 > [RX] Raw message from Node 3: [{"3":[23.1,52.8],"route":1}][dest1,next1]
+14:14:48.182 > RX,116705,3,42,-48,13,1
+14:14:48.182 > Node ID in message: 3
+14:14:48.410 > 1
+14:14:51.038 > Gateway - Updating routing table...
+14:14:51.040 > Gateway - No route to node: 1
+14:14:51.040 > Gateway - No route to node: 2
+14:14:51.040 > Gateway - Found route to node 3 via next hop 3
+14:15:01.568 > Gateway - Updating routing table...
+14:15:01.568 > Gateway - No route to node: 1
+14:15:01.575 > Gateway - No route to node: 2
+14:15:01.575 > Gateway - Found route to node 3 via next hop 3
+14:15:06.181 > 
+14:15:06.182 > [RX] Raw message from Node 3: [{"3":[23.0,52.6],"route":1}][dest1,next1]
+14:15:06.187 > RX,134709,3,42,-45,13,1
+14:15:06.187 > Node ID in message: 3
+14:15:06.407 > 1
+14:15:13.717 > Gateway - Updating routing table...
+14:15:13.730 > Gateway - No route to node: 1
+14:15:13.730 > Gateway - No route to node: 2
+14:15:13.730 > Gateway - Found route to node 3 via next hop 3
+14:15:25.039 > 
+14:15:25.039 > [RX] Raw message from Node 3: [{"3":[22.9,52.9],"route":1}][dest1,next1]
+14:15:25.039 > RX,153566,3,42,-47,13,1
+14:15:25.039 > Node ID in message: 3
+14:15:25.272 > 1
+14:15:26.731 > Gateway - Updating routing table...
+14:15:26.735 > Gateway - No route to node: 1
+14:15:26.738 > Gateway - No route to node: 2
+14:15:26.738 > Gateway - Found route to node 3 via next hop 3
+14:15:37.256 > Gateway - Updating routing table...
+14:15:37.256 > Gateway - No route to node: 1
+14:15:37.272 > Gateway - No route to node: 2
+14:15:37.272 > Gateway - Found route to node 3 via next hop 3
+14:15:44.054 > 
+14:15:44.054 > [RX] Raw message from Node 3: [{"3":[22.9,52.8],"route":1}][dest1,next1]
+14:15:44.054 > RX,172588,3,42,-52,13,1
+14:15:44.054 > Node ID in message: 3
+14:15:44.289 > 1
+14:15:48.087 > Gateway - Updating routing table...
+14:15:48.087 > Gateway - No route to node: 1
+14:15:48.087 > Gateway - No route to node: 2
+14:15:48.087 > Gateway - Found route to node 3 via next hop 3
+14:15:58.623 > Gateway - Updating routing table...
+14:15:58.624 > Gateway - No route to node: 1
+14:15:58.630 > Gateway - No route to node: 2
+14:15:58.630 > Gateway - Found route to node 3 via next hop 3
+14:16:03.661 > 
+14:16:03.661 > [RX] Raw message from Node 3: [{"3":[22.8,53.0],"route":1}][dest1,next1]
+14:16:03.681 > RX,192200,3,42,-44,13,1
+14:16:03.681 > Node ID in message: 3
+14:16:03.901 > 1
+14:16:10.038 > Gateway - Updating routing table...
+14:16:10.038 > Gateway - No route to node: 1
+14:16:10.038 > Gateway - No route to node: 2
+14:16:10.038 > Gateway - Found route to node 3 via next hop 3
+14:16:21.739 > Gateway - Updating routing table...
+14:16:21.739 > Gateway - No route to node: 1
+14:16:21.745 > Gateway - No route to node: 2
+14:16:21.745 > Gateway - Found route to node 3 via next hop 3
+14:16:23.739 > 
+14:16:23.739 > [RX] Raw message from Node 3: [{"3":[22.8,49.8],"route":1}][dest1,next1]
+14:16:23.739 > RX,212268,3,42,-71,11,1
+14:16:23.739 > Node ID in message: 3
+14:16:23.976 > 1
+14:16:34.787 > Gateway - Updating routing table...
+14:16:34.790 > Gateway - No route to node: 1
+14:16:34.794 > Gateway - No route to node: 2
+14:16:34.794 > Gateway - Found route to node 3 via next hop 3
+14:16:44.382 > 
+14:16:44.382 > [RX] Raw message from Node 3: [{"3":[22.7,48.3],"route":1}][dest1,next1]
+14:16:44.390 > RX,232908,3,42,-80,13,1
+14:16:44.390 > Node ID in message: 3
+14:16:44.601 > 1
+14:16:44.891 > Gateway - Updating routing table...
+14:16:44.907 > Gateway - No route to node: 1
+14:16:44.907 > Gateway - No route to node: 2
+14:16:44.907 > Gateway - Found route to node 3 via next hop 3
+14:16:57.776 > Gateway - Updating routing table...
+14:16:57.777 > Gateway - No route to node: 1
+14:16:57.783 > Gateway - No route to node: 2
+14:16:57.783 > Gateway - Found route to node 3 via next hop 3
+14:17:02.987 > 
+14:17:02.988 > [RX] Raw message from Node 3: [{"3":[22.6,49.0],"route":1}][dest1,next1]
+14:17:02.988 > RX,251512,3,42,-90,13,1
+14:17:02.988 > Node ID in message: 3
+14:17:03.230 > 1
+14:17:09.351 > Gateway - Updating routing table...
+14:17:09.351 > Gateway - No route to node: 1
+14:17:09.373 > Gateway - No route to node: 2
+14:17:09.373 > Gateway - Found route to node 3 via next hop 3
+14:17:21.054 > Gateway - Updating routing table...
+14:17:21.054 > Gateway - No route to node: 1
+14:17:21.073 > Gateway - No route to node: 2
+14:17:21.073 > Gateway - Found route to node 3 via next hop 3
+14:17:24.575 > 
+14:17:24.578 > [RX] Raw message from Node 3: [{"3":[22.8,49.5],"route":1}][dest1,next1]
+14:17:24.582 > RX,273098,3,42,-107,8,1
+14:17:24.582 > Node ID in message: 3
+14:17:24.802 > 1
+14:17:32.107 > Gateway - Updating routing table...
+14:17:32.124 > Gateway - No route to node: 1
+14:17:32.135 > Gateway - No route to node: 2
+14:17:32.135 > Gateway - Found route to node 3 via next hop 3
+14:17:43.817 > Gateway - Updating routing table...
+14:17:43.817 > Gateway - No route to node: 1
+14:17:43.817 > Gateway - No route to node: 2
+14:17:43.817 > Gateway - Found route to node 3 via next hop 3
+14:17:45.842 > 
+14:17:45.842 > [RX] Raw message from Node 3: [{"3":[22.9,49.7],"route":1}][dest1,next1]
+14:17:45.842 > RX,294369,3,42,-107,9,1
+14:17:45.842 > Node ID in message: 3
+14:17:46.087 > 1
+14:17:54.560 > Gateway - Updating routing table...
+14:17:54.560 > Gateway - No route to node: 1
+14:17:54.566 > Gateway - No route to node: 2
+14:17:54.566 > Gateway - Found route to node 3 via next hop 3
+14:18:04.438 > 
+14:18:04.454 > [RX] Raw message from Node 3: [{"3":[22.6,47.5],"route":1}][dest1,next1]
+14:18:04.454 > RX,312975,3,42,-85,13,1
+14:18:04.454 > Node ID in message: 3
+14:18:04.689 > 1
+14:18:06.145 > Gateway - Updating routing table...
+14:18:06.145 > Gateway - No route to node: 1
+14:18:06.159 > Gateway - No route to node: 2
+14:18:06.159 > Gateway - Found route to node 3 via next hop 3
+14:18:16.685 > Gateway - Updating routing table...
+14:18:16.687 > Gateway - No route to node: 1
+14:18:16.688 > Gateway - No route to node: 2
+14:18:16.688 > Gateway - Found route to node 3 via next hop 3
+14:18:24.411 > 
+14:18:24.411 > [RX] Raw message from Node 3: [{"3":[22.6,47.5],"route":1}][dest1,next1]
+14:18:24.416 > RX,332933,3,42,-95,10,1
+14:18:24.416 > Node ID in message: 3
+14:18:24.639 > 1
+14:18:27.280 > Gateway - Updating routing table...
+14:18:27.281 > Gateway - No route to node: 1
+14:18:27.285 > Gateway - No route to node: 2
+14:18:27.285 > Gateway - Found route to node 3 via next hop 3
+14:18:38.981 > Gateway - Updating routing table...
+14:18:38.982 > Gateway - No route to node: 1
+14:18:38.986 > Gateway - No route to node: 2
+14:18:38.986 > Gateway - Found route to node 3 via next hop 3
+14:18:42.106 > 
+14:18:42.106 > [RX] Raw message from Node 3: [{"3":[22.6,47.5],"route":1}][dest1,next1]
+14:18:42.106 > RX,350630,3,42,-95,13,1
+14:18:42.106 > Node ID in message: 3
+14:18:42.347 > 1
+14:18:49.649 > Gateway - Updating routing table...
+14:18:49.649 > Gateway - No route to node: 1
+14:18:49.649 > Gateway - No route to node: 2
+14:18:49.649 > Gateway - Found route to node 3 via next hop 3
+14:19:01.383 > 
+14:19:01.384 > [RX] Raw message from Node 3: [{"3":[22.6,47.5],"route":1}][dest1,next1]
+14:19:01.388 > RX,369905,3,42,-93,11,1
+14:19:01.388 > Node ID in message: 3
+14:19:01.626 > 1
+14:19:01.904 > Gateway - Updating routing table...
+14:19:01.925 > Gateway - No route to node: 1
+14:19:01.925 > Gateway - No route to node: 2
+14:19:01.925 > Gateway - Found route to node 3 via next hop 3
+14:19:13.610 > Gateway - Updating routing table...
+14:19:13.616 > Gateway - No route to node: 1
+14:19:13.624 > Gateway - No route to node: 2
+14:19:13.624 > Gateway - Found route to node 3 via next hop 3
+14:19:21.359 > 
+14:19:21.359 > [RX] Raw message from Node 3: [{"3":[22.6,47.5],"route":1}][dest1,next1]
+14:19:21.359 > RX,389883,3,42,-84,10,1
+14:19:21.359 > Node ID in message: 3
+14:19:21.590 > 1
+14:19:24.232 > Gateway - Updating routing table...
+14:19:24.277 > Gateway - No route to node: 1
+14:19:24.277 > Gateway - No route to node: 2
+14:19:24.277 > Gateway - Found route to node 3 via next hop 3
+14:19:37.089 > Gateway - Updating routing table...
+14:19:37.089 > Gateway - No route to node: 1
+14:19:37.105 > Gateway - No route to node: 2
+14:19:37.105 > Gateway - Found route to node 3 via next hop 3
+14:19:42.137 > 
+14:19:42.152 > [RX] Raw message from Node 3: [{"3":[22.6,47.5],"route":1}][dest1,next1]
+14:19:42.152 > RX,410670,3,42,-92,12,1
+14:19:42.152 > Node ID in message: 3
+14:19:42.387 > 1
+14:19:48.526 > Gateway - Updating routing table...
+14:19:48.527 > Gateway - No route to node: 1
+14:19:48.532 > Gateway - No route to node: 2
+14:19:48.532 > Gateway - Found route to node 3 via next hop 3
+14:20:00.227 > Gateway - Updating routing table...
+14:20:00.227 > Gateway - No route to node: 1
+14:20:00.233 > Gateway - No route to node: 2
+14:20:00.233 > Gateway - Found route to node 3 via next hop 3
+14:20:01.261 > 
+14:20:01.274 > [RX] Raw message from Node 3: [{"3":[23.2,54.1],"route":1}][dest1,next1]
+14:20:01.274 > RX,429791,3,42,-91,13,1
+14:20:01.274 > Node ID in message: 3
+14:20:01.514 > 1
+14:20:12.324 > Gateway - Updating routing table...
+14:20:12.331 > Gateway - No route to node: 1
+14:20:12.331 > Gateway - No route to node: 2
+14:20:12.331 > Gateway - Found route to node 3 via next hop 3
+14:20:19.978 > 
+14:20:19.979 > [RX] Raw message from Node 3: [{"3":[23.4,54.0],"route":1}][dest1,next1]
+14:20:19.984 > RX,448496,3,42,-97,11,1
+14:20:19.984 > Node ID in message: 3
+14:20:20.217 > 1
+14:20:24.007 > Gateway - Updating routing table...
+14:20:24.023 > Gateway - No route to node: 1
+14:20:24.023 > Gateway - No route to node: 2
+14:20:24.023 > Gateway - Found route to node 3 via next hop 3
+14:20:34.539 > Gateway - Updating routing table...
+14:20:34.539 > Gateway - No route to node: 1
+14:20:34.539 > Gateway - No route to node: 2
+14:20:34.539 > Gateway - Found route to node 3 via next hop 3
+14:20:39.587 > 
+14:20:39.587 > [RX] Raw message from Node 3: [{"3":[23.4,54.0],"route":1}][dest1,next1]
+14:20:39.587 > RX,468108,3,42,-113,2,1
+14:20:39.587 > Node ID in message: 3
+14:20:39.833 > 1
+14:20:45.957 > Gateway - Updating routing table...
+14:20:45.957 > Gateway - No route to node: 1
+14:20:45.973 > Gateway - No route to node: 2
+14:20:45.973 > Gateway - Found route to node 3 via next hop 3
+14:20:57.467 > 
+14:20:57.467 > [RX] Raw message from Node 3: [{"3":[23.8,53.2],"route":1}][dest1,next1]
+14:20:57.477 > RX,485987,3,42,-109,6,1
+14:20:57.477 > Node ID in message: 3
+14:20:57.707 > 1
+14:20:57.990 > Gateway - Updating routing table...
+14:20:57.990 > Gateway - No route to node: 1
+14:20:58.006 > Gateway - No route to node: 2
+14:20:58.006 > Gateway - Found route to node 3 via next hop 3
+14:21:10.872 > Gateway - Updating routing table...
+14:21:10.872 > Gateway - No route to node: 1
+14:21:10.877 > Gateway - No route to node: 2
+14:21:10.877 > Gateway - Found route to node 3 via next hop 3
+14:21:22.569 > Gateway - Updating routing table...
+14:21:22.573 > Gateway - No route to node: 1
+14:21:22.578 > Gateway - No route to node: 2
+14:21:22.578 > Gateway - Found route to node 3 via next hop 3
+14:21:35.440 > Gateway - Updating routing table...
+14:21:35.440 > Gateway - No route to node: 1
+14:21:35.440 > Gateway - No route to node: 2
+14:21:35.440 > Gateway - Found route to node 3 via next hop 3
+14:21:44.803 > Gateway - Updating routing table...
+14:21:44.803 > Gateway - No route to node: 1
+14:21:44.803 > Gateway - No route to node: 2
+14:21:44.803 > Gateway - Found route to node 3 via next hop 3
+14:21:57.673 > Gateway - Updating routing table...
+14:21:57.673 > Gateway - No route to node: 1
+14:21:57.679 > Gateway - No route to node: 2
+14:21:57.679 > Gateway - Found route to node 3 via next hop 3
+14:22:09.367 > Gateway - Updating routing table...
+14:22:09.367 > Gateway - No route to node: 1
+14:22:09.381 > Gateway - No route to node: 2
+14:22:09.381 > Gateway - Found route to node 3 via next hop 3
+14:22:21.073 > Gateway - Updating routing table...
+14:22:21.074 > Gateway - No route to node: 1
+14:22:21.081 > Gateway - No route to node: 2
+14:22:21.081 > Gateway - Found route to node 3 via next hop 3
+14:22:33.939 > Gateway - Updating routing table...
+14:22:33.939 > Gateway - No route to node: 1
+14:22:33.939 > Gateway - No route to node: 2
+14:22:33.939 > Gateway - Found route to node 3 via next hop 3
+14:22:34.186 > 
+14:22:34.188 > [RX] Raw message from Node 3: temp
+14:22:34.188 > RX,582699,3,4,-131,-12,0
+14:22:34.188 > Failed format check (messaggio non riconosciuto)
+14:22:35.444 > 
+14:22:35.446 > [RX] Raw message from Node 3: [{"3":[24.8,51.0],"route":1}][dest1,next1]
+14:22:35.450 > RX,583957,3,42,-131,-12,1
+14:22:35.450 > Node ID in message: 3
+14:22:35.686 > 1
+14:22:42.987 > Gateway - Updating routing table...
+14:22:42.987 > Gateway - No route to node: 1
+14:22:42.987 > Gateway - No route to node: 2
+14:22:42.987 > Gateway - Found route to node 3 via next hop 3
+14:22:54.389 > 
+14:22:54.390 > [RX] Raw message from Node 3: [{"3":[25.2,50.6],"route":1}][dest1,next1]
+14:22:54.390 > RX,602902,3,42,-133,-12,1
+14:22:54.390 > Node ID in message: 3
+14:22:54.631 > 1
+14:22:54.920 > Gateway - Updating routing table...
+14:22:54.920 > Gateway - No route to node: 1
+14:22:54.927 > Gateway - No route to node: 2
+14:22:54.927 > Gateway - Found route to node 3 via next hop 3
+14:23:06.620 > Gateway - Updating routing table...
+14:23:06.620 > Gateway - No route to node: 1
+14:23:06.626 > Gateway - No route to node: 2
+14:23:06.626 > Gateway - Found route to node 3 via next hop 3
+14:23:14.160 > 
+14:23:14.170 > [RX] Raw message from Node 3: [{"3":[25.5,49.7],"route":1}][dest1,next1]
+14:23:14.174 > RX,622682,3,42,-131,-12,1
+14:23:14.174 > Node ID in message: 3
+14:23:14.409 > 1
+14:23:18.204 > Gateway - Updating routing table...
+14:23:18.204 > Gateway - No route to node: 1
+14:23:18.204 > Gateway - No route to node: 2
+14:23:18.204 > Gateway - Found route to node 3 via next hop 3
+14:23:29.905 > Gateway - Updating routing table...
+14:23:29.905 > Gateway - No route to node: 1
+14:23:29.910 > Gateway - No route to node: 2
+14:23:29.910 > Gateway - Found route to node 3 via next hop 3
+14:23:40.437 > Gateway - Updating routing table...
+14:23:40.437 > Gateway - No route to node: 1
+14:23:40.437 > Gateway - No route to node: 2
+14:23:40.437 > Gateway - Found route to node 3 via next hop 3
+14:23:50.971 > Gateway - Updating routing table...
+14:23:50.971 > Gateway - No route to node: 1
+14:23:50.976 > Gateway - No route to node: 2
+14:23:50.976 > Gateway - Found route to node 3 via next hop 3
+14:24:03.839 > Gateway - Updating routing table...
+14:24:03.839 > Gateway - No route to node: 1
+14:24:03.839 > Gateway - No route to node: 2
+14:24:03.839 > Gateway - Found route to node 3 via next hop 3
+14:24:11.888 > 
+14:24:11.904 > [RX] Raw message from Node 3: temp
+14:24:11.904 > RX,680410,3,4,-132,-12,0
+14:24:11.904 > Failed format check (messaggio non riconosciuto)
+14:24:13.077 > 
+14:24:13.077 > [RX] Raw message from Node 3: [{"3":[26.1,49.2],"route":1}][dest1,next1]
+14:24:13.084 > RX,681589,3,42,-132,-13,1
+14:24:13.084 > Node ID in message: 3
+14:24:13.320 > 1
+14:24:14.779 > Gateway - Updating routing table...
+14:24:14.780 > Gateway - No route to node: 1
+14:24:14.784 > Gateway - No route to node: 2
+14:24:14.784 > Gateway - Found route to node 3 via next hop 3
+14:24:26.480 > Gateway - Updating routing table...
+14:24:26.482 > Gateway - No route to node: 1
+14:24:26.485 > Gateway - No route to node: 2
+14:24:26.485 > Gateway - Found route to node 3 via next hop 3
+14:24:32.556 > 
+14:24:32.556 > [RX] Raw message from Node 3: [{"3":[26.3,48.8],"route":1}][dest1,next1]
+14:24:32.574 > RX,701077,3,42,-130,-11,1
+14:24:32.574 > Node ID in message: 3
+14:24:32.806 > 1
+14:24:36.605 > Gateway - Updating routing table...
+14:24:36.605 > Gateway - No route to node: 1
+14:24:36.605 > Gateway - No route to node: 2
+14:24:36.605 > Gateway - Found route to node 3 via next hop 3
+14:24:45.968 > Gateway - Updating routing table...
+14:24:45.968 > Gateway - No route to node: 1
+14:24:45.968 > Gateway - No route to node: 2
+14:24:45.968 > Gateway - Found route to node 3 via next hop 3
+14:24:51.436 > 
+14:24:51.436 > [RX] Raw message from Node 3: [{"3":[26.5,47.9],"route":1}][dest1,next1]
+14:24:51.447 > RX,719953,3,42,-131,-12,1
+14:24:51.447 > Node ID in message: 3
+14:24:51.686 > 1
+14:24:56.637 > Gateway - Updating routing table...
+14:24:56.637 > Gateway - No route to node: 1
+14:24:56.652 > Gateway - No route to node: 2
+14:24:56.652 > Gateway - Found route to node 3 via next hop 3
+14:25:07.182 > Gateway - Updating routing table...
+14:25:07.185 > Gateway - No route to node: 1
+14:25:07.189 > Gateway - No route to node: 2
+14:25:07.189 > Gateway - Found route to node 3 via next hop 3
+14:25:11.152 > 
+14:25:11.169 > [RX] Raw message from Node 3: [{"3":[26.7,48.0],"route":1}][dest1,next1]
+14:25:11.172 > RX,739676,3,42,-131,-12,1
+14:25:11.172 > Node ID in message: 3
+14:25:11.404 > 1
+14:25:17.540 > Gateway - Updating routing table...
+14:25:17.540 > Gateway - No route to node: 1
+14:25:17.540 > Gateway - No route to node: 2
+14:25:17.540 > Gateway - Found route to node 3 via next hop 3
+14:25:26.902 > Gateway - Updating routing table...
+14:25:26.902 > Gateway - No route to node: 1
+14:25:26.902 > Gateway - No route to node: 2
+14:25:26.902 > Gateway - Found route to node 3 via next hop 3
+14:25:31.825 > 
+14:25:31.826 > [RX] Raw message from Node 3: [{"3":[26.9,48.1],"route":1}][dest1,next1]
+14:25:31.832 > RX,760333,3,42,-131,-12,1
+14:25:31.832 > Node ID in message: 3
+14:25:32.055 > 1
+14:25:39.370 > Gateway - Updating routing table...
+14:25:39.372 > Gateway - No route to node: 1
+14:25:39.380 > Gateway - No route to node: 2
+14:25:39.380 > Gateway - Found route to node 3 via next hop 3
+14:25:49.901 > Gateway - Updating routing table...
+14:25:49.901 > Gateway - No route to node: 1
+14:25:49.906 > Gateway - No route to node: 2
+14:25:49.906 > Gateway - Found route to node 3 via next hop 3
+14:26:01.602 > Gateway - Updating routing table...
+14:26:01.602 > Gateway - No route to node: 1
+14:26:01.602 > Gateway - No route to node: 2
+14:26:01.602 > Gateway - Found route to node 3 via next hop 3
+14:26:13.297 > Gateway - Updating routing table...
+14:26:13.303 > Gateway - No route to node: 1
+14:26:13.303 > Gateway - No route to node: 2
+14:26:13.303 > Gateway - Found route to node 3 via next hop 3
+14:26:26.169 > Gateway - Updating routing table...
+14:26:26.169 > Gateway - No route to node: 1
+14:26:26.182 > Gateway - No route to node: 2
+14:26:26.182 > Gateway - Found route to node 3 via next hop 3
+14:26:39.041 > Gateway - Updating routing table...
+14:26:39.041 > Gateway - No route to node: 1
+14:26:39.046 > Gateway - No route to node: 2
+14:26:39.046 > Gateway - Found route to node 3 via next hop 3
+14:26:51.909 > Gateway - Updating routing table...
+14:26:51.909 > Gateway - No route to node: 1
+14:26:51.909 > Gateway - No route to node: 2
+14:26:51.909 > Gateway - Found route to node 3 via next hop 3
+14:27:03.602 > Gateway - Updating routing table...
+14:27:03.602 > Gateway - No route to node: 1
+14:27:03.618 > Gateway - No route to node: 2
+14:27:03.618 > Gateway - Found route to node 3 via next hop 3
+14:27:15.303 > Gateway - Updating routing table...
+14:27:15.303 > Gateway - No route to node: 1
+14:27:15.319 > Gateway - No route to node: 2
+14:27:15.319 > Gateway - Found route to node 3 via next hop 3
+14:27:25.835 > Gateway - Updating routing table...
+14:27:25.835 > Gateway - No route to node: 1
+14:27:25.846 > Gateway - No route to node: 2
+14:27:25.846 > Gateway - Found route to node 3 via next hop 3
+14:27:36.370 > Gateway - Updating routing table...
+14:27:36.375 > Gateway - No route to node: 1
+14:27:36.382 > Gateway - No route to node: 2
+14:27:36.382 > Gateway - Found route to node 3 via next hop 3
+14:27:46.906 > Gateway - Updating routing table...
+14:27:46.906 > Gateway - No route to node: 1
+14:27:46.906 > Gateway - No route to node: 2
+14:27:46.906 > Gateway - Found route to node 3 via next hop 3
+14:27:58.592 > Gateway - Updating routing table...
+14:27:58.607 > Gateway - No route to node: 1
+14:27:58.607 > Gateway - No route to node: 2
+14:27:58.607 > Gateway - Found route to node 3 via next hop 3
+14:28:09.138 > Gateway - Updating routing table...
+14:28:09.140 > Gateway - No route to node: 1
+14:28:09.140 > Gateway - No route to node: 2
+14:28:09.140 > Gateway - Found route to node 3 via next hop 3
+14:28:20.838 > Gateway - Updating routing table...
+14:28:20.839 > Gateway - No route to node: 1
+14:28:20.841 > Gateway - No route to node: 2
+14:28:20.841 > Gateway - Found route to node 3 via next hop 3
+14:28:33.704 > Gateway - Updating routing table...
+14:28:33.704 > Gateway - No route to node: 1
+14:28:33.704 > Gateway - No route to node: 2
+14:28:33.704 > Gateway - Found route to node 3 via next hop 3
+14:28:44.236 > Gateway - Updating routing table...
+14:28:44.252 > Gateway - No route to node: 1
+14:28:44.252 > Gateway - No route to node: 2
+14:28:44.252 > Gateway - Found route to node 3 via next hop 3
+14:28:54.770 > Gateway - Updating routing table...
+14:28:54.770 > Gateway - No route to node: 1
+14:28:54.770 > Gateway - No route to node: 2
+14:28:54.770 > Gateway - Found route to node 3 via next hop 3
+14:29:05.291 > Gateway - Updating routing table...
+14:29:05.291 > Gateway - No route to node: 1
+14:29:05.306 > Gateway - No route to node: 2
+14:29:05.306 > Gateway - Found route to node 3 via next hop 3
+14:29:18.169 > Gateway - Updating routing table...
+14:29:18.169 > Gateway - No route to node: 1
+14:29:18.177 > Gateway - No route to node: 2
+14:29:18.177 > Gateway - Found route to node 3 via next hop 3
+14:29:29.871 > Gateway - Updating routing table...
+14:29:29.874 > Gateway - No route to node: 1
+14:29:29.878 > Gateway - No route to node: 2
+14:29:29.878 > Gateway - Found route to node 3 via next hop 3
+14:29:41.636 > Gateway - Updating routing table...
+14:29:41.637 > Gateway - No route to node: 1
+14:29:41.638 > Gateway - No route to node: 2
+14:29:41.638 > Gateway - Found route to node 3 via next hop 3
+14:29:52.231 > Gateway - Updating routing table...
+14:29:52.233 > Gateway - No route to node: 1
+14:29:52.237 > Gateway - No route to node: 2
+14:29:52.237 > Gateway - Found route to node 3 via next hop 3
+14:30:01.644 > Gateway - Updating routing table...
+14:30:01.644 > Gateway - No route to node: 1
+14:30:01.653 > Gateway - No route to node: 2
+14:30:01.653 > Gateway - Found route to node 3 via next hop 3
+14:30:13.421 > Gateway - Updating routing table...
+14:30:13.425 > Gateway - No route to node: 1
+14:30:13.429 > Gateway - No route to node: 2
+14:30:13.429 > Gateway - Found route to node 3 via next hop 3
+14:30:24.007 > Gateway - Updating routing table...
+14:30:24.007 > Gateway - No route to node: 1
+14:30:24.023 > Gateway - No route to node: 2
+14:30:24.023 > Gateway - Found route to node 3 via next hop 3
+14:30:34.604 > Gateway - Updating routing table...
+14:30:34.604 > Gateway - No route to node: 1
+14:30:34.604 > Gateway - No route to node: 2
+14:30:34.604 > Gateway - Found route to node 3 via next hop 3
+14:30:45.201 > Gateway - Updating routing table...
+14:30:45.201 > Gateway - No route to node: 1
+14:30:45.201 > Gateway - No route to node: 2
+14:30:45.201 > Gateway - Found route to node 3 via next hop 3
+14:30:56.979 > Gateway - Updating routing table...
+14:30:56.980 > Gateway - No route to node: 1
+14:30:56.985 > Gateway - No route to node: 2
+14:30:56.985 > Gateway - Found route to node 3 via next hop 3
+14:31:08.741 > Gateway - Updating routing table...
+14:31:08.741 > Gateway - No route to node: 1
+14:31:08.757 > Gateway - No route to node: 2
+14:31:08.757 > Gateway - Found route to node 3 via next hop 3
+14:31:19.336 > Gateway - Updating routing table...
+14:31:19.336 > Gateway - No route to node: 1
+14:31:19.352 > Gateway - No route to node: 2
+14:31:19.352 > Gateway - Found route to node 3 via next hop 3
+14:31:31.117 > Gateway - Updating routing table...
+14:31:31.117 > Gateway - No route to node: 1
+14:31:31.123 > Gateway - No route to node: 2
+14:31:31.123 > Gateway - Found route to node 3 via next hop 3
+14:31:42.885 > Gateway - Updating routing table...
+14:31:42.885 > Gateway - No route to node: 1
+14:31:42.885 > Gateway - No route to node: 2
+14:31:42.885 > Gateway - Found route to node 3 via next hop 3
+14:31:55.836 > Gateway - Updating routing table...
+14:31:55.838 > Gateway - No route to node: 1
+14:31:55.843 > Gateway - No route to node: 2
+14:31:55.843 > Gateway - Found route to node 3 via next hop 3
+14:32:07.602 > Gateway - Updating routing table...
+14:32:07.602 > Gateway - No route to node: 1
+14:32:07.618 > Gateway - No route to node: 2
+14:32:07.618 > Gateway - Found route to node 3 via next hop 3
+14:32:18.198 > Gateway - Updating routing table...
+14:32:18.206 > Gateway - No route to node: 1
+14:32:18.206 > Gateway - No route to node: 2
+14:32:18.206 > Gateway - Found route to node 3 via next hop 3
+14:32:28.797 > Gateway - Updating routing table...
+14:32:28.803 > Gateway - No route to node: 1
+14:32:28.803 > Gateway - No route to node: 2
+14:32:28.803 > Gateway - Found route to node 3 via next hop 3
+14:32:40.568 > Gateway - Updating routing table...
+14:32:40.571 > Gateway - No route to node: 1
+14:32:40.576 > Gateway - No route to node: 2
+14:32:40.576 > Gateway - Found route to node 3 via next hop 3
+14:32:52.335 > Gateway - Updating routing table...
+14:32:52.335 > Gateway - No route to node: 1
+14:32:52.335 > Gateway - No route to node: 2
+14:32:52.335 > Gateway - Found route to node 3 via next hop 3
+14:33:02.936 > Gateway - Updating routing table...
+14:33:02.937 > Gateway - No route to node: 1
+14:33:02.938 > Gateway - No route to node: 2
+14:33:02.938 > Gateway - Found route to node 3 via next hop 3
+14:33:12.355 > Gateway - Updating routing table...
+14:33:12.357 > Gateway - No route to node: 1
+14:33:12.360 > Gateway - No route to node: 2
+14:33:12.360 > Gateway - Found route to node 3 via next hop 3
+14:33:24.127 > Gateway - Updating routing table...
+14:33:24.130 > Gateway - No route to node: 1
+14:33:24.135 > Gateway - No route to node: 2
+14:33:24.135 > Gateway - Found route to node 3 via next hop 3
+14:33:35.890 > Gateway - Updating routing table...
+14:33:35.890 > Gateway - No route to node: 1
+14:33:35.901 > Gateway - No route to node: 2
+14:33:35.901 > Gateway - Found route to node 3 via next hop 3
+14:33:46.488 > Gateway - Updating routing table...
+14:33:46.488 > Gateway - No route to node: 1
+14:33:46.488 > Gateway - No route to node: 2
+14:33:46.488 > Gateway - Found route to node 3 via next hop 3
+14:33:57.089 > Gateway - Updating routing table...
+14:33:57.090 > Gateway - No route to node: 1
+14:33:57.097 > Gateway - No route to node: 2
+14:33:57.097 > Gateway - Found route to node 3 via next hop 3
+14:34:08.861 > Gateway - Updating routing table...
+14:34:08.863 > Gateway - No route to node: 1
+14:34:08.868 > Gateway - No route to node: 2
+14:34:08.868 > Gateway - Found route to node 3 via next hop 3
+14:34:19.454 > Gateway - Updating routing table...
+14:34:19.459 > Gateway - No route to node: 1
+14:34:19.461 > Gateway - No route to node: 2
+14:34:19.461 > Gateway - Found route to node 3 via next hop 3
+14:34:21.388 > 
+14:34:21.388 > [RX] Raw message from Node 3: temp
+14:34:21.388 > RX,1289881,3,4,-104,10,0
+14:34:21.388 > Failed format check (messaggio non riconosciuto)
+14:34:22.545 > 
+14:34:22.545 > [RX] Raw message from Node 3: [{"3":[27.0,40.9],"route":1}][dest1,next1]
+14:34:22.545 > RX,1291036,3,42,-112,3,1
+14:34:22.545 > Node ID in message: 3
+14:34:22.788 > 1
+14:34:31.315 > Gateway - Updating routing table...
+14:34:31.315 > Gateway - No route to node: 1
+14:34:31.323 > Gateway - No route to node: 2
+14:34:31.323 > Gateway - Found route to node 3 via next hop 3
+14:34:39.202 > 
+14:34:39.202 > [RX] Raw message from Node 3: [{"3":[27.1,40.9],"route":1}][dest1,next1]
+14:34:39.202 > RX,1307694,3,42,-105,8,1
+14:34:39.202 > Node ID in message: 3
+14:34:39.436 > 1
+14:34:42.089 > Gateway - Updating routing table...
+14:34:42.089 > Gateway - No route to node: 1
+14:34:42.105 > Gateway - No route to node: 2
+14:34:42.105 > Gateway - Found route to node 3 via next hop 3
+14:34:52.686 > Gateway - Updating routing table...
+14:34:52.686 > Gateway - No route to node: 1
+14:34:52.686 > Gateway - No route to node: 2
+14:34:52.686 > Gateway - Found route to node 3 via next hop 3
+14:35:00.511 > 
+14:35:00.511 > [RX] Raw message from Node 3: [{"3":[27.2,40.6],"route":1}][dest1,next1]
+14:35:00.522 > RX,1329005,3,42,-87,12,1
+14:35:00.522 > Node ID in message: 3
+14:35:00.757 > 1
+14:35:05.761 > Gateway - Updating routing table...
+14:35:05.761 > Gateway - No route to node: 1
+14:35:05.766 > Gateway - No route to node: 2
+14:35:05.766 > Gateway - Found route to node 3 via next hop 3
+14:35:17.533 > Gateway - Updating routing table...
+14:35:17.536 > Gateway - No route to node: 1
+14:35:17.538 > Gateway - No route to node: 2
+14:35:17.538 > Gateway - Found route to node 3 via next hop 3
+14:35:19.137 > 
+14:35:19.137 > [RX] Raw message from Node 3: [{"3":[27.3,41.1],"route":1}][dest1,next1]
+14:35:19.137 > RX,1347625,3,42,-99,11,1
+14:35:19.137 > Node ID in message: 3
+14:35:19.379 > 1
+14:35:29.085 > Gateway - Updating routing table...
+14:35:29.086 > Gateway - No route to node: 1
+14:35:29.089 > Gateway - No route to node: 2
+14:35:29.089 > Gateway - Found route to node 3 via next hop 3
+14:35:38.454 > 
+14:35:38.454 > [RX] Raw message from Node 3: [{"3":[27.5,40.5],"route":1}][dest1,next1]
+14:35:38.454 > RX,1366941,3,42,-86,12,1
+14:35:38.454 > Node ID in message: 3
+14:35:38.685 > 1
+14:35:42.522 > Gateway - Updating routing table...
+14:35:42.527 > Gateway - No route to node: 1
+14:35:42.529 > Gateway - No route to node: 2
+14:35:42.529 > Gateway - Found route to node 3 via next hop 3
+14:35:53.108 > Gateway - Updating routing table...
+14:35:53.119 > Gateway - No route to node: 1
+14:35:53.127 > Gateway - No route to node: 2
+14:35:53.127 > Gateway - Found route to node 3 via next hop 3
+14:35:56.326 > 
+14:35:56.328 > [RX] Raw message from Node 3: [{"3":[27.7,41.3],"route":1}][dest1,next1]
+14:35:56.336 > RX,1384813,3,42,-103,10,1
+14:35:56.336 > Node ID in message: 3
+14:35:56.560 > 1
+14:36:03.919 > Gateway - Updating routing table...
+14:36:03.919 > Gateway - No route to node: 1
+14:36:03.929 > Gateway - No route to node: 2
+14:36:03.929 > Gateway - Found route to node 3 via next hop 3
+14:36:14.517 > Gateway - Updating routing table...
+14:36:14.517 > Gateway - No route to node: 1
+14:36:14.525 > Gateway - No route to node: 2
+14:36:14.525 > Gateway - Found route to node 3 via next hop 3
+14:36:16.622 > 
+14:36:16.623 > [RX] Raw message from Node 3: [{"3":[27.1,39.0],"route":1}][dest1,next1]
+14:36:16.628 > RX,1405108,3,42,-88,11,1
+14:36:16.628 > Node ID in message: 3
+14:36:16.853 > 1
+14:36:24.207 > Gateway - Updating routing table...
+14:36:24.207 > Gateway - No route to node: 1
+14:36:24.229 > Gateway - No route to node: 2
+14:36:24.229 > Gateway - Found route to node 3 via next hop 3
+14:36:35.078 > 
+14:36:35.080 > [RX] Raw message from Node 3: [{"3":[25.8,41.6],"route":1}][dest1,next1]
+14:36:35.084 > RX,1423564,3,42,-105,8,1
+14:36:35.084 > Node ID in message: 3
+14:36:35.320 > 1
+14:36:35.618 > Gateway - Updating routing table...
+14:36:35.623 > Gateway - No route to node: 1
+14:36:35.623 > Gateway - No route to node: 2
+14:36:35.623 > Gateway - Found route to node 3 via next hop 3
+14:36:46.211 > Gateway - Updating routing table...
+14:36:46.211 > Gateway - No route to node: 1
+14:36:46.227 > Gateway - No route to node: 2
+14:36:46.227 > Gateway - Found route to node 3 via next hop 3
+14:36:56.803 > Gateway - Updating routing table...
+14:36:56.803 > Gateway - No route to node: 1
+14:36:56.803 > Gateway - No route to node: 2
+14:36:56.803 > Gateway - Found route to node 3 via next hop 3
+14:36:57.050 > 
+14:36:57.052 > [RX] Raw message from Node 3: [{"3":[24.9,43.4],"route":1}][dest1,next1]
+14:36:57.058 > RX,1445536,3,42,-99,10,1
+14:36:57.058 > Node ID in message: 3
+14:36:57.288 > 1
+14:37:06.989 > Gateway - Updating routing table...
+14:37:06.989 > Gateway - No route to node: 1
+14:37:07.005 > Gateway - No route to node: 2
+14:37:07.005 > Gateway - Found route to node 3 via next hop 3
+14:37:17.591 > Gateway - Updating routing table...
+14:37:17.591 > Gateway - No route to node: 1
+14:37:17.601 > Gateway - No route to node: 2
+14:37:17.601 > Gateway - Found route to node 3 via next hop 3
+14:37:18.714 > 
+14:37:18.714 > [RX] Raw message from Node 3: [{"3":[24.5,44.8],"route":1}][dest1,next1]
+14:37:18.721 > RX,1467198,3,42,-102,12,1
+14:37:18.721 > Node ID in message: 3
+14:37:18.956 > 1
+14:37:29.836 > Gateway - Updating routing table...
+14:37:29.836 > Gateway - No route to node: 1
+14:37:29.836 > Gateway - No route to node: 2
+14:37:29.836 > Gateway - Found route to node 3 via next hop 3
+14:37:40.435 > Gateway - Updating routing table...
+14:37:40.436 > Gateway - No route to node: 1
+14:37:40.439 > Gateway - No route to node: 2
+14:37:40.439 > Gateway - Found route to node 3 via next hop 3
+14:37:41.052 > 
+14:37:41.052 > [RX] Raw message from Node 3: [{"3":[24.3,45.5],"route":1}][dest1,next1]
+14:37:41.052 > RX,1489537,3,42,-84,10,1
+14:37:41.052 > Node ID in message: 3
+14:37:41.287 > 1
+14:37:53.351 > Gateway - Updating routing table...
+14:37:53.351 > Gateway - No route to node: 1
+14:37:53.351 > Gateway - No route to node: 2
+14:37:53.351 > Gateway - Found route to node 3 via next hop 3
+14:38:03.336 > 
+14:38:03.337 > [RX] Raw message from Node 3: [{"3":[24.1,46.3],"route":1}][dest1,next1]
+14:38:03.342 > RX,1511818,3,42,-70,14,1
+14:38:03.342 > Node ID in message: 3
+14:38:03.578 > 1
+14:38:03.874 > Gateway - Updating routing table...
+14:38:03.878 > Gateway - No route to node: 1
+14:38:03.881 > Gateway - No route to node: 2
+14:38:03.881 > Gateway - Found route to node 3 via next hop 3
+14:38:14.457 > Gateway - Updating routing table...
+14:38:14.472 > Gateway - No route to node: 1
+14:38:14.477 > Gateway - No route to node: 2
+14:38:14.477 > Gateway - Found route to node 3 via next hop 3
+14:38:23.104 > 
+14:38:23.105 > [RX] Raw message from Node 3: [{"3":[23.9,51.2],"route":1}][dest1,next1]
+14:38:23.109 > RX,1531585,3,42,-48,13,1
+14:38:23.109 > Node ID in message: 3
+14:38:23.344 > 1
+14:38:27.172 > Gateway - Updating routing table...
+14:38:27.176 > Gateway - No route to node: 1
+14:38:27.178 > Gateway - No route to node: 2
+14:38:27.178 > Gateway - Found route to node 3 via next hop 3
+14:38:40.118 > Gateway - Updating routing table...
+14:38:40.118 > Gateway - No route to node: 1
+14:38:40.127 > Gateway - No route to node: 2
+14:38:40.127 > Gateway - Found route to node 3 via next hop 3
+14:38:41.815 > 
+14:38:41.816 > [RX] Raw message from Node 3: [{"3":[23.7,51.4],"route":1}][dest1,next1]
+14:38:41.823 > RX,1550296,3,42,-48,10,1
+14:38:41.823 > Node ID in message: 3
+14:38:42.056 > 1
+14:38:51.757 > Gateway - Updating routing table...
+14:38:51.757 > Gateway - No route to node: 1
+14:38:51.772 > Gateway - No route to node: 2
+14:38:51.772 > Gateway - Found route to node 3 via next hop 3
+14:39:03.767 > 
+14:39:03.767 > [RX] Raw message from Node 3: [{"3":[23.7,51.7],"route":1}][dest1,next1]
+14:39:03.767 > RX,1572247,3,42,-55,10,1
+14:39:03.767 > Node ID in message: 3
+14:39:04.003 > 1
+14:39:04.293 > Gateway - Updating routing table...
+14:39:04.307 > Gateway - No route to node: 1
+14:39:04.307 > Gateway - No route to node: 2
+14:39:04.307 > Gateway - Found route to node 3 via next hop 3
+14:39:16.078 > Gateway - Updating routing table...
+14:39:16.078 > Gateway - No route to node: 1
+14:39:16.084 > Gateway - No route to node: 2
+14:39:16.084 > Gateway - Found route to node 3 via next hop 3
+14:39:24.204 > 
+14:39:24.209 > [RX] Raw message from Node 3: [{"3":[23.6,51.9],"route":1}][dest1,next1]
+14:39:24.212 > RX,1592684,3,42,-48,13,1
+14:39:24.212 > Node ID in message: 3
+14:39:24.446 > 1
+14:39:27.091 > Gateway - Updating routing table...
+14:39:27.091 > Gateway - No route to node: 1
+14:39:27.099 > Gateway - No route to node: 2
+14:39:27.099 > Gateway - Found route to node 3 via next hop 3

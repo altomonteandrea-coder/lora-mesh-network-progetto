@@ -1,0 +1,133 @@
+17:04:56.863 > Updating routing table...
+17:04:56.868 > Checkpoint - route is null for node: 1
+17:04:56.870 > Checkpoint - route is null for node: 2
+17:04:56.870 > Checkpoint - route is null for node: 3
+17:05:01.064 > CFGCHG,freq_MHz=868.0,SF=12,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=1155-2310,toa_dati45B_ms=2466,toa_ack_ms=827,ldro=1,period_ms=20000,upd=0,sensor=DHT22,singlehop=0,multihop=1,node=2
+17:05:01.966 > 
+17:05:02.012 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:05:02.019 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:05:02.019 > No route found to node 1 from node 2
+17:05:09.534 > Updating routing table...
+17:05:09.547 > Checkpoint - route is null for node: 1
+17:05:09.547 > Checkpoint - route is null for node: 2
+17:05:09.547 > Checkpoint - route is null for node: 3
+17:05:20.400 > Updating routing table...
+17:05:20.402 > Checkpoint - route is null for node: 1
+17:05:20.402 > Checkpoint - route is null for node: 2
+17:05:20.402 > Checkpoint - route is null for node: 3
+17:05:23.289 > 
+17:05:23.335 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:05:23.347 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:05:23.347 > No route found to node 1 from node 2
+17:05:33.244 > Updating routing table...
+17:05:33.249 > Checkpoint - route is null for node: 1
+17:05:33.249 > Checkpoint - route is null for node: 2
+17:05:33.249 > Checkpoint - route is null for node: 3
+17:05:41.603 > 
+17:05:41.652 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:05:41.652 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:05:41.652 > No route found to node 1 from node 2
+17:05:44.966 > Updating routing table...
+17:05:44.966 > Checkpoint - route is null for node: 1
+17:05:44.981 > Checkpoint - route is null for node: 2
+17:05:44.981 > Checkpoint - route is null for node: 3
+17:05:56.999 > Updating routing table...
+17:05:57.014 > Checkpoint - route is null for node: 1
+17:05:57.021 > Checkpoint - route is null for node: 2
+17:05:57.021 > Checkpoint - route is null for node: 3
+17:06:03.242 > 
+17:06:03.283 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:06:03.294 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:06:03.297 > No route found to node 1 from node 2
+17:06:09.904 > Updating routing table...
+17:06:09.904 > Checkpoint - route is null for node: 1
+17:06:09.904 > Checkpoint - route is null for node: 2
+17:06:09.904 > Checkpoint - route is null for node: 3
+17:06:20.191 > Updating routing table...
+17:06:20.194 > Checkpoint - route is null for node: 1
+17:06:20.199 > Checkpoint - route is null for node: 2
+17:06:20.199 > Checkpoint - route is null for node: 3
+17:06:23.591 > 
+17:06:23.636 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:06:23.644 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:06:23.644 > No route found to node 1 from node 2
+17:06:32.441 > Updating routing table...
+17:06:32.441 > Checkpoint - route is null for node: 1
+17:06:32.448 > Checkpoint - route is null for node: 2
+17:06:32.448 > Checkpoint - route is null for node: 3
+17:06:41.996 > 
+17:06:42.041 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:06:42.046 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:06:42.053 > No route found to node 1 from node 2
+17:06:44.156 > Updating routing table...
+17:06:44.157 > Checkpoint - route is null for node: 1
+17:06:44.157 > Checkpoint - route is null for node: 2
+17:06:44.157 > Checkpoint - route is null for node: 3
+17:06:56.422 > Updating routing table...
+17:06:56.428 > Checkpoint - route is null for node: 1
+17:06:56.436 > Checkpoint - route is null for node: 2
+17:06:56.436 > Checkpoint - route is null for node: 3
+17:07:00.735 > 
+17:07:00.778 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:07:00.787 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:07:00.788 > No route found to node 1 from node 2
+17:07:08.169 > Updating routing table...
+17:07:08.174 > Checkpoint - route is null for node: 1
+17:07:08.179 > Checkpoint - route is null for node: 2
+17:07:08.179 > Checkpoint - route is null for node: 3
+17:07:18.894 > Updating routing table...
+17:07:18.898 > Checkpoint - route is null for node: 1
+17:07:18.898 > Checkpoint - route is null for node: 2
+17:07:18.898 > Checkpoint - route is null for node: 3
+17:07:21.382 > 
+17:07:21.430 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:07:21.435 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:07:21.435 > No route found to node 1 from node 2
+17:07:31.479 > Updating routing table...
+17:07:31.483 > Checkpoint - route is null for node: 1
+17:07:31.487 > Checkpoint - route is null for node: 2
+17:07:31.487 > Checkpoint - route is null for node: 3
+17:07:41.587 > 
+17:07:41.623 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:07:41.638 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:07:41.638 > No route found to node 1 from node 2
+17:07:44.350 > Updating routing table...
+17:07:44.350 > Checkpoint - route is null for node: 1
+17:07:44.350 > Checkpoint - route is null for node: 2
+17:07:44.350 > Checkpoint - route is null for node: 3
+17:07:54.674 > Updating routing table...
+17:07:54.680 > Checkpoint - route is null for node: 1
+17:07:54.680 > Checkpoint - route is null for node: 2
+17:07:54.680 > Checkpoint - route is null for node: 3
+17:08:00.753 > 
+17:08:00.801 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:08:00.806 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:08:00.807 > No route found to node 1 from node 2
+17:08:05.426 > Updating routing table...
+17:08:05.434 > Checkpoint - route is null for node: 1
+17:08:05.435 > Checkpoint - route is null for node: 2
+17:08:05.435 > Checkpoint - route is null for node: 3
+17:08:17.972 > Updating routing table...
+17:08:17.972 > Checkpoint - route is null for node: 1
+17:08:17.972 > Checkpoint - route is null for node: 2
+17:08:17.972 > Checkpoint - route is null for node: 3
+17:08:20.297 > 
+17:08:20.342 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:08:20.348 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:08:20.349 > No route found to node 1 from node 2
+17:08:30.918 > Updating routing table...
+17:08:30.918 > Checkpoint - route is null for node: 1
+17:08:30.918 > Checkpoint - route is null for node: 2
+17:08:30.918 > Checkpoint - route is null for node: 3
+17:08:41.523 > 
+17:08:41.572 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+17:08:41.572 > DHT22 -> [{"2":[25.0,50.0],"route":0}]
+17:08:41.572 > No route found to node 1 from node 2
+17:08:42.614 > Updating routing table...
+17:08:42.614 > Checkpoint - route is null for node: 1
+17:08:42.622 > Checkpoint - route is null for node: 2
+17:08:42.622 > Checkpoint - route is null for node: 3
+17:08:52.647 > Updating routing table...
+17:08:52.647 > Checkpoint - route is null for node: 1
+17:08:52.663 > Checkpoint - route is null for node: 2
+17:08:52.663 > Checkpoint - route is null for node: 3

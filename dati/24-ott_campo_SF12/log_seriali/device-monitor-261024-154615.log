@@ -1,0 +1,26 @@
+15:46:25.805 > Gateway - Updating routing table...
+15:46:25.807 > Gateway - No route to node: 1
+15:46:25.812 > Gateway - No route to node: 2
+15:46:25.812 > Gateway - Found route to node 3 via next hop 3
+15:46:26.052 > 
+15:46:26.052 > [RX] Raw message from Node 3: [{"3":[23.7,65.6],"route":1}][dest1,next1]
+15:46:26.058 > RX,2444902,3,42,-47,13,1
+15:46:26.058 > Node ID in message: 3
+15:46:26.292 > 1
+15:46:26.518 > MQTT,2445369,publish_temp,1
+15:46:26.518 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.7
+15:46:26.521 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.6
+15:46:31.237 > CFGCHG,freq_MHz=868.0,SF=12,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=1155-2310,toa_dati45B_ms=2466,toa_ack_ms=827,ldro=1,ping=0,ping_interval_ms=11500,node=1
+15:46:35.966 > CFGCHG,freq_MHz=868.0,SF=12,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=1155-2310,toa_dati45B_ms=2466,toa_ack_ms=827,ldro=1,ping=0,ping_interval_ms=11500,node=1
+15:46:36.057 > Gateway - Updating routing table...
+15:46:36.057 > Gateway - No route to node: 1
+15:46:36.063 > Gateway - No route to node: 2
+15:46:36.063 > Gateway - Found route to node 3 via next hop 3
+15:46:49.018 > Gateway - Updating routing table...
+15:46:49.018 > Gateway - No route to node: 1
+15:46:49.020 > Gateway - No route to node: 2
+15:46:49.020 > Gateway - Found route to node 3 via next hop 3
+15:47:00.804 > Gateway - Updating routing table...
+15:47:00.804 > Gateway - No route to node: 1
+15:47:00.810 > Gateway - No route to node: 2
+15:47:00.810 > Gateway - Found route to node 3 via next hop 3

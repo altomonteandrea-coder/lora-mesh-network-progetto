@@ -1,0 +1,1412 @@
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.2],"route":1}]
+TX,4302782,268,1,-1,0,S,0,0,142,42,-96,9
+[RX] Listening...
+UPD,4302966,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4313073,2,4,-80,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.0],"route":1}]
+TX,4318994,269,1,-1,0,S,0,0,143,42,-96,9
+[RX] Listening...
+UPD,4319178,2,0,0,85
+RX,4328228,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.0],"route":1}]
+TX,4334162,270,1,-1,0,S,0,0,143,42,-96,9
+[RX] Listening...
+UPD,4334346,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4345771,2,4,-81,10
+From  2 -> received this: temp
+
+DHT22: lettura anomala -11.9 scartata (ultimo valido 23.8)
+DHT22 -> [{"3":[23.8,64.0],"route":1}]
+TX,4348669,271,1,-1,0,S,0,0,142,42,-96,9
+[RX] Listening...
+UPD,4348854,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4360594,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.1],"route":1}]
+TX,4365400,272,1,-1,0,S,0,0,142,42,-90,8
+[RX] Listening...
+UPD,4365584,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4374663,2,4,-80,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.3],"route":1}]
+TX,4380256,273,1,-1,0,S,0,0,285,42,-93,9
+[RX] Listening...
+UPD,4380441,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4389082,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.2],"route":1}]
+TX,4397483,274,1,-1,0,S,0,0,299,42,-96,9
+[RX] Listening...
+UPD,4397668,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4406537,2,4,-79,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,63.8],"route":1}]
+TX,4412390,275,1,-1,0,S,0,0,142,42,-93,8
+[RX] Listening...
+UPD,4412575,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4424173,2,4,-81,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.1],"route":1}]
+TX,4428710,276,1,-1,0,S,0,0,142,42,-96,9
+[RX] Listening...
+UPD,4428894,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4438776,2,4,-81,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.1],"route":1}]
+TX,4445937,277,1,-1,0,S,0,0,240,42,-96,9
+[RX] Listening...
+UPD,4446122,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4453076,2,4,-81,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.1],"route":1}]
+TX,4463765,278,1,-1,0,S,0,0,142,42,-97,9
+[RX] Listening...
+UPD,4463949,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4469931,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.0],"route":1}]
+TX,4481361,279,1,-1,0,S,0,0,143,42,-92,8
+[RX] Listening...
+UPD,4481545,2,0,0,85
+RX,4486988,2,4,-81,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.1],"route":1}]
+TX,4496000,280,1,-1,0,S,0,0,142,42,-93,9
+[RX] Listening...
+UPD,4496184,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4501670,2,4,-80,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.0],"route":1}]
+TX,4511717,281,1,-1,0,S,0,0,143,42,-93,8
+[RX] Listening...
+UPD,4511901,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4518518,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.1],"route":1}]
+TX,4528563,282,1,-1,0,S,0,0,142,42,-95,9
+[RX] Listening...
+UPD,4528747,2,0,0,84
+RX,4533147,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.1],"route":1}]
+TX,4543426,283,1,-1,0,S,0,0,142,42,-91,8
+[RX] Listening...
+UPD,4543610,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4550443,2,4,-84,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.3],"route":1}]
+TX,4559742,284,1,-1,0,S,0,0,142,42,-93,9
+[RX] Listening...
+UPD,4559927,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4565515,2,4,-83,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.4],"route":1}]
+TX,4576653,285,1,-1,0,S,0,0,142,42,-91,8
+[RX] Listening...
+UPD,4576837,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4583406,2,4,-84,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.6],"route":1}]
+TX,4591261,286,1,-1,0,S,0,0,142,42,-95,9
+[RX] Listening...
+UPD,4591446,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4597648,2,4,-83,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.5],"route":1}]
+TX,4606116,287,1,-1,0,S,0,0,147,42,-95,9
+[RX] Listening...
+UPD,4606300,2,0,0,84
+RX,4611835,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.4],"route":1}]
+TX,4623343,288,1,-1,0,S,0,0,194,42,-93,9
+[RX] Listening...
+UPD,4623528,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4628998,2,4,-84,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.5],"route":1}]
+TX,4639376,289,1,-1,0,S,0,0,277,42,-95,9
+[RX] Listening...
+UPD,4639561,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4645274,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.5],"route":1}]
+TX,4655082,290,1,-1,0,S,0,0,142,42,-95,8
+[RX] Listening...
+UPD,4655266,2,0,0,84
+RX,4660381,2,4,-84,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.2],"route":1}]
+TX,4672877,291,1,-1,0,S,0,0,142,42,-95,9
+[RX] Listening...
+UPD,4673061,2,0,0,84
+RX,4674893,2,4,-84,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.2],"route":1}]
+TX,4689459,292,1,-1,0,S,0,0,142,42,-91,8
+[RX] Listening...
+UPD,4689643,2,0,0,84
+RX,4691546,2,4,-83,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.4],"route":1}]
+TX,4707350,293,1,-1,0,S,0,0,142,42,-96,9
+[RX] Listening...
+UPD,4707534,2,0,0,84
+RX,4709126,2,4,-83,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4723163,2,4,-83,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.4],"route":1}]
+TX,4724078,294,1,-1,0,S,0,0,142,42,-97,9
+[RX] Listening...
+UPD,4724268,2,0,0,91
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4739070,2,4,-82,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.4],"route":1}]
+TX,4741313,295,1,-1,0,S,0,0,142,42,-96,9
+[RX] Listening...
+UPD,4741497,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4754964,2,4,-83,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.4],"route":1}]
+TX,4756616,296,1,-1,0,S,0,0,142,42,-97,9
+[RX] Listening...
+UPD,4756800,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4769670,2,4,-83,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.9,64.5],"route":1}]
+TX,4771141,297,1,-1,0,S,0,0,142,42,-96,9
+[RX] Listening...
+UPD,4771325,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4787175,2,4,-84,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.4],"route":1}]
+TX,4788378,298,1,-1,0,S,0,0,200,42,-96,9
+[RX] Listening...
+UPD,4788562,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.3],"route":1}]
+TX,4803770,299,1,-1,0,S,0,0,644,42,-90,9
+[RX] Listening...
+UPD,4804280,2,0,1,410
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.4],"route":1}]
+TX,4818626,300,1,-1,0,S,0,0,171,42,-97,9
+[RX] Listening...
+UPD,4818811,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4820175,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.6],"route":1}]
+TX,4833507,301,1,-1,0,S,0,0,276,42,-109,3
+[RX] Listening...
+UPD,4833691,2,0,0,85
+RX,4835379,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.6],"route":1}]
+TX,4849849,302,1,-1,0,S,0,2,1031,42,-128,-7
+[RX] Listening...
+UPD,4850034,2,0,0,85
+RX,4852791,2,4,-82,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.6],"route":1}]
+TX,4865362,303,1,-1,0,S,0,0,142,42,-125,-4
+[RX] Listening...
+UPD,4865547,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4866974,2,4,-82,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.7],"route":1}]
+TX,4881449,304,1,-1,0,S,0,0,142,42,-121,-1
+[RX] Listening...
+UPD,4882535,2,0,3,986
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4895863,2,4,-86,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.7,64.8],"route":1}]
+TX,4898904,305,1,-1,0,S,0,0,142,42,-115,-1
+[RX] Listening...
+UPD,4899105,2,0,0,101
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4910182,2,4,-83,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,4915184,306,1,-1,0,S,0,0,142,42,-119,-1
+[RX] Listening...
+UPD,4915368,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4926011,2,4,-82,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.7,64.8],"route":1}]
+TX,4931705,307,1,-1,0,S,0,0,142,42,-117,0
+[RX] Listening...
+UPD,4931890,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4942415,2,4,-81,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,4948521,308,1,-1,0,S,0,0,142,42,-119,-1
+[RX] Listening...
+UPD,4948706,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4959233,2,4,-83,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,4964556,309,1,-1,0,S,0,0,203,42,-114,0
+[RX] Listening...
+UPD,4964740,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4974972,2,4,-83,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,4980604,310,1,-1,0,S,0,0,172,42,-121,-3
+[RX] Listening...
+UPD,4980788,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,4989696,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,4996667,311,1,-1,0,S,0,0,142,42,-116,0
+[RX] Listening...
+UPD,4996851,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5006491,2,4,-83,8
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.7,65.0],"route":1}]
+TX,5014533,312,1,-1,0,S,0,0,142,42,-116,-1
+[RX] Listening...
+UPD,5014718,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5021240,2,4,-83,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5030165,313,1,-1,0,S,0,0,142,42,-115,1
+[RX] Listening...
+UPD,5030744,2,0,1,480
+RX,5036836,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5044444,314,1,-1,0,S,0,0,142,42,-116,0
+[RX] Listening...
+UPD,5044628,2,0,0,85
+RX,5051627,2,4,-83,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,5060701,315,1,-1,0,S,0,0,142,42,-120,-1
+[RX] Listening...
+UPD,5060885,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5069196,2,4,-85,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,5077478,316,1,-1,0,S,0,0,142,42,-117,0
+[RX] Listening...
+UPD,5077663,2,0,0,85
+RX,5083318,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.7],"route":1}]
+TX,5094432,317,1,-1,0,S,0,0,142,42,-120,-1
+[RX] Listening...
+UPD,5094616,2,0,0,85
+RX,5099000,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.6],"route":1}]
+TX,5111287,318,1,-1,0,S,0,0,142,42,-114,0
+[RX] Listening...
+UPD,5111471,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5116393,2,4,-82,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.7,64.6],"route":1}]
+TX,5128880,319,1,-1,0,S,0,0,142,42,-124,-6
+[RX] Listening...
+UPD,5129065,2,0,0,85
+RX,5132104,2,4,-82,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.7,64.7],"route":1}]
+TX,5146390,320,1,-1,0,S,0,0,142,42,-120,-2
+[RX] Listening...
+UPD,5147748,2,0,2,1258
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5161896,2,4,-81,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.7,64.8],"route":1}]
+TX,5163743,321,1,-1,0,S,0,0,142,42,-127,-6
+[RX] Listening...
+UPD,5163928,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5178475,2,4,-82,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.7,64.9],"route":1}]
+Error in sending! Cause: unable to deliver
+TX,5180772,322,1,-1,0,F,5,3,1478,42,-82,9
+[RX] Listening...
+UPD,5180957,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5193571,2,4,-82,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.7,65.1],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5197376,323,0,0,0,S,0,1,1079,42,-84,10
+[RX] Listening...
+UPD,5197560,2,0,0,84
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5208187,2,4,-79,9
+From  2 -> received this: temp
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":2}]
+TX,5211247,324,2,-1,0,S,0,0,142,42,-85,10
+[RX] Listening...
+UPD,5211432,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5225236,2,4,-79,10
+From  2 -> received this: temp
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":2}]
+TX,5227493,325,2,-1,0,S,0,0,142,42,-85,9
+[RX] Listening...
+UPD,5227678,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5240241,2,4,-80,9
+From  2 -> received this: temp
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":2}]
+TX,5242058,326,2,-1,0,S,0,0,142,42,-84,9
+[RX] Listening...
+UPD,5242243,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":2}]
+Error in sending! Cause: unable to deliver
+TX,5257781,327,2,-1,0,F,5,3,1550,42,-82,10
+[RX] Listening...
+UPD,5258267,2,0,1,386
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5274692,328,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,5274876,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5289149,329,0,5,3,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,5289650,2,0,0,402
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5305359,330,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,5305543,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+Error in sending! Cause: unable to deliver
+TX,5320300,331,0,0,0,F,5,3,1433,42,-79,9
+[RX] Listening...
+UPD,5321131,2,0,2,731
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[23.7,65.1],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5337851,332,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,5338035,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.7,64.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5352337,333,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,5352521,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.7,64.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5369498,334,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,5369686,2,0,0,89
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.7,64.8],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5386291,335,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,5386475,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5399391,336,0,0,0,S,0,1,625,42,-85,10
+[RX] Listening...
+UPD,5399576,2,0,0,85
+RX,5402919,2,4,-77,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":2}]
+TX,5415079,337,2,-1,0,S,0,0,142,42,-85,9
+[RX] Listening...
+UPD,5415263,2,0,0,85
+RX,5416957,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":2}]
+Error in sending! Cause: unable to deliver
+TX,5433289,338,2,-1,0,F,5,3,1707,42,-81,9
+[RX] Listening...
+UPD,5433474,2,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5445506,2,4,-80,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.9],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5448827,339,0,0,0,S,0,3,1479,42,-86,9
+[RX] Listening...
+UPD,5449012,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":2}]
+TX,5461237,340,2,-1,0,S,0,0,142,42,-86,10
+[RX] Listening...
+UPD,5461422,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5463334,2,4,-81,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":2}]
+TX,5475512,341,2,-1,0,S,0,0,142,42,-87,9
+[RX] Listening...
+UPD,5475697,2,0,0,85
+RX,5477639,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5492322,2,4,-82,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.9],"route":2}]
+TX,5493314,342,2,-1,0,S,0,0,142,42,-86,9
+[RX] Listening...
+UPD,5493752,2,0,0,338
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5508201,2,4,-80,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.7,64.9],"route":2}]
+TX,5510473,343,2,-1,0,S,0,0,142,42,-87,9
+[RX] Listening...
+UPD,5511160,2,0,0,587
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":2}]
+TX,5526815,344,2,-1,0,S,0,3,1305,42,-86,9
+[RX] Listening...
+UPD,5527000,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5540896,2,4,-79,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.9],"route":2}]
+TX,5543255,345,2,-1,0,S,0,0,142,42,-84,9
+[RX] Listening...
+UPD,5543439,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 2
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.1],"route":2}]
+Error in sending! Cause: unable to deliver
+TX,5558946,346,2,-1,0,F,5,3,1568,42,-81,9
+[RX] Listening...
+UPD,5559561,2,0,1,514
+Updating routing table...
+Checkpoint - route is null for node: 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.7,65.1],"route":0}]
+No route found to node 1 from node 3
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,5573103,347,0,0,0,S,0,1,548,42,-101,9
+[RX] Listening...
+UPD,5573288,2,0,0,85
+RX,5575390,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.7,65.0],"route":1}]
+TX,5586797,348,1,-1,0,S,0,0,142,42,-99,7
+[RX] Listening...
+UPD,5586982,2,0,0,85
+RX,5590869,2,4,-77,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5601338,349,1,-1,0,S,0,0,142,42,-100,9
+[RX] Listening...
+UPD,5601560,2,0,0,122
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5606366,2,4,-80,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5618252,350,1,-1,0,S,0,0,142,42,-103,9
+[RX] Listening...
+UPD,5618437,2,0,0,85
+RX,5620981,2,4,-79,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5634113,351,1,-1,0,S,0,0,142,42,-100,8
+[RX] Listening...
+UPD,5634297,2,0,0,85
+RX,5637118,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5650241,352,1,-1,0,S,0,0,142,42,-101,6
+[RX] Listening...
+UPD,5650426,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5654769,2,4,-81,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5667456,353,1,-1,0,S,0,0,142,42,-99,9
+[RX] Listening...
+UPD,5667827,2,0,0,271
+RX,5669374,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.1],"route":1}]
+TX,5683599,354,1,-1,0,S,0,0,142,42,-96,8
+[RX] Listening...
+UPD,5683784,2,0,0,85
+RX,5684792,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5698537,355,1,-1,0,S,0,0,142,42,-97,8
+[RX] Listening...
+UPD,5698722,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5702411,2,4,-80,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5714881,356,1,-1,0,S,0,0,142,42,-97,8
+[RX] Listening...
+UPD,5715065,2,0,0,84
+RX,5716995,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5730147,357,1,-1,0,S,0,0,142,42,-100,9
+[RX] Listening...
+UPD,5730331,2,0,0,85
+RX,5731340,2,4,-81,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5745671,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5747104,358,1,-1,0,S,0,0,142,42,-100,9
+[RX] Listening...
+UPD,5747289,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5762359,2,4,-81,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5764460,359,1,-1,0,S,0,0,142,42,-100,8
+[RX] Listening...
+UPD,5764645,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5777171,2,4,-77,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5781274,360,1,-1,0,S,0,0,142,42,-106,8
+[RX] Listening...
+UPD,5781459,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5793614,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5798502,361,1,-1,0,S,0,0,276,42,-105,8
+[RX] Listening...
+UPD,5798687,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5808648,2,4,-80,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5814534,362,1,-1,0,S,0,0,259,42,-103,9
+[RX] Listening...
+UPD,5814719,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5826412,2,4,-81,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5831761,363,1,-1,0,S,0,0,254,42,-101,8
+[RX] Listening...
+UPD,5831946,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5841490,2,4,-81,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,5846610,364,1,-1,0,S,0,0,144,42,-103,9
+[RX] Listening...
+UPD,5846794,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5856471,2,4,-81,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,5864454,365,1,-1,0,S,0,0,142,42,-103,8
+[RX] Listening...
+UPD,5864639,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5873639,2,4,-82,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5879466,366,1,-1,0,S,0,0,142,42,-104,8
+[RX] Listening...
+UPD,5879650,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5890867,2,4,-80,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,5894830,367,1,-1,0,S,0,0,142,42,-103,8
+[RX] Listening...
+UPD,5895015,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5906354,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,5912809,368,1,-1,0,S,0,0,142,42,-104,8
+[RX] Listening...
+UPD,5912994,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5921126,2,4,-80,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,65.0],"route":1}]
+TX,5930712,369,1,-1,0,S,0,0,142,42,-100,9
+[RX] Listening...
+UPD,5930896,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5938123,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5947181,370,1,-1,0,S,0,0,142,42,-99,8
+[RX] Listening...
+UPD,5947366,2,0,0,85
+RX,5954624,2,4,-80,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,5964590,371,1,-1,0,S,0,0,142,42,-100,8
+[RX] Listening...
+UPD,5964775,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,5972280,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,5980320,372,1,-1,0,S,0,0,142,42,-102,8
+[RX] Listening...
+UPD,5980505,2,0,0,85
+RX,5986388,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,5998318,373,1,-1,0,S,0,0,142,42,-105,7
+[RX] Listening...
+UPD,5998503,2,0,0,85
+RX,6001511,2,4,-79,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,6013827,374,1,-1,0,S,0,0,142,42,-105,8
+[RX] Listening...
+UPD,6014012,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,6016659,2,4,-80,9
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,6030307,375,1,-1,0,S,0,0,142,42,-101,6
+[RX] Listening...
+UPD,6030492,2,0,0,85
+RX,6031397,2,4,-81,10
+From  2 -> received this: temp
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,6045638,2,4,-79,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.8],"route":1}]
+TX,6046790,376,1,-1,0,S,0,0,142,42,-104,7
+[RX] Listening...
+UPD,6046975,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,6062952,2,4,-80,10
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,6064027,377,1,-1,0,S,0,0,142,42,-105,8
+[RX] Listening...
+UPD,6064212,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3
+RX,6079085,2,4,-81,9
+From  2 -> received this: temp
+
+DHT22 -> [{"3":[23.8,64.9],"route":1}]
+TX,6080257,378,1,-1,0,S,0,0,142,42,-104,7
+[RX] Listening...
+UPD,6080442,2,0,0,85
+Updating routing table...
+Found route to node 1 via next hop 1
+Found route to node 2 via next hop 2
+Checkpoint - route is null for node: 3

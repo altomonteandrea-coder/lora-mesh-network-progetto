@@ -1,0 +1,22 @@
+Dati delle prove, una cartella per giornata. Orari dei CSV del logger in UTC (ora locale meno 2 ore in estate, meno 1 in inverno);
+i log seriali (device-monitor-*.log) hanno l'orario locale del PC; le tracce GPX sono in UTC.
+
+6-ott_prova4                      log seriali gateway e nodo 3
+14-ott_prove_ping_T1_T2           prove dei ping (T1: nodo 2 spento, T2: nodo 2 acceso)
+16-17-ott_ping_T0_T0b             ping con nodi vicini e stress iniziali
+19-ott_attenuazione_multihop      antenna del nodo 3 scollegata, passaggio al relay
+20-ott_ProvaA_4_sender_periodi    stress di carico (periodi 8, 4, 2, 1,5 s)
+20-ott_ProvaB_multihop_replica    replica multi-hop
+20-ott_ProvaC_attenuazione_gateway  attenuazione dell'antenna del gateway
+22-23-ott_RFO_vs_PA_BOOST         confronto delle due uscite di potenza (CSV del 23 ottobre + log del nodo 3)
+23-ott_campo_SF7                  uscita sul percorso, SF7 (log del gateway, GPX; i due GPX "Prova" sono prove del GPS)
+24-ott_campo_SF9                  uscita SF9 con pioggia (log nodo 3 e gateway, GPX)
+24-ott_campo_SF12                 uscita SF12 con pioggia (log nodo 3 e gateway, GPX)
+24-ott_relay_SF12_NON_VALIDA      prova relay della sera: non valida, il gateway era bloccato dalla riconnessione MQTT
+25-ott_campo_relay_SF12           prova con relay a SF12 (Wi-Fi del gateway spento, solo log seriali)
+25-ott_campo_SF9_ripetuta         SF9 ripetuta senza pioggia
+percorso/lora_earth.kml           percorso e punti di sosta (Google Earth)
+prove_precedenti                  prove del 2-6 ottobre e grafici
+
+Per ogni uscita sul percorso i file sono: log seriali del gateway (righe RX con RSSI e SNR), log seriali del nodo 3 (righe TX) dove disponibili, traccia GPX del nodo 3.
+Non tutte le uscite hanno il log del nodo 3.

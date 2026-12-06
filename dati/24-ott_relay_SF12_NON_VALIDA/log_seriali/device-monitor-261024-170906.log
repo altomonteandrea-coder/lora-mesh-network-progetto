@@ -1,0 +1,2788 @@
+17:09:21.393 > Gateway - Updating routing table...
+17:09:21.393 > Gateway - No route to node: 1
+17:09:21.405 > Gateway - No route to node: 2
+17:09:21.405 > Gateway - No route to node: 3
+17:09:25.982 > CFGCHG,freq_MHz=868.0,SF=12,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=1155-2310,toa_dati45B_ms=2466,toa_ack_ms=827,ldro=1,ping=0,ping_interval_ms=11500,node=1
+17:09:33.034 > Gateway - Updating routing table...
+17:09:33.039 > Gateway - No route to node: 1
+17:09:33.040 > Gateway - No route to node: 2
+17:09:33.040 > Gateway - No route to node: 3
+17:09:44.655 > Gateway - Updating routing table...
+17:09:44.657 > Gateway - No route to node: 1
+17:09:44.665 > Gateway - No route to node: 2
+17:09:44.665 > Gateway - No route to node: 3
+17:09:56.271 > Gateway - Updating routing table...
+17:09:56.271 > Gateway - No route to node: 1
+17:09:56.271 > Gateway - No route to node: 2
+17:09:56.271 > Gateway - No route to node: 3
+17:10:07.884 > Gateway - Updating routing table...
+17:10:07.899 > Gateway - No route to node: 1
+17:10:07.899 > Gateway - No route to node: 2
+17:10:07.899 > Gateway - No route to node: 3
+17:10:18.355 > Gateway - Updating routing table...
+17:10:18.357 > Gateway - No route to node: 1
+17:10:18.362 > Gateway - No route to node: 2
+17:10:18.362 > Gateway - No route to node: 3
+17:10:28.815 > Gateway - Updating routing table...
+17:10:28.817 > Gateway - No route to node: 1
+17:10:28.819 > Gateway - No route to node: 2
+17:10:28.819 > Gateway - No route to node: 3
+17:10:40.437 > Gateway - Updating routing table...
+17:10:40.437 > Gateway - No route to node: 1
+17:10:40.437 > Gateway - No route to node: 2
+17:10:40.437 > Gateway - No route to node: 3
+17:10:53.308 > Gateway - Updating routing table...
+17:10:53.309 > Gateway - No route to node: 1
+17:10:53.315 > Gateway - No route to node: 2
+17:10:53.315 > Gateway - No route to node: 3
+17:11:05.007 > Gateway - Updating routing table...
+17:11:05.007 > Gateway - No route to node: 1
+17:11:05.013 > Gateway - No route to node: 2
+17:11:05.013 > Gateway - No route to node: 3
+17:11:16.707 > Gateway - Updating routing table...
+17:11:16.710 > Gateway - No route to node: 1
+17:11:16.714 > Gateway - No route to node: 2
+17:11:16.714 > Gateway - No route to node: 3
+17:11:29.567 > Gateway - Updating routing table...
+17:11:29.567 > Gateway - No route to node: 1
+17:11:29.567 > Gateway - No route to node: 2
+17:11:29.567 > Gateway - No route to node: 3
+17:11:34.068 > 
+17:11:34.068 > [RX] Raw message from Node 3: temp
+17:11:34.068 > RX,154281,3,4,-19,9,0
+17:11:34.068 > Failed format check (messaggio non riconosciuto)
+17:11:42.042 > 
+17:11:42.042 > [RX] Raw message from Node 3: [{"3":[24.4,66.7],"route":1}][dest1,next1]
+17:11:42.048 > RX,162250,3,42,-26,12,1
+17:11:42.048 > Node ID in message: 3
+17:11:42.274 > 1
+17:11:42.501 > MQTT,162709,publish_temp,1
+17:11:42.505 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:11:42.510 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.7
+17:11:42.574 > Gateway - Updating routing table...
+17:11:42.574 > Gateway - No route to node: 1
+17:11:42.574 > Gateway - No route to node: 2
+17:11:42.574 > Gateway - Found route to node 3 via next hop 3
+17:11:52.923 > 
+17:11:52.936 > [RX] Raw message from Node 3: [{"3":[24.4,66.6],"route":1}][dest1,next1]
+17:11:52.936 > RX,173140,3,42,-28,10,1
+17:11:52.936 > Node ID in message: 3
+17:11:53.168 > 1
+17:11:53.393 > MQTT,173601,publish_temp,1
+17:11:53.397 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:11:53.397 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.6
+17:11:54.631 > Gateway - Updating routing table...
+17:11:54.636 > Gateway - No route to node: 1
+17:11:54.642 > Gateway - No route to node: 2
+17:11:54.642 > Gateway - Found route to node 3 via next hop 3
+17:12:07.515 > Gateway - Updating routing table...
+17:12:07.516 > Gateway - No route to node: 1
+17:12:07.518 > Gateway - No route to node: 2
+17:12:07.518 > Gateway - Found route to node 3 via next hop 3
+17:12:12.082 > 
+17:12:12.082 > [RX] Raw message from Node 3: [{"3":[24.4,66.4],"route":1}][dest1,next1]
+17:12:12.082 > RX,192288,3,42,-24,10,1
+17:12:12.082 > Node ID in message: 3
+17:12:12.317 > 1
+17:12:12.533 > MQTT,192747,publish_temp,1
+17:12:12.533 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:12:12.547 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.4
+17:12:18.460 > Gateway - Updating routing table...
+17:12:18.461 > Gateway - No route to node: 1
+17:12:18.466 > Gateway - No route to node: 2
+17:12:18.466 > Gateway - Found route to node 3 via next hop 3
+17:12:31.337 > Gateway - Updating routing table...
+17:12:31.337 > Gateway - No route to node: 1
+17:12:31.337 > Gateway - No route to node: 2
+17:12:31.337 > Gateway - Found route to node 3 via next hop 3
+17:12:32.462 > 
+17:12:32.462 > [RX] Raw message from Node 3: [{"3":[24.4,66.5],"route":1}][dest1,next1]
+17:12:32.470 > RX,212667,3,42,-25,10,1
+17:12:32.470 > Node ID in message: 3
+17:12:32.687 > 1
+17:12:32.921 > MQTT,213127,publish_temp,1
+17:12:32.921 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:12:32.921 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.5
+17:12:43.517 > Gateway - Updating routing table...
+17:12:43.517 > Gateway - No route to node: 1
+17:12:43.532 > Gateway - No route to node: 2
+17:12:43.532 > Gateway - Found route to node 3 via next hop 3
+17:12:50.457 > 
+17:12:50.458 > [RX] Raw message from Node 3: [{"3":[24.4,66.4],"route":1}][dest1,next1]
+17:12:50.464 > RX,230661,3,42,-25,10,1
+17:12:50.464 > Node ID in message: 3
+17:12:50.690 > 1
+17:12:50.918 > MQTT,231121,publish_temp,1
+17:12:50.919 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:12:50.924 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.4
+17:12:56.831 > Gateway - Updating routing table...
+17:12:56.831 > Gateway - No route to node: 1
+17:12:56.847 > Gateway - No route to node: 2
+17:12:56.847 > Gateway - Found route to node 3 via next hop 3
+17:13:07.371 > Gateway - Updating routing table...
+17:13:07.371 > Gateway - No route to node: 1
+17:13:07.386 > Gateway - No route to node: 2
+17:13:07.386 > Gateway - Found route to node 3 via next hop 3
+17:13:11.088 > 
+17:13:11.088 > [RX] Raw message from Node 3: [{"3":[24.4,66.6],"route":1}][dest1,next1]
+17:13:11.097 > RX,251296,3,42,-25,9,1
+17:13:11.097 > Node ID in message: 3
+17:13:11.326 > 1
+17:13:11.553 > MQTT,251756,publish_temp,1
+17:13:11.553 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:13:11.560 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.6
+17:13:17.468 > Gateway - Updating routing table...
+17:13:17.468 > Gateway - No route to node: 1
+17:13:17.468 > Gateway - No route to node: 2
+17:13:17.468 > Gateway - Found route to node 3 via next hop 3
+17:13:29.315 > 
+17:13:29.315 > [RX] Raw message from Node 3: [{"3":[24.3,66.5],"route":1}][dest1,next1]
+17:13:29.319 > RX,269520,3,42,-24,10,1
+17:13:29.319 > Node ID in message: 3
+17:13:29.544 > 1
+17:13:29.776 > MQTT,269978,publish_temp,1
+17:13:29.777 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.3
+17:13:29.781 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.5
+17:13:29.848 > Gateway - Updating routing table...
+17:13:29.852 > Gateway - No route to node: 1
+17:13:29.855 > Gateway - No route to node: 2
+17:13:29.855 > Gateway - Found route to node 3 via next hop 3
+17:13:40.382 > Gateway - Updating routing table...
+17:13:40.384 > Gateway - No route to node: 1
+17:13:40.384 > Gateway - No route to node: 2
+17:13:40.384 > Gateway - Found route to node 3 via next hop 3
+17:13:48.961 > 
+17:13:48.963 > [RX] Raw message from Node 3: [{"3":[24.3,66.6],"route":1}][dest1,next1]
+17:13:48.967 > RX,289163,3,42,-25,10,1
+17:13:48.967 > Node ID in message: 3
+17:13:49.184 > 1
+17:13:49.421 > MQTT,289622,publish_temp,1
+17:13:49.423 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.3
+17:13:49.424 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.6
+17:13:52.999 > Gateway - Updating routing table...
+17:13:52.999 > Gateway - No route to node: 1
+17:13:53.005 > Gateway - No route to node: 2
+17:13:53.005 > Gateway - Found route to node 3 via next hop 3
+17:14:04.710 > Gateway - Updating routing table...
+17:14:04.711 > Gateway - No route to node: 1
+17:14:04.717 > Gateway - No route to node: 2
+17:14:04.717 > Gateway - Found route to node 3 via next hop 3
+17:14:07.685 > 
+17:14:07.685 > [RX] Raw message from Node 3: [{"3":[24.3,66.8],"route":1}][dest1,next1]
+17:14:07.705 > RX,307899,3,42,-24,10,1
+17:14:07.705 > Node ID in message: 3
+17:14:07.919 > 1
+17:14:08.157 > MQTT,308358,publish_temp,1
+17:14:08.157 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.3
+17:14:08.163 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.8
+17:14:16.413 > Gateway - Updating routing table...
+17:14:16.415 > Gateway - No route to node: 1
+17:14:16.420 > Gateway - No route to node: 2
+17:14:16.420 > Gateway - Found route to node 3 via next hop 3
+17:14:26.949 > Gateway - Updating routing table...
+17:14:26.953 > Gateway - No route to node: 1
+17:14:26.959 > Gateway - No route to node: 2
+17:14:26.959 > Gateway - Found route to node 3 via next hop 3
+17:14:28.357 > 
+17:14:28.359 > [RX] Raw message from Node 3: [{"3":[24.2,66.8],"route":1}][dest1,next1]
+17:14:28.363 > RX,328558,3,42,-25,10,1
+17:14:28.363 > Node ID in message: 3
+17:14:28.587 > 1
+17:14:28.822 > MQTT,329025,publish_temp,1
+17:14:28.822 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:14:28.822 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.8
+17:14:38.256 > Gateway - Updating routing table...
+17:14:38.256 > Gateway - No route to node: 1
+17:14:38.262 > Gateway - No route to node: 2
+17:14:38.262 > Gateway - Found route to node 3 via next hop 3
+17:14:47.667 > 
+17:14:47.667 > [RX] Raw message from Node 3: [{"3":[24.2,66.7],"route":1}][dest1,next1]
+17:14:47.667 > RX,347876,3,42,-24,9,1
+17:14:47.667 > Node ID in message: 3
+17:14:47.917 > 1
+17:14:48.134 > MQTT,348344,publish_temp,1
+17:14:48.134 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:14:48.155 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.7
+17:14:49.385 > Gateway - Updating routing table...
+17:14:49.385 > Gateway - No route to node: 1
+17:14:49.392 > Gateway - No route to node: 2
+17:14:49.392 > Gateway - Found route to node 3 via next hop 3
+17:14:59.918 > Gateway - Updating routing table...
+17:14:59.918 > Gateway - No route to node: 1
+17:14:59.918 > Gateway - No route to node: 2
+17:14:59.918 > Gateway - Found route to node 3 via next hop 3
+17:15:05.607 > 
+17:15:05.608 > [RX] Raw message from Node 3: [{"3":[24.2,66.8],"route":1}][dest1,next1]
+17:15:05.613 > RX,365806,3,42,-25,9,1
+17:15:05.613 > Node ID in message: 3
+17:15:05.835 > 1
+17:15:06.069 > MQTT,366275,publish_temp,1
+17:15:06.078 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:15:06.078 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.8
+17:15:10.820 > Gateway - Updating routing table...
+17:15:10.820 > Gateway - No route to node: 1
+17:15:10.835 > Gateway - No route to node: 2
+17:15:10.835 > Gateway - Found route to node 3 via next hop 3
+17:15:22.530 > Gateway - Updating routing table...
+17:15:22.531 > Gateway - No route to node: 1
+17:15:22.535 > Gateway - No route to node: 2
+17:15:22.535 > Gateway - Found route to node 3 via next hop 3
+17:15:25.230 > 
+17:15:25.230 > [RX] Raw message from Node 3: [{"3":[24.2,66.9],"route":1}][dest1,next1]
+17:15:25.236 > RX,385430,3,42,-25,9,1
+17:15:25.236 > Node ID in message: 3
+17:15:25.465 > 1
+17:15:25.699 > MQTT,385898,publish_temp,1
+17:15:25.699 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:15:25.707 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.9
+17:15:32.786 > Gateway - Updating routing table...
+17:15:32.786 > Gateway - No route to node: 1
+17:15:32.786 > Gateway - No route to node: 2
+17:15:32.786 > Gateway - Found route to node 3 via next hop 3
+17:15:43.933 > 
+17:15:43.933 > [RX] Raw message from Node 3: [{"3":[24.2,66.8],"route":1}][dest1,next1]
+17:15:43.933 > RX,404137,3,42,-25,10,1
+17:15:43.933 > Node ID in message: 3
+17:15:44.166 > 1
+17:15:44.406 > MQTT,404604,publish_temp,1
+17:15:44.408 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:15:44.409 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.8
+17:15:45.648 > Gateway - Updating routing table...
+17:15:45.648 > Gateway - No route to node: 1
+17:15:45.656 > Gateway - No route to node: 2
+17:15:45.656 > Gateway - Found route to node 3 via next hop 3
+17:15:57.354 > Gateway - Updating routing table...
+17:15:57.356 > Gateway - No route to node: 1
+17:15:57.361 > Gateway - No route to node: 2
+17:15:57.361 > Gateway - Found route to node 3 via next hop 3
+17:16:03.567 > 
+17:16:03.568 > [RX] Raw message from Node 3: [{"3":[24.2,66.9],"route":1}][dest1,next1]
+17:16:03.568 > RX,423765,3,42,-24,9,1
+17:16:03.568 > Node ID in message: 3
+17:16:03.809 > 1
+17:16:04.030 > MQTT,424232,publish_temp,1
+17:16:04.030 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:16:04.030 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.9
+17:16:09.947 > Gateway - Updating routing table...
+17:16:09.947 > Gateway - No route to node: 1
+17:16:09.959 > Gateway - No route to node: 2
+17:16:09.959 > Gateway - Found route to node 3 via next hop 3
+17:16:22.818 > Gateway - Updating routing table...
+17:16:22.834 > Gateway - No route to node: 1
+17:16:22.834 > Gateway - No route to node: 2
+17:16:22.834 > Gateway - Found route to node 3 via next hop 3
+17:16:23.903 > 
+17:16:23.903 > [RX] Raw message from Node 3: [{"3":[24.2,66.9],"route":1}][dest1,next1]
+17:16:23.910 > RX,444101,3,42,-24,9,1
+17:16:23.910 > Node ID in message: 3
+17:16:24.151 > 1
+17:16:24.360 > MQTT,444568,publish_temp,1
+17:16:24.408 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:16:24.408 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.9
+17:16:33.783 > Gateway - Updating routing table...
+17:16:33.783 > Gateway - No route to node: 1
+17:16:33.805 > Gateway - No route to node: 2
+17:16:33.805 > Gateway - Found route to node 3 via next hop 3
+17:16:44.333 > Gateway - Updating routing table...
+17:16:44.333 > Gateway - No route to node: 1
+17:16:44.333 > Gateway - No route to node: 2
+17:16:44.333 > Gateway - Found route to node 3 via next hop 3
+17:16:45.389 > 
+17:16:45.389 > [RX] Raw message from Node 3: [{"3":[24.2,67.2],"route":1}][dest1,next1]
+17:16:45.396 > RX,465585,3,42,-27,11,1
+17:16:45.396 > Node ID in message: 3
+17:16:45.616 > 1
+17:16:45.855 > MQTT,466052,publish_temp,1
+17:16:45.855 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:16:45.862 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.2
+17:16:55.286 > Gateway - Updating routing table...
+17:16:55.286 > Gateway - No route to node: 1
+17:16:55.286 > Gateway - No route to node: 2
+17:16:55.286 > Gateway - Found route to node 3 via next hop 3
+17:17:06.162 > 
+17:17:06.164 > [RX] Raw message from Node 3: [{"3":[24.2,67.1],"route":1}][dest1,next1]
+17:17:06.170 > RX,486358,3,42,-27,11,1
+17:17:06.170 > Node ID in message: 3
+17:17:06.398 > 1
+17:17:06.631 > MQTT,486826,publish_temp,1
+17:17:06.631 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:17:06.635 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.1
+17:17:06.692 > Gateway - Updating routing table...
+17:17:06.692 > Gateway - No route to node: 1
+17:17:06.709 > Gateway - No route to node: 2
+17:17:06.709 > Gateway - Found route to node 3 via next hop 3
+17:17:17.235 > Gateway - Updating routing table...
+17:17:17.235 > Gateway - No route to node: 1
+17:17:17.235 > Gateway - No route to node: 2
+17:17:17.235 > Gateway - Found route to node 3 via next hop 3
+17:17:27.317 > 
+17:17:27.332 > [RX] Raw message from Node 3: [{"3":[24.2,67.3],"route":1}][dest1,next1]
+17:17:27.332 > RX,507524,3,42,-27,11,1
+17:17:27.332 > Node ID in message: 3
+17:17:27.567 > 1
+17:17:27.783 > MQTT,507991,publish_temp,1
+17:17:27.783 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:17:27.805 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.3
+17:17:27.879 > Gateway - Updating routing table...
+17:17:27.879 > Gateway - No route to node: 1
+17:17:27.879 > Gateway - No route to node: 2
+17:17:27.879 > Gateway - Found route to node 3 via next hop 3
+17:17:38.413 > Gateway - Updating routing table...
+17:17:38.418 > Gateway - No route to node: 1
+17:17:38.418 > Gateway - No route to node: 2
+17:17:38.418 > Gateway - Found route to node 3 via next hop 3
+17:17:46.013 > 
+17:17:46.013 > [RX] Raw message from Node 3: [{"3":[24.2,67.3],"route":1}][dest1,next1]
+17:17:46.017 > RX,526207,3,42,-27,10,1
+17:17:46.017 > Node ID in message: 3
+17:17:46.255 > 1
+17:17:46.468 > MQTT,526675,publish_temp,1
+17:17:46.468 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:17:46.484 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.3
+17:17:50.060 > Gateway - Updating routing table...
+17:17:50.061 > Gateway - No route to node: 1
+17:17:50.066 > Gateway - No route to node: 2
+17:17:50.066 > Gateway - Found route to node 3 via next hop 3
+17:18:02.936 > Gateway - Updating routing table...
+17:18:02.936 > Gateway - No route to node: 1
+17:18:02.936 > Gateway - No route to node: 2
+17:18:02.936 > Gateway - Found route to node 3 via next hop 3
+17:18:03.931 > 
+17:18:03.947 > [RX] Raw message from Node 3: [{"3":[24.2,67.1],"route":1}][dest1,next1]
+17:18:03.947 > RX,544139,3,42,-26,12,1
+17:18:03.947 > Node ID in message: 3
+17:18:04.186 > 1
+17:18:04.413 > MQTT,544606,publish_temp,1
+17:18:04.415 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:18:04.420 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.1
+17:18:15.007 > Gateway - Updating routing table...
+17:18:15.011 > Gateway - No route to node: 1
+17:18:15.013 > Gateway - No route to node: 2
+17:18:15.013 > Gateway - Found route to node 3 via next hop 3
+17:18:22.783 > 
+17:18:22.783 > [RX] Raw message from Node 3: [{"3":[24.2,67.1],"route":1}][dest1,next1]
+17:18:22.783 > RX,562976,3,42,-27,12,1
+17:18:22.783 > Node ID in message: 3
+17:18:23.017 > 1
+17:18:23.250 > MQTT,563442,publish_temp,1
+17:18:23.254 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:18:23.255 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.1
+17:18:26.839 > Gateway - Updating routing table...
+17:18:26.840 > Gateway - No route to node: 1
+17:18:26.840 > Gateway - No route to node: 2
+17:18:26.840 > Gateway - Found route to node 3 via next hop 3
+17:18:38.538 > Gateway - Updating routing table...
+17:18:38.538 > Gateway - No route to node: 1
+17:18:38.555 > Gateway - No route to node: 2
+17:18:38.555 > Gateway - Found route to node 3 via next hop 3
+17:18:41.008 > 
+17:18:41.009 > [RX] Raw message from Node 3: [{"3":[24.2,67.1],"route":1}][dest1,next1]
+17:18:41.015 > RX,581200,3,42,-27,11,1
+17:18:41.015 > Node ID in message: 3
+17:18:41.250 > 1
+17:18:41.468 > MQTT,581667,publish_temp,1
+17:18:41.468 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:18:41.468 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.1
+17:18:48.562 > Gateway - Updating routing table...
+17:18:48.566 > Gateway - No route to node: 1
+17:18:48.569 > Gateway - No route to node: 2
+17:18:48.569 > Gateway - Found route to node 3 via next hop 3
+17:18:59.103 > Gateway - Updating routing table...
+17:18:59.103 > Gateway - No route to node: 1
+17:18:59.110 > Gateway - No route to node: 2
+17:18:59.110 > Gateway - Found route to node 3 via next hop 3
+17:19:01.620 > 
+17:19:01.620 > [RX] Raw message from Node 3: [{"3":[24.2,67.2],"route":1}][dest1,next1]
+17:19:01.620 > RX,601812,3,42,-26,11,1
+17:19:01.620 > Node ID in message: 3
+17:19:01.862 > 1
+17:19:02.088 > MQTT,602279,publish_temp,1
+17:19:02.091 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:19:02.092 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.2
+17:19:10.346 > Gateway - Updating routing table...
+17:19:10.353 > Gateway - No route to node: 1
+17:19:10.358 > Gateway - No route to node: 2
+17:19:10.358 > Gateway - Found route to node 3 via next hop 3
+17:19:20.871 > Gateway - Updating routing table...
+17:19:20.885 > Gateway - No route to node: 1
+17:19:20.885 > Gateway - No route to node: 2
+17:19:20.885 > Gateway - Found route to node 3 via next hop 3
+17:19:24.232 > 
+17:19:24.232 > [RX] Raw message from Node 3: [{"3":[24.2,67.3],"route":1}][dest1,next1]
+17:19:24.232 > RX,624423,3,42,-26,11,1
+17:19:24.232 > Node ID in message: 3
+17:19:24.475 > 1
+17:19:24.700 > MQTT,624890,publish_temp,1
+17:19:24.701 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:19:24.706 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.3
+17:19:32.956 > Gateway - Updating routing table...
+17:19:32.957 > Gateway - No route to node: 1
+17:19:32.963 > Gateway - No route to node: 2
+17:19:32.963 > Gateway - Found route to node 3 via next hop 3
+17:19:44.135 > 
+17:19:44.151 > [RX] Raw message from Node 3: [{"3":[24.2,67.2],"route":1}][dest1,next1]
+17:19:44.159 > RX,644338,3,42,-26,11,1
+17:19:44.159 > Node ID in message: 3
+17:19:44.390 > 1
+17:19:44.616 > MQTT,644805,publish_temp,1
+17:19:44.617 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:19:44.620 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.2
+17:19:45.857 > Gateway - Updating routing table...
+17:19:45.857 > Gateway - No route to node: 1
+17:19:45.857 > Gateway - No route to node: 2
+17:19:45.857 > Gateway - Found route to node 3 via next hop 3
+17:19:57.566 > Gateway - Updating routing table...
+17:19:57.568 > Gateway - No route to node: 1
+17:19:57.570 > Gateway - No route to node: 2
+17:19:57.570 > Gateway - Found route to node 3 via next hop 3
+17:20:05.156 > 
+17:20:05.156 > [RX] Raw message from Node 3: [{"3":[24.2,67.4],"route":1}][dest1,next1]
+17:20:05.161 > RX,665345,3,42,-26,9,1
+17:20:05.161 > Node ID in message: 3
+17:20:05.384 > 1
+17:20:05.619 > MQTT,665813,publish_temp,1
+17:20:05.619 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:20:05.619 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.4
+17:20:09.204 > Gateway - Updating routing table...
+17:20:09.204 > Gateway - No route to node: 1
+17:20:09.209 > Gateway - No route to node: 2
+17:20:09.209 > Gateway - Found route to node 3 via next hop 3
+17:20:19.738 > Gateway - Updating routing table...
+17:20:19.738 > Gateway - No route to node: 1
+17:20:19.738 > Gateway - No route to node: 2
+17:20:19.738 > Gateway - Found route to node 3 via next hop 3
+17:20:23.584 > 
+17:20:23.584 > [RX] Raw message from Node 3: [{"3":[24.2,67.3],"route":1}][dest1,next1]
+17:20:23.602 > RX,683787,3,42,-26,9,1
+17:20:23.602 > Node ID in message: 3
+17:20:23.839 > 1
+17:20:24.067 > MQTT,684255,publish_temp,1
+17:20:24.069 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:20:24.070 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.3
+17:20:29.981 > Gateway - Updating routing table...
+17:20:29.981 > Gateway - No route to node: 1
+17:20:29.981 > Gateway - No route to node: 2
+17:20:29.981 > Gateway - Found route to node 3 via next hop 3
+17:20:43.001 > 
+17:20:43.003 > [RX] Raw message from Node 3: [{"3":[24.2,67.2],"route":1}][dest1,next1]
+17:20:43.008 > RX,703190,3,42,-26,10,1
+17:20:43.008 > Node ID in message: 3
+17:20:43.229 > 1
+17:20:43.465 > MQTT,703656,publish_temp,1
+17:20:43.465 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:20:43.465 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.2
+17:20:43.528 > Gateway - Updating routing table...
+17:20:43.528 > Gateway - No route to node: 1
+17:20:43.543 > Gateway - No route to node: 2
+17:20:43.543 > Gateway - Found route to node 3 via next hop 3
+17:20:54.077 > Gateway - Updating routing table...
+17:20:54.077 > Gateway - No route to node: 1
+17:20:54.077 > Gateway - No route to node: 2
+17:20:54.077 > Gateway - Found route to node 3 via next hop 3
+17:21:02.318 > 
+17:21:02.318 > [RX] Raw message from Node 3: [{"3":[24.2,67.2],"route":1}][dest1,next1]
+17:21:02.318 > RX,722510,3,42,-26,10,1
+17:21:02.318 > Node ID in message: 3
+17:21:02.564 > 1
+17:21:02.786 > MQTT,722977,publish_temp,1
+17:21:02.786 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:21:02.786 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.2
+17:21:06.367 > Gateway - Updating routing table...
+17:21:06.367 > Gateway - No route to node: 1
+17:21:06.367 > Gateway - No route to node: 2
+17:21:06.367 > Gateway - Found route to node 3 via next hop 3
+17:21:19.240 > Gateway - Updating routing table...
+17:21:19.240 > Gateway - No route to node: 1
+17:21:19.253 > Gateway - No route to node: 2
+17:21:19.253 > Gateway - Found route to node 3 via next hop 3
+17:21:22.868 > 
+17:21:22.868 > [RX] Raw message from Node 3: [{"3":[24.2,67.3],"route":1}][dest1,next1]
+17:21:22.868 > RX,743061,3,42,-26,9,1
+17:21:22.868 > Node ID in message: 3
+17:21:23.117 > 1
+17:21:23.333 > MQTT,743528,publish_temp,1
+17:21:23.333 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:21:23.349 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.3
+17:21:30.430 > Gateway - Updating routing table...
+17:21:30.430 > Gateway - No route to node: 1
+17:21:30.430 > Gateway - No route to node: 2
+17:21:30.430 > Gateway - Found route to node 3 via next hop 3
+17:21:42.341 > 
+17:21:42.341 > [RX] Raw message from Node 3: [{"3":[24.2,67.4],"route":1}][dest1,next1]
+17:21:42.341 > RX,762528,3,42,-25,9,1
+17:21:42.341 > Node ID in message: 3
+17:21:42.584 > 1
+17:21:42.809 > MQTT,762994,publish_temp,1
+17:21:42.812 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:21:42.815 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.4
+17:21:42.888 > Gateway - Updating routing table...
+17:21:42.888 > Gateway - No route to node: 1
+17:21:42.895 > Gateway - No route to node: 2
+17:21:42.895 > Gateway - Found route to node 3 via next hop 3
+17:21:53.422 > Gateway - Updating routing table...
+17:21:53.422 > Gateway - No route to node: 1
+17:21:53.430 > Gateway - No route to node: 2
+17:21:53.430 > Gateway - Found route to node 3 via next hop 3
+17:22:03.318 > 
+17:22:03.318 > [RX] Raw message from Node 3: [{"3":[24.2,67.2],"route":1}][dest1,next1]
+17:22:03.318 > RX,783503,3,42,-26,9,1
+17:22:03.318 > Node ID in message: 3
+17:22:03.555 > 1
+17:22:03.786 > MQTT,783970,publish_temp,1
+17:22:03.786 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:22:03.786 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.2
+17:22:06.196 > Gateway - Updating routing table...
+17:22:06.198 > Gateway - No route to node: 1
+17:22:06.203 > Gateway - No route to node: 2
+17:22:06.203 > Gateway - Found route to node 3 via next hop 3
+17:22:17.897 > Gateway - Updating routing table...
+17:22:17.897 > Gateway - No route to node: 1
+17:22:17.910 > Gateway - No route to node: 2
+17:22:17.910 > Gateway - Found route to node 3 via next hop 3
+17:22:21.806 > 
+17:22:21.809 > [RX] Raw message from Node 3: [{"3":[24.3,67.2],"route":1}][dest1,next1]
+17:22:21.812 > RX,801990,3,42,-27,10,1
+17:22:21.812 > Node ID in message: 3
+17:22:22.034 > 1
+17:22:22.268 > MQTT,802459,publish_temp,1
+17:22:22.268 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.3
+17:22:22.278 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.2
+17:22:29.366 > Gateway - Updating routing table...
+17:22:29.366 > Gateway - No route to node: 1
+17:22:29.366 > Gateway - No route to node: 2
+17:22:29.366 > Gateway - Found route to node 3 via next hop 3
+17:22:39.719 > 
+17:22:39.719 > [RX] Raw message from Node 3: [{"3":[24.2,67.3],"route":1}][dest1,next1]
+17:22:39.719 > RX,819908,3,42,-27,10,1
+17:22:39.719 > Node ID in message: 3
+17:22:39.966 > 1
+17:22:40.187 > MQTT,820377,publish_temp,1
+17:22:40.187 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:22:40.187 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.3
+17:22:41.430 > Gateway - Updating routing table...
+17:22:41.437 > Gateway - No route to node: 1
+17:22:41.437 > Gateway - No route to node: 2
+17:22:41.437 > Gateway - Found route to node 3 via next hop 3
+17:22:54.312 > Gateway - Updating routing table...
+17:22:54.315 > Gateway - No route to node: 1
+17:22:54.316 > Gateway - No route to node: 2
+17:22:54.316 > Gateway - Found route to node 3 via next hop 3
+17:23:00.819 > 
+17:23:00.819 > [RX] Raw message from Node 3: [{"3":[24.2,67.4],"route":1}][dest1,next1]
+17:23:00.819 > RX,841005,3,42,-27,10,1
+17:23:00.819 > Node ID in message: 3
+17:23:01.064 > 1
+17:23:01.283 > MQTT,841472,publish_temp,1
+17:23:01.283 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:23:01.283 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.4
+17:23:06.033 > Gateway - Updating routing table...
+17:23:06.033 > Gateway - No route to node: 1
+17:23:06.033 > Gateway - No route to node: 2
+17:23:06.033 > Gateway - Found route to node 3 via next hop 3
+17:23:18.919 > Gateway - Updating routing table...
+17:23:18.920 > Gateway - No route to node: 1
+17:23:18.920 > Gateway - No route to node: 2
+17:23:18.920 > Gateway - Found route to node 3 via next hop 3
+17:23:21.114 > 
+17:23:21.116 > [RX] Raw message from Node 3: [{"3":[24.2,67.4],"route":1}][dest1,next1]
+17:23:21.119 > RX,861296,3,42,-28,10,1
+17:23:21.119 > Node ID in message: 3
+17:23:21.354 > 1
+17:23:21.581 > MQTT,861763,publish_temp,1
+17:23:21.582 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:23:21.582 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.4
+17:23:32.175 > Gateway - Updating routing table...
+17:23:32.175 > Gateway - No route to node: 1
+17:23:32.180 > Gateway - No route to node: 2
+17:23:32.180 > Gateway - Found route to node 3 via next hop 3
+17:23:43.702 > 
+17:23:43.705 > [RX] Raw message from Node 3: [{"3":[24.2,67.7],"route":1}][dest1,next1]
+17:23:43.710 > RX,883886,3,42,-28,10,1
+17:23:43.710 > Node ID in message: 3
+17:23:43.945 > 1
+17:23:44.169 > MQTT,884354,publish_temp,1
+17:23:44.169 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:23:44.169 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.7
+17:23:44.246 > Gateway - Updating routing table...
+17:23:44.247 > Gateway - No route to node: 1
+17:23:44.247 > Gateway - No route to node: 2
+17:23:44.247 > Gateway - Found route to node 3 via next hop 3
+17:23:57.121 > Gateway - Updating routing table...
+17:23:57.121 > Gateway - No route to node: 1
+17:23:57.121 > Gateway - No route to node: 2
+17:23:57.121 > Gateway - Found route to node 3 via next hop 3
+17:24:01.667 > 
+17:24:01.669 > [RX] Raw message from Node 3: [{"3":[24.2,67.8],"route":1}][dest1,next1]
+17:24:01.669 > RX,901849,3,42,-27,10,1
+17:24:01.669 > Node ID in message: 3
+17:24:01.910 > 1
+17:24:02.136 > MQTT,902317,publish_temp,1
+17:24:02.136 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:24:02.141 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.8
+17:24:08.059 > Gateway - Updating routing table...
+17:24:08.062 > Gateway - No route to node: 1
+17:24:08.065 > Gateway - No route to node: 2
+17:24:08.065 > Gateway - Found route to node 3 via next hop 3
+17:24:19.761 > Gateway - Updating routing table...
+17:24:19.762 > Gateway - No route to node: 1
+17:24:19.766 > Gateway - No route to node: 2
+17:24:19.766 > Gateway - Found route to node 3 via next hop 3
+17:24:23.104 > 
+17:24:23.108 > [RX] Raw message from Node 3: [{"3":[24.2,67.8],"route":1}][dest1,next1]
+17:24:23.111 > RX,923286,3,42,-27,10,1
+17:24:23.111 > Node ID in message: 3
+17:24:23.342 > 1
+17:24:23.571 > MQTT,923754,publish_temp,1
+17:24:23.571 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:24:23.579 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.8
+17:24:31.832 > Gateway - Updating routing table...
+17:24:31.832 > Gateway - No route to node: 1
+17:24:31.832 > Gateway - No route to node: 2
+17:24:31.832 > Gateway - Found route to node 3 via next hop 3
+17:24:42.370 > Gateway - Updating routing table...
+17:24:42.370 > Gateway - No route to node: 1
+17:24:42.370 > Gateway - No route to node: 2
+17:24:42.370 > Gateway - Found route to node 3 via next hop 3
+17:24:44.168 > 
+17:24:44.168 > [RX] Raw message from Node 3: [{"3":[24.2,68.0],"route":1}][dest1,next1]
+17:24:44.168 > RX,944352,3,42,-28,10,1
+17:24:44.168 > Node ID in message: 3
+17:24:44.412 > 1
+17:24:44.637 > MQTT,944820,publish_temp,1
+17:24:44.637 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:24:44.637 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.0
+17:24:54.066 > Gateway - Updating routing table...
+17:24:54.066 > Gateway - No route to node: 1
+17:24:54.071 > Gateway - No route to node: 2
+17:24:54.071 > Gateway - Found route to node 3 via next hop 3
+17:25:05.586 > 
+17:25:05.586 > [RX] Raw message from Node 3: [{"3":[24.1,68.2],"route":1}][dest1,next1]
+17:25:05.602 > RX,965776,3,42,-27,10,1
+17:25:05.602 > Node ID in message: 3
+17:25:05.839 > 1
+17:25:06.066 > MQTT,966245,publish_temp,1
+17:25:06.070 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:25:06.070 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.2
+17:25:06.138 > Gateway - Updating routing table...
+17:25:06.140 > Gateway - No route to node: 1
+17:25:06.140 > Gateway - No route to node: 2
+17:25:06.140 > Gateway - Found route to node 3 via next hop 3
+17:25:17.836 > Gateway - Updating routing table...
+17:25:17.836 > Gateway - No route to node: 1
+17:25:17.836 > Gateway - No route to node: 2
+17:25:17.836 > Gateway - Found route to node 3 via next hop 3
+17:25:26.248 > 
+17:25:26.248 > [RX] Raw message from Node 3: [{"3":[24.1,68.4],"route":1}][dest1,next1]
+17:25:26.260 > RX,986431,3,42,-27,10,1
+17:25:26.260 > Node ID in message: 3
+17:25:26.495 > 1
+17:25:26.715 > MQTT,986899,publish_temp,1
+17:25:26.715 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:25:26.715 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.4
+17:25:29.119 > Gateway - Updating routing table...
+17:25:29.134 > Gateway - No route to node: 1
+17:25:29.134 > Gateway - No route to node: 2
+17:25:29.134 > Gateway - Found route to node 3 via next hop 3
+17:25:42.021 > Gateway - Updating routing table...
+17:25:42.021 > Gateway - No route to node: 1
+17:25:42.021 > Gateway - No route to node: 2
+17:25:42.021 > Gateway - Found route to node 3 via next hop 3
+17:25:44.370 > 
+17:25:44.373 > [RX] Raw message from Node 3: [{"3":[24.1,68.6],"route":1}][dest1,next1]
+17:25:44.375 > RX,1004545,3,42,-27,11,1
+17:25:44.375 > Node ID in message: 3
+17:25:44.609 > 1
+17:25:44.835 > MQTT,1005012,publish_temp,1
+17:25:44.835 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:25:44.835 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:25:54.335 > Gateway - Updating routing table...
+17:25:54.337 > Gateway - No route to node: 1
+17:25:54.337 > Gateway - No route to node: 2
+17:25:54.337 > Gateway - Found route to node 3 via next hop 3
+17:26:03.786 > 
+17:26:03.793 > [RX] Raw message from Node 3: [{"3":[24.1,68.6],"route":1}][dest1,next1]
+17:26:03.793 > RX,1023968,3,42,-27,10,1
+17:26:03.793 > Node ID in message: 3
+17:26:04.021 > 1
+17:26:04.259 > MQTT,1024435,publish_temp,1
+17:26:04.260 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:26:04.266 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:26:06.692 > Gateway - Updating routing table...
+17:26:06.692 > Gateway - No route to node: 1
+17:26:06.704 > Gateway - No route to node: 2
+17:26:06.704 > Gateway - Found route to node 3 via next hop 3
+17:26:19.660 > Gateway - Updating routing table...
+17:26:19.661 > Gateway - No route to node: 1
+17:26:19.665 > Gateway - No route to node: 2
+17:26:19.665 > Gateway - Found route to node 3 via next hop 3
+17:26:22.084 > 
+17:26:22.084 > [RX] Raw message from Node 3: [{"3":[24.1,68.7],"route":1}][dest1,next1]
+17:26:22.100 > RX,1042268,3,42,-27,10,1
+17:26:22.100 > Node ID in message: 3
+17:26:22.322 > 1
+17:26:22.561 > MQTT,1042736,publish_temp,1
+17:26:22.564 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:26:22.569 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.7
+17:26:32.057 > Gateway - Updating routing table...
+17:26:32.060 > Gateway - No route to node: 1
+17:26:32.064 > Gateway - No route to node: 2
+17:26:32.064 > Gateway - Found route to node 3 via next hop 3
+17:26:41.518 > 
+17:26:41.535 > [RX] Raw message from Node 3: [{"3":[24.1,69.1],"route":1}][dest1,next1]
+17:26:41.535 > RX,1061694,3,42,-27,10,1
+17:26:41.535 > Node ID in message: 3
+17:26:41.760 > 1
+17:26:41.986 > MQTT,1062161,publish_temp,1
+17:26:41.986 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:26:41.991 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.1
+17:26:43.243 > Gateway - Updating routing table...
+17:26:43.243 > Gateway - No route to node: 1
+17:26:43.250 > Gateway - No route to node: 2
+17:26:43.250 > Gateway - Found route to node 3 via next hop 3
+17:26:55.020 > Gateway - Updating routing table...
+17:26:55.020 > Gateway - No route to node: 1
+17:26:55.035 > Gateway - No route to node: 2
+17:26:55.035 > Gateway - Found route to node 3 via next hop 3
+17:27:00.817 > 
+17:27:00.817 > [RX] Raw message from Node 3: [{"3":[24.1,69.0],"route":1}][dest1,next1]
+17:27:00.830 > RX,1081000,3,42,-27,9,1
+17:27:00.830 > Node ID in message: 3
+17:27:01.067 > 1
+17:27:01.285 > MQTT,1081468,publish_temp,1
+17:27:01.285 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:27:01.305 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.0
+17:27:06.077 > Gateway - Updating routing table...
+17:27:06.083 > Gateway - No route to node: 1
+17:27:06.083 > Gateway - No route to node: 2
+17:27:06.083 > Gateway - Found route to node 3 via next hop 3
+17:27:17.866 > Gateway - Updating routing table...
+17:27:17.866 > Gateway - No route to node: 1
+17:27:17.866 > Gateway - No route to node: 2
+17:27:17.866 > Gateway - Found route to node 3 via next hop 3
+17:27:19.285 > 
+17:27:19.285 > [RX] Raw message from Node 3: [{"3":[24.1,69.3],"route":1}][dest1,next1]
+17:27:19.291 > RX,1099459,3,42,-27,10,1
+17:27:19.291 > Node ID in message: 3
+17:27:19.519 > 1
+17:27:19.752 > MQTT,1099927,publish_temp,1
+17:27:19.756 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:27:19.759 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.3
+17:27:31.609 > Gateway - Updating routing table...
+17:27:31.611 > Gateway - No route to node: 1
+17:27:31.614 > Gateway - No route to node: 2
+17:27:31.614 > Gateway - Found route to node 3 via next hop 3
+17:27:41.768 > 
+17:27:41.768 > [RX] Raw message from Node 3: [{"3":[24.1,69.3],"route":1}][dest1,next1]
+17:27:41.784 > RX,1121954,3,42,-27,9,1
+17:27:41.784 > Node ID in message: 3
+17:27:42.023 > 1
+17:27:42.246 > MQTT,1122421,publish_temp,1
+17:27:42.261 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:27:42.261 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.3
+17:27:43.514 > Gateway - Updating routing table...
+17:27:43.514 > Gateway - No route to node: 1
+17:27:43.521 > Gateway - No route to node: 2
+17:27:43.521 > Gateway - Found route to node 3 via next hop 3
+17:27:54.115 > Gateway - Updating routing table...
+17:27:54.130 > Gateway - No route to node: 1
+17:27:54.136 > Gateway - No route to node: 2
+17:27:54.136 > Gateway - Found route to node 3 via next hop 3
+17:28:03.065 > 
+17:28:03.068 > [RX] Raw message from Node 3: [{"3":[24.1,69.4],"route":1}][dest1,next1]
+17:28:03.070 > RX,1143238,3,42,-27,10,1
+17:28:03.070 > Node ID in message: 3
+17:28:03.307 > 1
+17:28:03.523 > MQTT,1143705,publish_temp,1
+17:28:03.533 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:28:03.534 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.4
+17:28:05.967 > Gateway - Updating routing table...
+17:28:05.967 > Gateway - No route to node: 1
+17:28:05.969 > Gateway - No route to node: 2
+17:28:05.969 > Gateway - Found route to node 3 via next hop 3
+17:28:17.740 > Gateway - Updating routing table...
+17:28:17.755 > Gateway - No route to node: 1
+17:28:17.758 > Gateway - No route to node: 2
+17:28:17.758 > Gateway - Found route to node 3 via next hop 3
+17:28:21.776 > 
+17:28:21.806 > [RX] Raw message from Node 3: [{"3":[24.1,69.5],"route":1}][dest1,next1]
+17:28:21.806 > RX,1161959,3,42,-27,10,1
+17:28:21.806 > Node ID in message: 3
+17:28:22.025 > 1
+17:28:22.254 > MQTT,1162426,publish_temp,1
+17:28:22.257 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:28:22.264 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.5
+17:28:30.566 > Gateway - Updating routing table...
+17:28:30.566 > Gateway - No route to node: 1
+17:28:30.582 > Gateway - No route to node: 2
+17:28:30.582 > Gateway - Found route to node 3 via next hop 3
+17:28:42.363 > Gateway - Updating routing table...
+17:28:42.364 > Gateway - No route to node: 1
+17:28:42.369 > Gateway - No route to node: 2
+17:28:42.369 > Gateway - Found route to node 3 via next hop 3
+17:28:44.116 > 
+17:28:44.117 > [RX] Raw message from Node 3: [{"3":[24.1,69.4],"route":1}][dest1,next1]
+17:28:44.122 > RX,1184288,3,42,-27,10,1
+17:28:44.122 > Node ID in message: 3
+17:28:44.358 > 1
+17:28:44.572 > MQTT,1184755,publish_temp,1
+17:28:44.572 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:28:44.588 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.4
+17:28:55.263 > Gateway - Updating routing table...
+17:28:55.265 > Gateway - No route to node: 1
+17:28:55.267 > Gateway - No route to node: 2
+17:28:55.267 > Gateway - Found route to node 3 via next hop 3
+17:29:03.315 > 
+17:29:03.331 > [RX] Raw message from Node 3: [{"3":[24.1,69.6],"route":1}][dest1,next1]
+17:29:03.331 > RX,1203501,3,42,-27,9,1
+17:29:03.331 > Node ID in message: 3
+17:29:03.565 > 1
+17:29:03.790 > MQTT,1203968,publish_temp,1
+17:29:03.806 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:29:03.806 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.6
+17:29:06.218 > Gateway - Updating routing table...
+17:29:06.234 > Gateway - No route to node: 1
+17:29:06.234 > Gateway - No route to node: 2
+17:29:06.234 > Gateway - Found route to node 3 via next hop 3
+17:29:18.016 > Gateway - Updating routing table...
+17:29:18.016 > Gateway - No route to node: 1
+17:29:18.016 > Gateway - No route to node: 2
+17:29:18.016 > Gateway - Found route to node 3 via next hop 3
+17:29:24.912 > 
+17:29:24.914 > [RX] Raw message from Node 3: [{"3":[24.1,69.7],"route":1}][dest1,next1]
+17:29:24.918 > RX,1225082,3,42,-26,10,1
+17:29:24.918 > Node ID in message: 3
+17:29:25.153 > 1
+17:29:25.378 > MQTT,1225549,publish_temp,1
+17:29:25.378 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:29:25.378 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.7
+17:29:28.996 > Gateway - Updating routing table...
+17:29:29.003 > Gateway - No route to node: 1
+17:29:29.003 > Gateway - No route to node: 2
+17:29:29.003 > Gateway - Found route to node 3 via next hop 3
+17:29:40.781 > Gateway - Updating routing table...
+17:29:40.783 > Gateway - No route to node: 1
+17:29:40.787 > Gateway - No route to node: 2
+17:29:40.787 > Gateway - Found route to node 3 via next hop 3
+17:29:42.487 > 
+17:29:42.488 > [RX] Raw message from Node 3: [{"3":[24.2,69.5],"route":1}][dest1,next1]
+17:29:42.492 > RX,1242657,3,42,-26,9,1
+17:29:42.492 > Node ID in message: 3
+17:29:42.717 > 1
+17:29:42.954 > MQTT,1243124,publish_temp,1
+17:29:42.956 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:29:42.964 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.5
+17:29:53.625 > Gateway - Updating routing table...
+17:29:53.625 > Gateway - No route to node: 1
+17:29:53.641 > Gateway - No route to node: 2
+17:29:53.641 > Gateway - Found route to node 3 via next hop 3
+17:29:59.988 > 
+17:29:59.988 > [RX] Raw message from Node 3: [{"3":[24.3,69.5],"route":1}][dest1,next1]
+17:29:59.995 > RX,1260158,3,42,-26,8,1
+17:29:59.995 > Node ID in message: 3
+17:30:00.230 > 1
+17:30:00.456 > MQTT,1260625,publish_temp,1
+17:30:00.457 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.3
+17:30:00.462 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.5
+17:30:05.234 > Gateway - Updating routing table...
+17:30:05.234 > Gateway - No route to node: 1
+17:30:05.255 > Gateway - No route to node: 2
+17:30:05.255 > Gateway - Found route to node 3 via next hop 3
+17:30:15.854 > Gateway - Updating routing table...
+17:30:15.857 > Gateway - No route to node: 1
+17:30:15.863 > Gateway - No route to node: 2
+17:30:15.863 > Gateway - Found route to node 3 via next hop 3
+17:30:21.586 > 
+17:30:21.591 > [RX] Raw message from Node 3: [{"3":[24.3,69.5],"route":1}][dest1,next1]
+17:30:21.595 > RX,1281757,3,42,-18,9,1
+17:30:21.595 > Node ID in message: 3
+17:30:21.826 > 1
+17:30:22.054 > MQTT,1282223,publish_temp,1
+17:30:22.059 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.3
+17:30:22.065 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.5
+17:30:29.207 > Gateway - Updating routing table...
+17:30:29.210 > Gateway - No route to node: 1
+17:30:29.214 > Gateway - No route to node: 2
+17:30:29.214 > Gateway - Found route to node 3 via next hop 3
+17:30:39.819 > Gateway - Updating routing table...
+17:30:39.820 > Gateway - No route to node: 1
+17:30:39.820 > Gateway - No route to node: 2
+17:30:39.820 > Gateway - Found route to node 3 via next hop 3
+17:30:43.167 > 
+17:30:43.167 > [RX] Raw message from Node 3: [{"3":[24.4,69.3],"route":1}][dest1,next1]
+17:30:43.183 > RX,1303344,3,42,-28,12,1
+17:30:43.183 > Node ID in message: 3
+17:30:43.419 > 1
+17:30:43.634 > MQTT,1303812,publish_temp,1
+17:30:43.648 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:30:43.652 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.3
+17:30:51.968 > Gateway - Updating routing table...
+17:30:51.968 > Gateway - No route to node: 1
+17:30:51.972 > Gateway - No route to node: 2
+17:30:51.972 > Gateway - Found route to node 3 via next hop 3
+17:31:03.568 > 
+17:31:03.569 > [RX] Raw message from Node 3: [{"3":[24.5,69.2],"route":1}][dest1,next1]
+17:31:03.569 > RX,1323734,3,42,-28,12,1
+17:31:03.569 > Node ID in message: 3
+17:31:03.809 > 1
+17:31:04.035 > MQTT,1324201,publish_temp,1
+17:31:04.035 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:31:04.035 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:31:04.115 > Gateway - Updating routing table...
+17:31:04.120 > Gateway - No route to node: 1
+17:31:04.122 > Gateway - No route to node: 2
+17:31:04.122 > Gateway - Found route to node 3 via next hop 3
+17:31:13.537 > Gateway - Updating routing table...
+17:31:13.537 > Gateway - No route to node: 1
+17:31:13.552 > Gateway - No route to node: 2
+17:31:13.552 > Gateway - Found route to node 3 via next hop 3
+17:31:24.158 > Gateway - Updating routing table...
+17:31:24.161 > Gateway - No route to node: 1
+17:31:24.164 > Gateway - No route to node: 2
+17:31:24.164 > Gateway - Found route to node 3 via next hop 3
+17:31:25.480 > 
+17:31:25.480 > [RX] Raw message from Node 3: [{"3":[24.5,69.0],"route":1}][dest1,next1]
+17:31:25.486 > RX,1345646,3,42,-28,11,1
+17:31:25.486 > Node ID in message: 3
+17:31:25.722 > 1
+17:31:25.947 > MQTT,1346113,publish_temp,1
+17:31:25.947 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:31:25.947 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.0
+17:31:35.438 > Gateway - Updating routing table...
+17:31:35.438 > Gateway - No route to node: 1
+17:31:35.438 > Gateway - No route to node: 2
+17:31:35.438 > Gateway - Found route to node 3 via next hop 3
+17:31:45.914 > 
+17:31:45.916 > [RX] Raw message from Node 3: [{"3":[24.5,68.9],"route":1}][dest1,next1]
+17:31:45.921 > RX,1366080,3,42,-33,9,1
+17:31:45.921 > Node ID in message: 3
+17:31:46.157 > 1
+17:31:46.381 > MQTT,1366546,publish_temp,1
+17:31:46.381 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:31:46.387 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:31:46.467 > Gateway - Updating routing table...
+17:31:46.473 > Gateway - No route to node: 1
+17:31:46.480 > Gateway - No route to node: 2
+17:31:46.480 > Gateway - Found route to node 3 via next hop 3
+17:31:57.068 > Gateway - Updating routing table...
+17:31:57.068 > Gateway - No route to node: 1
+17:31:57.068 > Gateway - No route to node: 2
+17:31:57.068 > Gateway - Found route to node 3 via next hop 3
+17:32:06.065 > 
+17:32:06.066 > [RX] Raw message from Node 3: [{"3":[24.6,69.2],"route":1}][dest1,next1]
+17:32:06.068 > RX,1386230,3,42,-33,9,1
+17:32:06.068 > Node ID in message: 3
+17:32:06.307 > 1
+17:32:06.527 > MQTT,1386696,publish_temp,1
+17:32:06.527 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:32:06.534 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:32:07.791 > Gateway - Updating routing table...
+17:32:07.795 > Gateway - No route to node: 1
+17:32:07.797 > Gateway - No route to node: 2
+17:32:07.797 > Gateway - Found route to node 3 via next hop 3
+17:32:18.399 > Gateway - Updating routing table...
+17:32:18.399 > Gateway - No route to node: 1
+17:32:18.405 > Gateway - No route to node: 2
+17:32:18.405 > Gateway - Found route to node 3 via next hop 3
+17:32:25.763 > 
+17:32:25.764 > [RX] Raw message from Node 3: [{"3":[24.6,69.2],"route":1}][dest1,next1]
+17:32:25.769 > RX,1405927,3,42,-29,10,1
+17:32:25.769 > Node ID in message: 3
+17:32:26.005 > 1
+17:32:26.226 > MQTT,1406394,publish_temp,1
+17:32:26.232 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:32:26.232 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:32:28.665 > Gateway - Updating routing table...
+17:32:28.667 > Gateway - No route to node: 1
+17:32:28.673 > Gateway - No route to node: 2
+17:32:28.673 > Gateway - Found route to node 3 via next hop 3
+17:32:40.456 > Gateway - Updating routing table...
+17:32:40.457 > Gateway - No route to node: 1
+17:32:40.462 > Gateway - No route to node: 2
+17:32:40.462 > Gateway - Found route to node 3 via next hop 3
+17:32:45.519 > 
+17:32:45.519 > [RX] Raw message from Node 3: [{"3":[24.6,69.0],"route":1}][dest1,next1]
+17:32:45.519 > RX,1425682,3,42,-32,9,1
+17:32:45.519 > Node ID in message: 3
+17:32:45.761 > 1
+17:32:45.987 > MQTT,1426150,publish_temp,1
+17:32:45.989 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:32:45.991 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.0
+17:32:53.122 > Gateway - Updating routing table...
+17:32:53.138 > Gateway - No route to node: 1
+17:32:53.138 > Gateway - No route to node: 2
+17:32:53.138 > Gateway - Found route to node 3 via next hop 3
+17:33:04.782 > 
+17:33:04.782 > [RX] Raw message from Node 3: [{"3":[24.6,68.9],"route":1}][dest1,next1]
+17:33:04.782 > RX,1444949,3,42,-31,11,1
+17:33:04.782 > Node ID in message: 3
+17:33:05.018 > 1
+17:33:05.251 > MQTT,1445415,publish_temp,1
+17:33:05.255 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:33:05.260 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:33:05.336 > Gateway - Updating routing table...
+17:33:05.338 > Gateway - No route to node: 1
+17:33:05.341 > Gateway - No route to node: 2
+17:33:05.341 > Gateway - Found route to node 3 via next hop 3
+17:33:17.115 > Gateway - Updating routing table...
+17:33:17.115 > Gateway - No route to node: 1
+17:33:17.115 > Gateway - No route to node: 2
+17:33:17.115 > Gateway - Found route to node 3 via next hop 3
+17:33:24.547 > 
+17:33:24.551 > [RX] Raw message from Node 3: [{"3":[24.6,68.9],"route":1}][dest1,next1]
+17:33:24.557 > RX,1464712,3,42,-31,10,1
+17:33:24.557 > Node ID in message: 3
+17:33:24.782 > 1
+17:33:25.018 > MQTT,1465180,publish_temp,1
+17:33:25.018 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:33:25.024 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:33:27.450 > Gateway - Updating routing table...
+17:33:27.455 > Gateway - No route to node: 1
+17:33:27.459 > Gateway - No route to node: 2
+17:33:27.459 > Gateway - Found route to node 3 via next hop 3
+17:33:38.061 > Gateway - Updating routing table...
+17:33:38.069 > Gateway - No route to node: 1
+17:33:38.070 > Gateway - No route to node: 2
+17:33:38.070 > Gateway - Found route to node 3 via next hop 3
+17:33:45.106 > 
+17:33:45.106 > [RX] Raw message from Node 3: [{"3":[24.6,68.8],"route":1}][dest1,next1]
+17:33:45.111 > RX,1485267,3,42,-36,10,1
+17:33:45.111 > Node ID in message: 3
+17:33:45.346 > 1
+17:33:45.572 > MQTT,1485733,publish_temp,1
+17:33:45.574 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:33:45.579 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.8
+17:33:50.362 > Gateway - Updating routing table...
+17:33:50.365 > Gateway - No route to node: 1
+17:33:50.371 > Gateway - No route to node: 2
+17:33:50.371 > Gateway - Found route to node 3 via next hop 3
+17:34:00.971 > Gateway - Updating routing table...
+17:34:00.971 > Gateway - No route to node: 1
+17:34:00.979 > Gateway - No route to node: 2
+17:34:00.979 > Gateway - Found route to node 3 via next hop 3
+17:34:04.982 > 
+17:34:04.982 > [RX] Raw message from Node 3: [{"3":[24.6,69.1],"route":1}][dest1,next1]
+17:34:04.997 > RX,1505151,3,42,-35,11,1
+17:34:04.997 > Node ID in message: 3
+17:34:05.232 > 1
+17:34:05.457 > MQTT,1505617,publish_temp,1
+17:34:05.460 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:34:05.463 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.1
+17:34:13.781 > Gateway - Updating routing table...
+17:34:13.781 > Gateway - No route to node: 1
+17:34:13.781 > Gateway - No route to node: 2
+17:34:13.781 > Gateway - Found route to node 3 via next hop 3
+17:34:23.867 > 
+17:34:23.867 > [RX] Raw message from Node 3: [{"3":[24.6,69.2],"route":1}][dest1,next1]
+17:34:23.873 > RX,1524027,3,42,-35,11,1
+17:34:23.873 > Node ID in message: 3
+17:34:24.109 > 1
+17:34:24.330 > MQTT,1524494,publish_temp,1
+17:34:24.330 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:34:24.330 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:34:26.769 > Gateway - Updating routing table...
+17:34:26.771 > Gateway - No route to node: 1
+17:34:26.775 > Gateway - No route to node: 2
+17:34:26.775 > Gateway - Found route to node 3 via next hop 3
+17:34:38.553 > Gateway - Updating routing table...
+17:34:38.562 > Gateway - No route to node: 1
+17:34:38.563 > Gateway - No route to node: 2
+17:34:38.563 > Gateway - Found route to node 3 via next hop 3
+17:34:44.822 > 
+17:34:44.824 > [RX] Raw message from Node 3: [{"3":[24.6,69.1],"route":1}][dest1,next1]
+17:34:44.827 > RX,1544980,3,42,-35,10,1
+17:34:44.827 > Node ID in message: 3
+17:34:45.063 > 1
+17:34:45.285 > MQTT,1545446,publish_temp,1
+17:34:45.296 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:34:45.296 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.1
+17:34:50.077 > Gateway - Updating routing table...
+17:34:50.080 > Gateway - No route to node: 1
+17:34:50.082 > Gateway - No route to node: 2
+17:34:50.082 > Gateway - Found route to node 3 via next hop 3
+17:35:00.682 > Gateway - Updating routing table...
+17:35:00.682 > Gateway - No route to node: 1
+17:35:00.682 > Gateway - No route to node: 2
+17:35:00.682 > Gateway - Found route to node 3 via next hop 3
+17:35:03.454 > 
+17:35:03.455 > [RX] Raw message from Node 3: [{"3":[24.6,69.1],"route":1}][dest1,next1]
+17:35:03.463 > RX,1563613,3,42,-35,11,1
+17:35:03.463 > Node ID in message: 3
+17:35:03.682 > 1
+17:35:03.924 > MQTT,1564081,publish_temp,1
+17:35:03.925 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:35:03.930 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.1
+17:35:13.420 > Gateway - Updating routing table...
+17:35:13.422 > Gateway - No route to node: 1
+17:35:13.429 > Gateway - No route to node: 2
+17:35:13.429 > Gateway - Found route to node 3 via next hop 3
+17:35:23.383 > 
+17:35:23.383 > [RX] Raw message from Node 3: [{"3":[24.6,68.9],"route":1}][dest1,next1]
+17:35:23.399 > RX,1583553,3,42,-37,9,1
+17:35:23.399 > Node ID in message: 3
+17:35:23.637 > 1
+17:35:23.864 > MQTT,1584020,publish_temp,1
+17:35:23.867 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:35:23.870 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:35:25.121 > Gateway - Updating routing table...
+17:35:25.123 > Gateway - No route to node: 1
+17:35:25.128 > Gateway - No route to node: 2
+17:35:25.128 > Gateway - Found route to node 3 via next hop 3
+17:35:34.545 > Gateway - Updating routing table...
+17:35:34.545 > Gateway - No route to node: 1
+17:35:34.558 > Gateway - No route to node: 2
+17:35:34.558 > Gateway - Found route to node 3 via next hop 3
+17:35:45.719 > 
+17:35:45.722 > [RX] Raw message from Node 3: [{"3":[24.6,68.9],"route":1}][dest1,next1]
+17:35:45.724 > RX,1605875,3,42,-38,9,1
+17:35:45.724 > Node ID in message: 3
+17:35:45.960 > 1
+17:35:46.181 > MQTT,1606342,publish_temp,1
+17:35:46.181 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:35:46.181 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:35:47.432 > Gateway - Updating routing table...
+17:35:47.432 > Gateway - No route to node: 1
+17:35:47.447 > Gateway - No route to node: 2
+17:35:47.447 > Gateway - Found route to node 3 via next hop 3
+17:36:00.410 > Gateway - Updating routing table...
+17:36:00.411 > Gateway - No route to node: 1
+17:36:00.411 > Gateway - No route to node: 2
+17:36:00.411 > Gateway - Found route to node 3 via next hop 3
+17:36:05.153 > 
+17:36:05.156 > [RX] Raw message from Node 3: [{"3":[24.6,68.8],"route":1}][dest1,next1]
+17:36:05.158 > RX,1625309,3,42,-39,10,1
+17:36:05.158 > Node ID in message: 3
+17:36:05.382 > 1
+17:36:05.621 > MQTT,1625776,publish_temp,1
+17:36:05.622 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:36:05.627 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.8
+17:36:11.588 > Gateway - Updating routing table...
+17:36:11.588 > Gateway - No route to node: 1
+17:36:11.596 > Gateway - No route to node: 2
+17:36:11.596 > Gateway - Found route to node 3 via next hop 3
+17:36:22.195 > Gateway - Updating routing table...
+17:36:22.198 > Gateway - No route to node: 1
+17:36:22.206 > Gateway - No route to node: 2
+17:36:22.206 > Gateway - Found route to node 3 via next hop 3
+17:36:26.730 > 
+17:36:26.730 > [RX] Raw message from Node 3: [{"3":[24.6,68.8],"route":1}][dest1,next1]
+17:36:26.745 > RX,1646894,3,42,-38,10,1
+17:36:26.745 > Node ID in message: 3
+17:36:26.981 > 1
+17:36:27.206 > MQTT,1647361,publish_temp,1
+17:36:27.211 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:36:27.211 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.8
+17:36:34.349 > Gateway - Updating routing table...
+17:36:34.349 > Gateway - No route to node: 1
+17:36:34.357 > Gateway - No route to node: 2
+17:36:34.357 > Gateway - Found route to node 3 via next hop 3
+17:36:44.334 > 
+17:36:44.338 > [RX] Raw message from Node 3: [{"3":[24.7,68.7],"route":1}][dest1,next1]
+17:36:44.342 > RX,1664489,3,42,-42,10,1
+17:36:44.342 > Node ID in message: 3
+17:36:44.577 > 1
+17:36:44.800 > MQTT,1664956,publish_temp,1
+17:36:44.807 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.7
+17:36:44.808 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.7
+17:36:46.059 > Gateway - Updating routing table...
+17:36:46.061 > Gateway - No route to node: 1
+17:36:46.066 > Gateway - No route to node: 2
+17:36:46.066 > Gateway - Found route to node 3 via next hop 3
+17:36:56.667 > Gateway - Updating routing table...
+17:36:56.668 > Gateway - No route to node: 1
+17:36:56.676 > Gateway - No route to node: 2
+17:36:56.676 > Gateway - Found route to node 3 via next hop 3
+17:37:02.448 > 
+17:37:02.459 > [RX] Raw message from Node 3: [{"3":[24.7,68.6],"route":1}][dest1,next1]
+17:37:02.459 > RX,1682603,3,42,-40,11,1
+17:37:02.459 > Node ID in message: 3
+17:37:02.689 > 1
+17:37:02.919 > MQTT,1683072,publish_temp,1
+17:37:02.920 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.7
+17:37:02.927 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:37:08.881 > Gateway - Updating routing table...
+17:37:08.881 > Gateway - No route to node: 1
+17:37:08.881 > Gateway - No route to node: 2
+17:37:08.881 > Gateway - Found route to node 3 via next hop 3
+17:37:21.327 > 
+17:37:21.330 > [RX] Raw message from Node 3: [{"3":[24.6,68.5],"route":1}][dest1,next1]
+17:37:21.334 > RX,1701481,3,42,-40,11,1
+17:37:21.334 > Node ID in message: 3
+17:37:21.570 > 1
+17:37:21.796 > MQTT,1701949,publish_temp,1
+17:37:21.798 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:37:21.798 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.5
+17:37:21.877 > Gateway - Updating routing table...
+17:37:21.878 > Gateway - No route to node: 1
+17:37:21.881 > Gateway - No route to node: 2
+17:37:21.881 > Gateway - Found route to node 3 via next hop 3
+17:37:33.662 > Gateway - Updating routing table...
+17:37:33.662 > Gateway - No route to node: 1
+17:37:33.670 > Gateway - No route to node: 2
+17:37:33.670 > Gateway - Found route to node 3 via next hop 3
+17:37:39.019 > 
+17:37:39.020 > [RX] Raw message from Node 3: [{"3":[24.6,68.6],"route":1}][dest1,next1]
+17:37:39.024 > RX,1719171,3,42,-39,11,1
+17:37:39.024 > Node ID in message: 3
+17:37:39.260 > 1
+17:37:39.484 > MQTT,1719638,publish_temp,1
+17:37:39.484 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:37:39.484 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:37:46.627 > Gateway - Updating routing table...
+17:37:46.627 > Gateway - No route to node: 1
+17:37:46.634 > Gateway - No route to node: 2
+17:37:46.634 > Gateway - Found route to node 3 via next hop 3
+17:37:58.419 > Gateway - Updating routing table...
+17:37:58.420 > Gateway - No route to node: 1
+17:37:58.427 > Gateway - No route to node: 2
+17:37:58.427 > Gateway - Found route to node 3 via next hop 3
+17:37:59.609 > 
+17:37:59.611 > [RX] Raw message from Node 3: [{"3":[24.6,68.6],"route":1}][dest1,next1]
+17:37:59.612 > RX,1739761,3,42,-38,13,1
+17:37:59.612 > Node ID in message: 3
+17:37:59.847 > 1
+17:38:00.077 > MQTT,1740228,publish_temp,1
+17:38:00.081 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:38:00.097 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:38:08.400 > Gateway - Updating routing table...
+17:38:08.402 > Gateway - No route to node: 1
+17:38:08.407 > Gateway - No route to node: 2
+17:38:08.407 > Gateway - Found route to node 3 via next hop 3
+17:38:21.529 > 
+17:38:21.531 > [RX] Raw message from Node 3: [{"3":[24.6,68.6],"route":1}][dest1,next1]
+17:38:21.532 > RX,1761681,3,42,-40,12,1
+17:38:21.532 > Node ID in message: 3
+17:38:21.768 > 1
+17:38:21.984 > MQTT,1762149,publish_temp,1
+17:38:21.999 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:38:22.006 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:38:22.078 > Gateway - Updating routing table...
+17:38:22.081 > Gateway - No route to node: 1
+17:38:22.081 > Gateway - No route to node: 2
+17:38:22.081 > Gateway - Found route to node 3 via next hop 3
+17:38:33.862 > Gateway - Updating routing table...
+17:38:33.867 > Gateway - No route to node: 1
+17:38:33.871 > Gateway - No route to node: 2
+17:38:33.871 > Gateway - Found route to node 3 via next hop 3
+17:38:39.857 > 
+17:38:39.861 > [RX] Raw message from Node 3: [{"3":[24.6,68.6],"route":1}][dest1,next1]
+17:38:39.863 > RX,1780008,3,42,-32,8,1
+17:38:39.863 > Node ID in message: 3
+17:38:40.095 > 1
+17:38:40.325 > MQTT,1780476,publish_temp,1
+17:38:40.327 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:38:40.331 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:38:45.118 > Gateway - Updating routing table...
+17:38:45.119 > Gateway - No route to node: 1
+17:38:45.124 > Gateway - No route to node: 2
+17:38:45.124 > Gateway - Found route to node 3 via next hop 3
+17:38:58.080 > Gateway - Updating routing table...
+17:38:58.080 > Gateway - No route to node: 1
+17:38:58.080 > Gateway - No route to node: 2
+17:38:58.080 > Gateway - Found route to node 3 via next hop 3
+17:39:01.434 > 
+17:39:01.434 > [RX] Raw message from Node 3: [{"3":[24.6,68.6],"route":1}][dest1,next1]
+17:39:01.434 > RX,1801590,3,42,-31,9,1
+17:39:01.434 > Node ID in message: 3
+17:39:01.682 > 1
+17:39:01.908 > MQTT,1802056,publish_temp,1
+17:39:01.909 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:39:01.915 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:39:09.060 > Gateway - Updating routing table...
+17:39:09.061 > Gateway - No route to node: 1
+17:39:09.064 > Gateway - No route to node: 2
+17:39:09.064 > Gateway - Found route to node 3 via next hop 3
+17:39:20.464 > 
+17:39:20.470 > [RX] Raw message from Node 3: [{"3":[24.5,68.1],"route":1}][dest1,next1]
+17:39:20.475 > RX,1820618,3,42,-32,9,1
+17:39:20.475 > Node ID in message: 3
+17:39:20.712 > 1
+17:39:20.933 > MQTT,1821084,publish_temp,1
+17:39:20.933 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:39:20.933 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.1
+17:39:21.015 > Gateway - Updating routing table...
+17:39:21.017 > Gateway - No route to node: 1
+17:39:21.026 > Gateway - No route to node: 2
+17:39:21.026 > Gateway - Found route to node 3 via next hop 3
+17:39:31.624 > Gateway - Updating routing table...
+17:39:31.625 > Gateway - No route to node: 1
+17:39:31.631 > Gateway - No route to node: 2
+17:39:31.631 > Gateway - Found route to node 3 via next hop 3
+17:39:41.634 > 
+17:39:41.634 > [RX] Raw message from Node 3: [{"3":[24.5,68.3],"route":1}][dest1,next1]
+17:39:41.650 > RX,1841794,3,42,-31,9,1
+17:39:41.650 > Node ID in message: 3
+17:39:41.885 > 1
+17:39:42.114 > MQTT,1842261,publish_temp,1
+17:39:42.114 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:39:42.123 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.3
+17:39:42.194 > Gateway - Updating routing table...
+17:39:42.200 > Gateway - No route to node: 1
+17:39:42.200 > Gateway - No route to node: 2
+17:39:42.200 > Gateway - Found route to node 3 via next hop 3
+17:39:53.982 > Gateway - Updating routing table...
+17:39:53.984 > Gateway - No route to node: 1
+17:39:53.987 > Gateway - No route to node: 2
+17:39:53.987 > Gateway - Found route to node 3 via next hop 3
+17:39:59.183 > 
+17:39:59.183 > [RX] Raw message from Node 3: [{"3":[24.6,68.9],"route":1}][dest1,next1]
+17:39:59.183 > RX,1859335,3,42,-31,9,1
+17:39:59.183 > Node ID in message: 3
+17:39:59.429 > 1
+17:39:59.655 > MQTT,1859802,publish_temp,1
+17:39:59.657 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:39:59.662 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:40:04.448 > Gateway - Updating routing table...
+17:40:04.448 > Gateway - No route to node: 1
+17:40:04.454 > Gateway - No route to node: 2
+17:40:04.454 > Gateway - Found route to node 3 via next hop 3
+17:40:15.045 > Gateway - Updating routing table...
+17:40:15.045 > Gateway - No route to node: 1
+17:40:15.061 > Gateway - No route to node: 2
+17:40:15.061 > Gateway - Found route to node 3 via next hop 3
+17:40:19.232 > 
+17:40:19.233 > [RX] Raw message from Node 3: [{"3":[24.6,69.3],"route":1}][dest1,next1]
+17:40:19.239 > RX,1879379,3,42,-31,9,1
+17:40:19.239 > Node ID in message: 3
+17:40:19.474 > 1
+17:40:19.698 > MQTT,1879846,publish_temp,1
+17:40:19.698 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:40:19.706 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.3
+17:40:28.025 > Gateway - Updating routing table...
+17:40:28.027 > Gateway - No route to node: 1
+17:40:28.029 > Gateway - No route to node: 2
+17:40:28.029 > Gateway - Found route to node 3 via next hop 3
+17:40:38.633 > Gateway - Updating routing table...
+17:40:38.633 > Gateway - No route to node: 1
+17:40:38.633 > Gateway - No route to node: 2
+17:40:38.633 > Gateway - Found route to node 3 via next hop 3
+17:40:40.005 > 
+17:40:40.006 > [RX] Raw message from Node 3: [{"3":[24.5,68.1],"route":1}][dest1,next1]
+17:40:40.010 > RX,1900151,3,42,-31,9,1
+17:40:40.010 > Node ID in message: 3
+17:40:40.245 > 1
+17:40:40.472 > MQTT,1900618,publish_temp,1
+17:40:40.476 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:40:40.480 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.1
+17:40:49.969 > Gateway - Updating routing table...
+17:40:49.970 > Gateway - No route to node: 1
+17:40:49.975 > Gateway - No route to node: 2
+17:40:49.975 > Gateway - Found route to node 3 via next hop 3
+17:41:00.579 > Gateway - Updating routing table...
+17:41:00.581 > Gateway - No route to node: 1
+17:41:00.584 > Gateway - No route to node: 2
+17:41:00.584 > Gateway - Found route to node 3 via next hop 3
+17:41:01.745 > 
+17:41:01.747 > [RX] Raw message from Node 3: [{"3":[24.6,68.5],"route":1}][dest1,next1]
+17:41:01.751 > RX,1921892,3,42,-31,8,1
+17:41:01.751 > Node ID in message: 3
+17:41:01.986 > 1
+17:41:02.215 > MQTT,1922359,publish_temp,1
+17:41:02.216 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:41:02.222 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.5
+17:41:12.883 > Gateway - Updating routing table...
+17:41:12.883 > Gateway - No route to node: 1
+17:41:12.898 > Gateway - No route to node: 2
+17:41:12.898 > Gateway - Found route to node 3 via next hop 3
+17:41:21.035 > 
+17:41:21.035 > [RX] Raw message from Node 3: [{"3":[24.5,67.9],"route":1}][dest1,next1]
+17:41:21.051 > RX,1941191,3,42,-31,9,1
+17:41:21.051 > Node ID in message: 3
+17:41:21.285 > 1
+17:41:21.515 > MQTT,1941659,publish_temp,1
+17:41:21.517 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:41:21.523 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.9
+17:41:23.947 > Gateway - Updating routing table...
+17:41:23.952 > Gateway - No route to node: 1
+17:41:23.955 > Gateway - No route to node: 2
+17:41:23.955 > Gateway - Found route to node 3 via next hop 3
+17:41:34.561 > Gateway - Updating routing table...
+17:41:34.563 > Gateway - No route to node: 1
+17:41:34.566 > Gateway - No route to node: 2
+17:41:34.566 > Gateway - Found route to node 3 via next hop 3
+17:41:43.086 > 
+17:41:43.086 > [RX] Raw message from Node 3: [{"3":[24.5,68.1],"route":1}][dest1,next1]
+17:41:43.099 > RX,1963240,3,42,-31,9,1
+17:41:43.099 > Node ID in message: 3
+17:41:43.333 > 1
+17:41:43.563 > MQTT,1963707,publish_temp,1
+17:41:43.565 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:41:43.571 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.1
+17:41:48.356 > Gateway - Updating routing table...
+17:41:48.357 > Gateway - No route to node: 1
+17:41:48.364 > Gateway - No route to node: 2
+17:41:48.364 > Gateway - Found route to node 3 via next hop 3
+17:42:00.134 > Gateway - Updating routing table...
+17:42:00.134 > Gateway - No route to node: 1
+17:42:00.147 > Gateway - No route to node: 2
+17:42:00.147 > Gateway - Found route to node 3 via next hop 3
+17:42:03.296 > 
+17:42:03.308 > [RX] Raw message from Node 3: [{"3":[24.6,69.0],"route":1}][dest1,next1]
+17:42:03.308 > RX,1983440,3,42,-31,9,1
+17:42:03.308 > Node ID in message: 3
+17:42:03.538 > 1
+17:42:03.766 > MQTT,1983908,publish_temp,1
+17:42:03.767 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:42:03.773 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.0
+17:42:12.083 > Gateway - Updating routing table...
+17:42:12.083 > Gateway - No route to node: 1
+17:42:12.083 > Gateway - No route to node: 2
+17:42:12.083 > Gateway - Found route to node 3 via next hop 3
+17:42:24.015 > 
+17:42:24.018 > [RX] Raw message from Node 3: [{"3":[24.5,69.2],"route":1}][dest1,next1]
+17:42:24.024 > RX,2004158,3,42,-31,8,1
+17:42:24.024 > Node ID in message: 3
+17:42:24.258 > 1
+17:42:24.483 > MQTT,2004625,publish_temp,1
+17:42:24.484 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:42:24.488 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:42:25.740 > Gateway - Updating routing table...
+17:42:25.740 > Gateway - No route to node: 1
+17:42:25.740 > Gateway - No route to node: 2
+17:42:25.740 > Gateway - Found route to node 3 via next hop 3
+17:42:35.171 > Gateway - Updating routing table...
+17:42:35.174 > Gateway - No route to node: 1
+17:42:35.178 > Gateway - No route to node: 2
+17:42:35.178 > Gateway - Found route to node 3 via next hop 3
+17:42:44.652 > 
+17:42:44.653 > [RX] Raw message from Node 3: [{"3":[24.6,69.6],"route":1}][dest1,next1]
+17:42:44.658 > RX,2024795,3,42,-29,9,1
+17:42:44.658 > Node ID in message: 3
+17:42:44.895 > 1
+17:42:45.121 > MQTT,2025262,publish_temp,1
+17:42:45.122 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:42:45.127 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.6
+17:42:46.378 > Gateway - Updating routing table...
+17:42:46.380 > Gateway - No route to node: 1
+17:42:46.380 > Gateway - No route to node: 2
+17:42:46.380 > Gateway - Found route to node 3 via next hop 3
+17:42:56.985 > Gateway - Updating routing table...
+17:42:56.985 > Gateway - No route to node: 1
+17:42:56.985 > Gateway - No route to node: 2
+17:42:56.985 > Gateway - Found route to node 3 via next hop 3
+17:43:05.843 > 
+17:43:05.845 > [RX] Raw message from Node 3: [{"3":[24.6,69.2],"route":1}][dest1,next1]
+17:43:05.846 > RX,2045984,3,42,-31,9,1
+17:43:05.846 > Node ID in message: 3
+17:43:06.083 > 1
+17:43:06.310 > MQTT,2046451,publish_temp,1
+17:43:06.310 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:43:06.311 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:43:07.567 > Gateway - Updating routing table...
+17:43:07.569 > Gateway - No route to node: 1
+17:43:07.574 > Gateway - No route to node: 2
+17:43:07.574 > Gateway - Found route to node 3 via next hop 3
+17:43:20.532 > Gateway - Updating routing table...
+17:43:20.532 > Gateway - No route to node: 1
+17:43:20.532 > Gateway - No route to node: 2
+17:43:20.532 > Gateway - Found route to node 3 via next hop 3
+17:43:26.373 > 
+17:43:26.374 > [RX] Raw message from Node 3: [{"3":[24.6,68.7],"route":1}][dest1,next1]
+17:43:26.379 > RX,2066514,3,42,-32,9,1
+17:43:26.379 > Node ID in message: 3
+17:43:26.616 > 1
+17:43:26.841 > MQTT,2066981,publish_temp,1
+17:43:26.841 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:43:26.854 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.7
+17:43:30.457 > Gateway - Updating routing table...
+17:43:30.458 > Gateway - No route to node: 1
+17:43:30.463 > Gateway - No route to node: 2
+17:43:30.463 > Gateway - Found route to node 3 via next hop 3
+17:43:41.062 > Gateway - Updating routing table...
+17:43:41.062 > Gateway - No route to node: 1
+17:43:41.071 > Gateway - No route to node: 2
+17:43:41.071 > Gateway - Found route to node 3 via next hop 3
+17:43:48.777 > 
+17:43:48.777 > [RX] Raw message from Node 3: [{"3":[24.5,68.4],"route":1}][dest1,next1]
+17:43:48.781 > RX,2088917,3,42,-31,9,1
+17:43:48.781 > Node ID in message: 3
+17:43:49.020 > 1
+17:43:49.233 > MQTT,2089383,publish_temp,1
+17:43:49.249 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:43:49.249 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.4
+17:43:51.678 > Gateway - Updating routing table...
+17:43:51.678 > Gateway - No route to node: 1
+17:43:51.684 > Gateway - No route to node: 2
+17:43:51.684 > Gateway - Found route to node 3 via next hop 3
+17:44:04.645 > Gateway - Updating routing table...
+17:44:04.645 > Gateway - No route to node: 1
+17:44:04.649 > Gateway - No route to node: 2
+17:44:04.649 > Gateway - Found route to node 3 via next hop 3
+17:44:10.358 > 
+17:44:10.359 > [RX] Raw message from Node 3: [{"3":[24.5,68.9],"route":1}][dest1,next1]
+17:44:10.365 > RX,2110497,3,42,-31,9,1
+17:44:10.365 > Node ID in message: 3
+17:44:10.600 > 1
+17:44:10.826 > MQTT,2110964,publish_temp,1
+17:44:10.827 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:44:10.830 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:44:17.972 > Gateway - Updating routing table...
+17:44:17.975 > Gateway - No route to node: 1
+17:44:17.978 > Gateway - No route to node: 2
+17:44:17.978 > Gateway - Found route to node 3 via next hop 3
+17:44:27.401 > Gateway - Updating routing table...
+17:44:27.407 > Gateway - No route to node: 1
+17:44:27.407 > Gateway - No route to node: 2
+17:44:27.407 > Gateway - Found route to node 3 via next hop 3
+17:44:28.482 > 
+17:44:28.498 > [RX] Raw message from Node 3: [{"3":[24.5,69.2],"route":1}][dest1,next1]
+17:44:28.498 > RX,2128635,3,42,-31,9,1
+17:44:28.498 > Node ID in message: 3
+17:44:28.732 > 1
+17:44:28.971 > MQTT,2129110,publish_temp,1
+17:44:28.973 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:44:28.979 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:44:39.650 > Gateway - Updating routing table...
+17:44:39.652 > Gateway - No route to node: 1
+17:44:39.660 > Gateway - No route to node: 2
+17:44:39.660 > Gateway - Found route to node 3 via next hop 3
+17:44:46.540 > 
+17:44:46.542 > [RX] Raw message from Node 3: [{"3":[24.5,69.6],"route":1}][dest1,next1]
+17:44:46.545 > RX,2146678,3,42,-31,9,1
+17:44:46.545 > Node ID in message: 3
+17:44:46.781 > 1
+17:44:47.019 > MQTT,2147154,publish_temp,1
+17:44:47.022 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:44:47.024 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.6
+17:44:52.997 > Gateway - Updating routing table...
+17:44:53.003 > Gateway - No route to node: 1
+17:44:53.003 > Gateway - No route to node: 2
+17:44:53.003 > Gateway - Found route to node 3 via next hop 3
+17:45:04.780 > Gateway - Updating routing table...
+17:45:04.780 > Gateway - No route to node: 1
+17:45:04.780 > Gateway - No route to node: 2
+17:45:04.780 > Gateway - Found route to node 3 via next hop 3
+17:45:08.565 > 
+17:45:08.566 > [RX] Raw message from Node 3: [{"3":[24.6,69.7],"route":1}][dest1,next1]
+17:45:08.573 > RX,2168702,3,42,-31,9,1
+17:45:08.573 > Node ID in message: 3
+17:45:08.814 > 1
+17:45:09.030 > MQTT,2169177,publish_temp,1
+17:45:09.030 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:45:09.046 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.7
+17:45:16.183 > Gateway - Updating routing table...
+17:45:16.183 > Gateway - No route to node: 1
+17:45:16.183 > Gateway - No route to node: 2
+17:45:16.183 > Gateway - Found route to node 3 via next hop 3
+17:45:27.780 > 
+17:45:27.780 > [RX] Raw message from Node 3: [{"3":[24.5,69.3],"route":1}][dest1,next1]
+17:45:27.780 > RX,2187925,3,42,-31,8,1
+17:45:27.780 > Node ID in message: 3
+17:45:28.030 > 1
+17:45:28.262 > MQTT,2188399,publish_temp,1
+17:45:28.268 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:45:28.270 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.3
+17:45:28.338 > Gateway - Updating routing table...
+17:45:28.338 > Gateway - No route to node: 1
+17:45:28.350 > Gateway - No route to node: 2
+17:45:28.350 > Gateway - Found route to node 3 via next hop 3
+17:45:40.127 > Gateway - Updating routing table...
+17:45:40.128 > Gateway - No route to node: 1
+17:45:40.133 > Gateway - No route to node: 2
+17:45:40.133 > Gateway - Found route to node 3 via next hop 3
+17:45:47.022 > 
+17:45:47.023 > [RX] Raw message from Node 3: [{"3":[24.5,69.2],"route":1}][dest1,next1]
+17:45:47.028 > RX,2207157,3,42,-31,9,1
+17:45:47.028 > Node ID in message: 3
+17:45:47.272 > 1
+17:45:47.497 > MQTT,2207632,publish_temp,1
+17:45:47.499 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:45:47.503 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:45:51.108 > Gateway - Updating routing table...
+17:45:51.110 > Gateway - No route to node: 1
+17:45:51.115 > Gateway - No route to node: 2
+17:45:51.115 > Gateway - Found route to node 3 via next hop 3
+17:46:02.883 > Gateway - Updating routing table...
+17:46:02.899 > Gateway - No route to node: 1
+17:46:02.905 > Gateway - No route to node: 2
+17:46:02.905 > Gateway - Found route to node 3 via next hop 3
+17:46:07.432 > 
+17:46:07.432 > [RX] Raw message from Node 3: [{"3":[24.6,70.2],"route":1}][dest1,next1]
+17:46:07.432 > RX,2227569,3,42,-31,9,1
+17:46:07.432 > Node ID in message: 3
+17:46:07.682 > 1
+17:46:07.909 > MQTT,2228043,publish_temp,1
+17:46:07.911 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:46:07.916 > MQTT published: unirc/iot/loramesh/node3/humidity = 70.2
+17:46:15.060 > Gateway - Updating routing table...
+17:46:15.064 > Gateway - No route to node: 1
+17:46:15.066 > Gateway - No route to node: 2
+17:46:15.066 > Gateway - Found route to node 3 via next hop 3
+17:46:25.278 > 
+17:46:25.281 > [RX] Raw message from Node 3: [{"3":[24.6,70.2],"route":1}][dest1,next1]
+17:46:25.284 > RX,2245412,3,42,-32,9,1
+17:46:25.284 > Node ID in message: 3
+17:46:25.527 > 1
+17:46:25.749 > MQTT,2245883,publish_temp,1
+17:46:25.749 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:46:25.755 > MQTT published: unirc/iot/loramesh/node3/humidity = 70.2
+17:46:25.833 > Gateway - Updating routing table...
+17:46:25.833 > Gateway - No route to node: 1
+17:46:25.845 > Gateway - No route to node: 2
+17:46:25.845 > Gateway - Found route to node 3 via next hop 3
+17:46:32.914 > MQTT,2253049,reconnect_start,wifi=3
+17:46:32.920 > Connecting to MQTT broker...connected
+17:46:36.393 > MQTT,2256526,reconnect_end,3477,1
+17:46:36.394 > Gateway - Updating routing table...
+17:46:36.399 > Gateway - No route to node: 1
+17:46:36.399 > Gateway - No route to node: 2
+17:46:36.405 > Gateway - Found route to node 3 via next hop 3
+17:46:44.976 > 
+17:46:44.979 > [RX] Raw message from Node 3: [{"3":[24.6,70.2],"route":1}][dest1,next1]
+17:46:44.979 > RX,2265109,3,42,-31,10,1
+17:46:44.979 > Node ID in message: 3
+17:46:45.226 > 1
+17:46:45.450 > MQTT,2265583,publish_temp,1
+17:46:45.452 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:46:45.457 > MQTT published: unirc/iot/loramesh/node3/humidity = 70.2
+17:46:49.061 > Gateway - Updating routing table...
+17:46:49.132 > Gateway - No route to node: 1
+17:46:49.132 > Gateway - No route to node: 2
+17:46:49.132 > Gateway - Found route to node 3 via next hop 3
+17:47:02.027 > Gateway - Updating routing table...
+17:47:02.029 > Gateway - No route to node: 1
+17:47:02.034 > Gateway - No route to node: 2
+17:47:02.034 > Gateway - Found route to node 3 via next hop 3
+17:47:03.633 > 
+17:47:03.633 > [RX] Raw message from Node 3: [{"3":[24.6,70.4],"route":1}][dest1,next1]
+17:47:03.638 > RX,2283766,3,42,-32,10,1
+17:47:03.638 > Node ID in message: 3
+17:47:03.884 > 1
+17:47:04.108 > MQTT,2284241,publish_temp,1
+17:47:04.111 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:47:04.111 > MQTT published: unirc/iot/loramesh/node3/humidity = 70.4
+17:47:12.431 > Gateway - Updating routing table...
+17:47:12.432 > Gateway - No route to node: 1
+17:47:12.437 > Gateway - No route to node: 2
+17:47:12.437 > Gateway - Found route to node 3 via next hop 3
+17:47:21.438 > 
+17:47:21.443 > [RX] Raw message from Node 3: [{"3":[24.6,70.4],"route":1}][dest1,next1]
+17:47:21.449 > RX,2301575,3,42,-32,9,1
+17:47:21.449 > Node ID in message: 3
+17:47:21.692 > 1
+17:47:21.918 > MQTT,2302050,publish_temp,1
+17:47:21.920 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:47:21.925 > MQTT published: unirc/iot/loramesh/node3/humidity = 70.4
+17:47:24.362 > Gateway - Updating routing table...
+17:47:24.364 > Gateway - No route to node: 1
+17:47:24.370 > Gateway - No route to node: 2
+17:47:24.370 > Gateway - Found route to node 3 via next hop 3
+17:47:36.152 > Gateway - Updating routing table...
+17:47:36.157 > Gateway - No route to node: 1
+17:47:36.157 > Gateway - No route to node: 2
+17:47:36.157 > Gateway - Found route to node 3 via next hop 3
+17:47:42.661 > 
+17:47:42.667 > [RX] Raw message from Node 3: [{"3":[24.5,69.6],"route":1}][dest1,next1]
+17:47:42.667 > RX,2322791,3,42,-34,11,1
+17:47:42.667 > Node ID in message: 3
+17:47:42.909 > 1
+17:47:43.135 > MQTT,2323266,publish_temp,1
+17:47:43.135 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:47:43.147 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.6
+17:47:45.570 > Gateway - Updating routing table...
+17:47:45.572 > Gateway - No route to node: 1
+17:47:45.577 > Gateway - No route to node: 2
+17:47:45.577 > Gateway - Found route to node 3 via next hop 3
+17:47:56.179 > Gateway - Updating routing table...
+17:47:56.179 > Gateway - No route to node: 1
+17:47:56.179 > Gateway - No route to node: 2
+17:47:56.179 > Gateway - Found route to node 3 via next hop 3
+17:48:03.179 > 
+17:48:03.179 > [RX] Raw message from Node 3: [{"3":[24.5,69.6],"route":1}][dest1,next1]
+17:48:03.195 > RX,2343320,3,42,-33,9,1
+17:48:03.195 > Node ID in message: 3
+17:48:03.430 > 1
+17:48:03.665 > MQTT,2343795,publish_temp,1
+17:48:03.668 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:48:03.671 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.6
+17:48:08.445 > Gateway - Updating routing table...
+17:48:08.445 > Gateway - No route to node: 1
+17:48:08.458 > Gateway - No route to node: 2
+17:48:08.458 > Gateway - Found route to node 3 via next hop 3
+17:48:20.235 > Gateway - Updating routing table...
+17:48:20.235 > Gateway - No route to node: 1
+17:48:20.235 > Gateway - No route to node: 2
+17:48:20.235 > Gateway - Found route to node 3 via next hop 3
+17:48:22.500 > 
+17:48:22.506 > [RX] Raw message from Node 3: [{"3":[24.5,69.4],"route":1}][dest1,next1]
+17:48:22.510 > RX,2362633,3,42,-32,9,1
+17:48:22.510 > Node ID in message: 3
+17:48:22.749 > 1
+17:48:22.979 > MQTT,2363108,publish_temp,1
+17:48:22.980 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:48:22.985 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.4
+17:48:30.121 > Gateway - Updating routing table...
+17:48:30.122 > Gateway - No route to node: 1
+17:48:30.127 > Gateway - No route to node: 2
+17:48:30.127 > Gateway - Found route to node 3 via next hop 3
+17:48:41.880 > 
+17:48:41.882 > [RX] Raw message from Node 3: [{"3":[24.6,69.8],"route":1}][dest1,next1]
+17:48:41.882 > RX,2382009,3,42,-32,9,1
+17:48:41.882 > Node ID in message: 3
+17:48:42.129 > 1
+17:48:42.356 > MQTT,2382484,publish_temp,1
+17:48:42.357 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+17:48:42.362 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.8
+17:48:42.445 > Gateway - Updating routing table...
+17:48:42.446 > Gateway - No route to node: 1
+17:48:42.449 > Gateway - No route to node: 2
+17:48:42.449 > Gateway - Found route to node 3 via next hop 3
+17:48:54.231 > Gateway - Updating routing table...
+17:48:54.233 > Gateway - No route to node: 1
+17:48:54.233 > Gateway - No route to node: 2
+17:48:54.233 > Gateway - Found route to node 3 via next hop 3
+17:49:00.032 > 
+17:49:00.035 > [RX] Raw message from Node 3: [{"3":[24.5,68.9],"route":1}][dest1,next1]
+17:49:00.035 > RX,2400163,3,42,-32,9,1
+17:49:00.035 > Node ID in message: 3
+17:49:00.283 > 1
+17:49:00.509 > MQTT,2400637,publish_temp,1
+17:49:00.509 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:49:00.514 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:49:06.483 > Gateway - Updating routing table...
+17:49:06.483 > Gateway - No route to node: 1
+17:49:06.483 > Gateway - No route to node: 2
+17:49:06.483 > Gateway - Found route to node 3 via next hop 3
+17:49:18.080 > 
+17:49:18.080 > [RX] Raw message from Node 3: [{"3":[24.5,69.4],"route":1}][dest1,next1]
+17:49:18.080 > RX,2418216,3,42,-31,9,1
+17:49:18.080 > Node ID in message: 3
+17:49:18.330 > 1
+17:49:18.562 > MQTT,2418693,publish_temp,1
+17:49:18.568 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:49:18.572 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.4
+17:49:18.644 > Gateway - Updating routing table...
+17:49:18.648 > Gateway - No route to node: 1
+17:49:18.648 > Gateway - No route to node: 2
+17:49:18.648 > Gateway - Found route to node 3 via next hop 3
+17:49:30.430 > Gateway - Updating routing table...
+17:49:30.434 > Gateway - No route to node: 1
+17:49:30.434 > Gateway - No route to node: 2
+17:49:30.434 > Gateway - Found route to node 3 via next hop 3
+17:49:38.058 > 
+17:49:38.061 > [RX] Raw message from Node 3: [{"3":[24.5,69.4],"route":1}][dest1,next1]
+17:49:38.067 > RX,2438185,3,42,-32,9,1
+17:49:38.067 > Node ID in message: 3
+17:49:38.308 > 1
+17:49:38.531 > MQTT,2438662,publish_temp,1
+17:49:38.531 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:49:38.531 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.4
+17:49:42.135 > Gateway - Updating routing table...
+17:49:42.150 > Gateway - No route to node: 1
+17:49:42.163 > Gateway - No route to node: 2
+17:49:42.163 > Gateway - Found route to node 3 via next hop 3
+17:49:55.656 > 
+17:49:55.660 > [RX] Raw message from Node 3: [{"3":[24.5,69.3],"route":1}][dest1,next1]
+17:49:55.663 > RX,2455783,3,42,-28,10,1
+17:49:55.663 > Node ID in message: 3
+17:49:55.906 > 1
+17:49:56.131 > MQTT,2456258,publish_temp,1
+17:49:56.133 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:49:56.135 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.3
+17:49:56.212 > Gateway - Updating routing table...
+17:49:56.214 > Gateway - No route to node: 1
+17:49:56.218 > Gateway - No route to node: 2
+17:49:56.218 > Gateway - Found route to node 3 via next hop 3
+17:50:05.634 > Gateway - Updating routing table...
+17:50:05.634 > Gateway - No route to node: 1
+17:50:05.651 > Gateway - No route to node: 2
+17:50:05.651 > Gateway - Found route to node 3 via next hop 3
+17:50:15.135 > 
+17:50:15.135 > [RX] Raw message from Node 3: [{"3":[24.5,69.3],"route":1}][dest1,next1]
+17:50:15.150 > RX,2475272,3,42,-27,11,1
+17:50:15.150 > Node ID in message: 3
+17:50:15.393 > 1
+17:50:15.622 > MQTT,2475747,publish_temp,1
+17:50:15.623 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:50:15.629 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.3
+17:50:19.233 > Gateway - Updating routing table...
+17:50:19.235 > Gateway - No route to node: 1
+17:50:19.241 > Gateway - No route to node: 2
+17:50:19.241 > Gateway - Found route to node 3 via next hop 3
+17:50:31.023 > Gateway - Updating routing table...
+17:50:31.026 > Gateway - No route to node: 1
+17:50:31.030 > Gateway - No route to node: 2
+17:50:31.030 > Gateway - Found route to node 3 via next hop 3
+17:50:36.481 > 
+17:50:36.497 > [RX] Raw message from Node 3: [{"3":[24.5,69.2],"route":1}][dest1,next1]
+17:50:36.503 > RX,2496621,3,42,-28,10,1
+17:50:36.503 > Node ID in message: 3
+17:50:36.746 > 1
+17:50:36.971 > MQTT,2497096,publish_temp,1
+17:50:36.974 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:50:36.974 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:50:41.759 > Gateway - Updating routing table...
+17:50:41.762 > Gateway - No route to node: 1
+17:50:41.765 > Gateway - No route to node: 2
+17:50:41.765 > Gateway - Found route to node 3 via next hop 3
+17:50:53.545 > Gateway - Updating routing table...
+17:50:53.545 > Gateway - No route to node: 1
+17:50:53.545 > Gateway - No route to node: 2
+17:50:53.545 > Gateway - Found route to node 3 via next hop 3
+17:50:58.476 > 
+17:50:58.478 > [RX] Raw message from Node 3: [{"3":[24.5,69.2],"route":1}][dest1,next1]
+17:50:58.484 > RX,2518600,3,42,-28,11,1
+17:50:58.484 > Node ID in message: 3
+17:50:58.725 > 1
+17:50:58.947 > MQTT,2519075,publish_temp,1
+17:50:58.955 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:50:58.957 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+17:51:04.929 > Gateway - Updating routing table...
+17:51:04.931 > Gateway - No route to node: 1
+17:51:04.932 > Gateway - No route to node: 2
+17:51:04.932 > Gateway - Found route to node 3 via next hop 3
+17:51:15.529 > Gateway - Updating routing table...
+17:51:15.529 > Gateway - No route to node: 1
+17:51:15.529 > Gateway - No route to node: 2
+17:51:15.529 > Gateway - Found route to node 3 via next hop 3
+17:51:20.883 > 
+17:51:20.883 > [RX] Raw message from Node 3: [{"3":[24.5,68.9],"route":1}][dest1,next1]
+17:51:20.883 > RX,2541012,3,42,-27,10,1
+17:51:20.883 > Node ID in message: 3
+17:51:21.133 > 1
+17:51:21.364 > MQTT,2541487,publish_temp,1
+17:51:21.365 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:51:21.371 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:51:27.327 > Gateway - Updating routing table...
+17:51:27.327 > Gateway - No route to node: 1
+17:51:27.327 > Gateway - No route to node: 2
+17:51:27.327 > Gateway - Found route to node 3 via next hop 3
+17:51:39.120 > Gateway - Updating routing table...
+17:51:39.121 > Gateway - No route to node: 1
+17:51:39.127 > Gateway - No route to node: 2
+17:51:39.127 > Gateway - Found route to node 3 via next hop 3
+17:51:41.578 > 
+17:51:41.578 > [RX] Raw message from Node 3: [{"3":[24.5,68.7],"route":1}][dest1,next1]
+17:51:41.584 > RX,2561701,3,42,-28,11,1
+17:51:41.584 > Node ID in message: 3
+17:51:41.828 > 1
+17:51:42.051 > MQTT,2562178,publish_temp,1
+17:51:42.057 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:51:42.061 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.7
+17:51:51.550 > Gateway - Updating routing table...
+17:51:51.550 > Gateway - No route to node: 1
+17:51:51.558 > Gateway - No route to node: 2
+17:51:51.558 > Gateway - Found route to node 3 via next hop 3
+17:52:02.729 > 
+17:52:02.744 > [RX] Raw message from Node 3: [{"3":[24.5,68.7],"route":1}][dest1,next1]
+17:52:02.744 > RX,2582862,3,42,-27,10,1
+17:52:02.744 > Node ID in message: 3
+17:52:02.989 > 1
+17:52:03.212 > MQTT,2583337,publish_temp,1
+17:52:03.217 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:52:03.222 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.7
+17:52:03.294 > Gateway - Updating routing table...
+17:52:03.301 > Gateway - No route to node: 1
+17:52:03.302 > Gateway - No route to node: 2
+17:52:03.302 > Gateway - Found route to node 3 via next hop 3
+17:52:15.083 > Gateway - Updating routing table...
+17:52:15.084 > Gateway - No route to node: 1
+17:52:15.084 > Gateway - No route to node: 2
+17:52:15.084 > Gateway - Found route to node 3 via next hop 3
+17:52:20.795 > 
+17:52:20.796 > [RX] Raw message from Node 3: [{"3":[24.5,68.8],"route":1}][dest1,next1]
+17:52:20.801 > RX,2600917,3,42,-26,10,1
+17:52:20.801 > Node ID in message: 3
+17:52:21.045 > 1
+17:52:21.272 > MQTT,2601394,publish_temp,1
+17:52:21.273 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:52:21.278 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.8
+17:52:27.238 > Gateway - Updating routing table...
+17:52:27.238 > Gateway - No route to node: 1
+17:52:27.245 > Gateway - No route to node: 2
+17:52:27.245 > Gateway - Found route to node 3 via next hop 3
+17:52:36.673 > Gateway - Updating routing table...
+17:52:36.673 > Gateway - No route to node: 1
+17:52:36.678 > Gateway - No route to node: 2
+17:52:36.678 > Gateway - Found route to node 3 via next hop 3
+17:52:40.180 > 
+17:52:40.180 > [RX] Raw message from Node 3: [{"3":[24.4,69.0],"route":1}][dest1,next1]
+17:52:40.180 > RX,2620302,3,42,-26,9,1
+17:52:40.180 > Node ID in message: 3
+17:52:40.430 > 1
+17:52:40.656 > MQTT,2620777,publish_temp,1
+17:52:40.657 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:52:40.663 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.0
+17:52:47.806 > Gateway - Updating routing table...
+17:52:47.808 > Gateway - No route to node: 1
+17:52:47.815 > Gateway - No route to node: 2
+17:52:47.815 > Gateway - Found route to node 3 via next hop 3
+17:52:57.975 > 
+17:52:57.976 > [RX] Raw message from Node 3: [{"3":[24.4,69.1],"route":1}][dest1,next1]
+17:52:57.981 > RX,2638095,3,42,-27,9,1
+17:52:57.981 > Node ID in message: 3
+17:52:58.224 > 1
+17:52:58.449 > MQTT,2638569,publish_temp,1
+17:52:58.450 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:52:58.455 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.1
+17:52:58.539 > Gateway - Updating routing table...
+17:52:58.541 > Gateway - No route to node: 1
+17:52:58.546 > Gateway - No route to node: 2
+17:52:58.546 > Gateway - Found route to node 3 via next hop 3
+17:53:07.971 > Gateway - Updating routing table...
+17:53:07.972 > Gateway - No route to node: 1
+17:53:07.976 > Gateway - No route to node: 2
+17:53:07.976 > Gateway - Found route to node 3 via next hop 3
+17:53:19.732 > 
+17:53:19.734 > [RX] Raw message from Node 3: [{"3":[24.5,68.9],"route":1}][dest1,next1]
+17:53:19.735 > RX,2659851,3,42,-29,10,1
+17:53:19.735 > Node ID in message: 3
+17:53:19.981 > 1
+17:53:20.207 > MQTT,2660326,publish_temp,1
+17:53:20.208 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:53:20.214 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.9
+17:53:21.474 > Gateway - Updating routing table...
+17:53:21.475 > Gateway - No route to node: 1
+17:53:21.480 > Gateway - No route to node: 2
+17:53:21.480 > Gateway - Found route to node 3 via next hop 3
+17:53:34.436 > Gateway - Updating routing table...
+17:53:34.436 > Gateway - No route to node: 1
+17:53:34.438 > Gateway - No route to node: 2
+17:53:34.438 > Gateway - Found route to node 3 via next hop 3
+17:53:38.463 > 
+17:53:38.465 > [RX] Raw message from Node 3: [{"3":[24.5,68.6],"route":1}][dest1,next1]
+17:53:38.469 > RX,2678582,3,42,-27,10,1
+17:53:38.469 > Node ID in message: 3
+17:53:38.713 > 1
+17:53:38.938 > MQTT,2679057,publish_temp,1
+17:53:38.938 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+17:53:38.947 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.6
+17:53:44.904 > Gateway - Updating routing table...
+17:53:44.904 > Gateway - No route to node: 1
+17:53:44.911 > Gateway - No route to node: 2
+17:53:44.911 > Gateway - Found route to node 3 via next hop 3
+17:53:55.515 > Gateway - Updating routing table...
+17:53:55.516 > Gateway - No route to node: 1
+17:53:55.520 > Gateway - No route to node: 2
+17:53:55.520 > Gateway - Found route to node 3 via next hop 3
+17:53:59.058 > 
+17:53:59.059 > [RX] Raw message from Node 3: [{"3":[24.4,68.5],"route":1}][dest1,next1]
+17:53:59.065 > RX,2699176,3,42,-26,10,1
+17:53:59.065 > Node ID in message: 3
+17:53:59.307 > 1
+17:53:59.526 > MQTT,2699651,publish_temp,1
+17:53:59.526 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:53:59.541 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.5
+17:54:07.853 > Gateway - Updating routing table...
+17:54:07.854 > Gateway - No route to node: 1
+17:54:07.860 > Gateway - No route to node: 2
+17:54:07.860 > Gateway - Found route to node 3 via next hop 3
+17:54:19.161 > 
+17:54:19.163 > [RX] Raw message from Node 3: [{"3":[24.4,68.3],"route":1}][dest1,next1]
+17:54:19.166 > RX,2719277,3,42,-67,10,1
+17:54:19.166 > Node ID in message: 3
+17:54:19.410 > 1
+17:54:19.635 > MQTT,2719752,publish_temp,1
+17:54:19.638 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.4
+17:54:19.638 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.3
+17:54:20.881 > Gateway - Updating routing table...
+17:54:20.881 > Gateway - No route to node: 1
+17:54:20.901 > Gateway - No route to node: 2
+17:54:20.901 > Gateway - Found route to node 3 via next hop 3
+17:54:31.505 > Gateway - Updating routing table...
+17:54:31.509 > Gateway - No route to node: 1
+17:54:31.513 > Gateway - No route to node: 2
+17:54:31.513 > Gateway - Found route to node 3 via next hop 3
+17:54:38.688 > 
+17:54:38.699 > [RX] Raw message from Node 3: [{"3":[24.2,67.4],"route":1}][dest1,next1]
+17:54:38.701 > RX,2738811,3,42,-77,9,1
+17:54:38.701 > Node ID in message: 3
+17:54:38.941 > 1
+17:54:39.170 > MQTT,2739286,publish_temp,1
+17:54:39.170 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.2
+17:54:39.170 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.4
+17:54:42.785 > Gateway - Updating routing table...
+17:54:42.785 > Gateway - No route to node: 1
+17:54:42.785 > Gateway - No route to node: 2
+17:54:42.785 > Gateway - Found route to node 3 via next hop 3
+17:54:53.386 > Gateway - Updating routing table...
+17:54:53.401 > Gateway - No route to node: 1
+17:54:53.401 > Gateway - No route to node: 2
+17:54:53.401 > Gateway - Found route to node 3 via next hop 3
+17:54:56.749 > 
+17:54:56.749 > [RX] Raw message from Node 3: [{"3":[24.1,67.9],"route":1}][dest1,next1]
+17:54:56.757 > RX,2756867,3,42,-70,9,1
+17:54:56.757 > Node ID in message: 3
+17:54:56.997 > 1
+17:54:57.220 > MQTT,2757342,publish_temp,1
+17:54:57.220 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:54:57.220 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.9
+17:55:03.194 > Gateway - Updating routing table...
+17:55:03.194 > Gateway - No route to node: 1
+17:55:03.198 > Gateway - No route to node: 2
+17:55:03.198 > Gateway - Found route to node 3 via next hop 3
+17:55:16.342 > 
+17:55:16.342 > [RX] Raw message from Node 3: [{"3":[24.1,68.1],"route":1}][dest1,next1]
+17:55:16.342 > RX,2776458,3,42,-60,9,1
+17:55:16.342 > Node ID in message: 3
+17:55:16.582 > 1
+17:55:16.819 > MQTT,2776934,publish_temp,1
+17:55:16.822 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.1
+17:55:16.822 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.1
+17:55:16.899 > Gateway - Updating routing table...
+17:55:16.907 > Gateway - No route to node: 1
+17:55:16.907 > Gateway - No route to node: 2
+17:55:16.907 > Gateway - Found route to node 3 via next hop 3
+17:55:27.504 > Gateway - Updating routing table...
+17:55:27.505 > Gateway - No route to node: 1
+17:55:27.510 > Gateway - No route to node: 2
+17:55:27.510 > Gateway - Found route to node 3 via next hop 3
+17:55:37.919 > 
+17:55:37.919 > [RX] Raw message from Node 3: [{"3":[24.0,68.5],"route":1}][dest1,next1]
+17:55:37.935 > RX,2798045,3,42,-72,11,1
+17:55:37.935 > Node ID in message: 3
+17:55:38.169 > 1
+17:55:38.405 > MQTT,2798519,publish_temp,1
+17:55:38.406 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.0
+17:55:38.412 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.5
+17:55:39.669 > Gateway - Updating routing table...
+17:55:39.669 > Gateway - No route to node: 1
+17:55:39.669 > Gateway - No route to node: 2
+17:55:39.669 > Gateway - Found route to node 3 via next hop 3
+17:55:51.461 > Gateway - Updating routing table...
+17:55:51.461 > Gateway - No route to node: 1
+17:55:51.467 > Gateway - No route to node: 2
+17:55:51.467 > Gateway - Found route to node 3 via next hop 3
+17:55:58.927 > 
+17:55:58.927 > [RX] Raw message from Node 3: [{"3":[24.0,67.3],"route":1}][dest1,next1]
+17:55:58.927 > RX,2819047,3,42,-74,9,1
+17:55:58.927 > Node ID in message: 3
+17:55:59.183 > 1
+17:55:59.408 > MQTT,2819522,publish_temp,1
+17:55:59.409 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.0
+17:55:59.417 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.3
+17:56:01.838 > Gateway - Updating routing table...
+17:56:01.838 > Gateway - No route to node: 1
+17:56:01.838 > Gateway - No route to node: 2
+17:56:01.838 > Gateway - Found route to node 3 via next hop 3
+17:56:14.809 > Gateway - Updating routing table...
+17:56:14.813 > Gateway - No route to node: 1
+17:56:14.815 > Gateway - No route to node: 2
+17:56:14.815 > Gateway - Found route to node 3 via next hop 3
+17:56:19.850 > 
+17:56:19.851 > [RX] Raw message from Node 3: [{"3":[23.9,65.9],"route":1}][dest1,next1]
+17:56:19.856 > RX,2839963,3,42,-101,8,1
+17:56:19.856 > Node ID in message: 3
+17:56:20.100 > 1
+17:56:20.325 > MQTT,2840438,publish_temp,1
+17:56:20.325 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.9
+17:56:20.325 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.9
+17:56:25.119 > Gateway - Updating routing table...
+17:56:25.119 > Gateway - No route to node: 1
+17:56:25.119 > Gateway - No route to node: 2
+17:56:25.119 > Gateway - Found route to node 3 via next hop 3
+17:56:36.913 > Gateway - Updating routing table...
+17:56:36.914 > Gateway - No route to node: 1
+17:56:36.918 > Gateway - No route to node: 2
+17:56:36.918 > Gateway - Found route to node 3 via next hop 3
+17:56:38.454 > 
+17:56:38.455 > [RX] Raw message from Node 3: [{"3":[23.9,66.2],"route":1}][dest1,next1]
+17:56:38.461 > RX,2858566,3,42,-104,8,1
+17:56:38.461 > Node ID in message: 3
+17:56:38.703 > 1
+17:56:38.918 > MQTT,2859043,publish_temp,1
+17:56:38.933 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.9
+17:56:38.933 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.2
+17:56:49.601 > Gateway - Updating routing table...
+17:56:49.607 > Gateway - No route to node: 1
+17:56:49.610 > Gateway - No route to node: 2
+17:56:49.610 > Gateway - Found route to node 3 via next hop 3
+17:56:59.683 > 
+17:56:59.683 > [RX] Raw message from Node 3: [{"3":[24.0,66.3],"route":1}][dest1,next1]
+17:56:59.683 > RX,2879798,3,42,-116,0,1
+17:56:59.683 > Node ID in message: 3
+17:56:59.924 > 1
+17:57:00.161 > MQTT,2880272,publish_temp,1
+17:57:00.162 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.0
+17:57:00.167 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.3
+17:57:01.417 > Gateway - Updating routing table...
+17:57:01.417 > Gateway - No route to node: 1
+17:57:01.421 > Gateway - No route to node: 2
+17:57:01.421 > Gateway - Found route to node 3 via next hop 3
+17:57:13.208 > Gateway - Updating routing table...
+17:57:13.210 > Gateway - No route to node: 1
+17:57:13.216 > Gateway - No route to node: 2
+17:57:13.216 > Gateway - Found route to node 3 via next hop 3
+17:57:18.335 > 
+17:57:18.350 > [RX] Raw message from Node 3: [{"3":[23.9,67.3],"route":1}][dest1,next1]
+17:57:18.350 > RX,2898455,3,42,-99,8,1
+17:57:18.350 > Node ID in message: 3
+17:57:18.585 > 1
+17:57:18.820 > MQTT,2898930,publish_temp,1
+17:57:18.823 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.9
+17:57:18.825 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.3
+17:57:23.608 > Gateway - Updating routing table...
+17:57:23.609 > Gateway - No route to node: 1
+17:57:23.614 > Gateway - No route to node: 2
+17:57:23.614 > Gateway - Found route to node 3 via next hop 3
+17:57:34.215 > Gateway - Updating routing table...
+17:57:34.215 > Gateway - No route to node: 1
+17:57:34.215 > Gateway - No route to node: 2
+17:57:34.215 > Gateway - Found route to node 3 via next hop 3
+17:57:36.980 > 
+17:57:36.980 > [RX] Raw message from Node 3: [{"3":[23.4,67.0],"route":1}][dest1,next1]
+17:57:36.980 > RX,2917096,3,42,-90,9,1
+17:57:36.980 > Node ID in message: 3
+17:57:37.222 > 1
+17:57:37.461 > MQTT,2917571,publish_temp,1
+17:57:37.463 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.4
+17:57:37.468 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.0
+17:57:46.963 > Gateway - Updating routing table...
+17:57:46.964 > Gateway - No route to node: 1
+17:57:46.967 > Gateway - No route to node: 2
+17:57:46.967 > Gateway - Found route to node 3 via next hop 3
+17:57:55.029 > 
+17:57:55.029 > [RX] Raw message from Node 3: [{"3":[23.1,65.6],"route":1}][dest1,next1]
+17:57:55.035 > RX,2935140,3,42,-93,9,1
+17:57:55.035 > Node ID in message: 3
+17:57:55.280 > 1
+17:57:55.502 > MQTT,2935614,publish_temp,1
+17:57:55.507 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.1
+17:57:55.511 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.6
+17:57:57.938 > Gateway - Updating routing table...
+17:57:57.938 > Gateway - No route to node: 1
+17:57:57.938 > Gateway - No route to node: 2
+17:57:57.938 > Gateway - Found route to node 3 via next hop 3
+17:58:08.550 > Gateway - Updating routing table...
+17:58:08.550 > Gateway - No route to node: 1
+17:58:08.556 > Gateway - No route to node: 2
+17:58:08.556 > Gateway - Found route to node 3 via next hop 3
+17:58:15.152 > 
+17:58:15.156 > [RX] Raw message from Node 3: [{"3":[23.0,65.4],"route":1}][dest1,next1]
+17:58:15.159 > RX,2955261,3,42,-88,11,1
+17:58:15.159 > Node ID in message: 3
+17:58:15.402 > 1
+17:58:15.623 > MQTT,2955737,publish_temp,1
+17:58:15.623 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.0
+17:58:15.623 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.4
+17:58:18.065 > Gateway - Updating routing table...
+17:58:18.067 > Gateway - No route to node: 1
+17:58:18.068 > Gateway - No route to node: 2
+17:58:18.068 > Gateway - Found route to node 3 via next hop 3
+17:58:29.846 > Gateway - Updating routing table...
+17:58:29.851 > Gateway - No route to node: 1
+17:58:29.855 > Gateway - No route to node: 2
+17:58:29.855 > Gateway - Found route to node 3 via next hop 3
+17:58:33.665 > 
+17:58:33.665 > [RX] Raw message from Node 3: [{"3":[23.0,65.4],"route":1}][dest1,next1]
+17:58:33.665 > RX,2973775,3,42,-69,9,1
+17:58:33.665 > Node ID in message: 3
+17:58:33.915 > 1
+17:58:34.144 > MQTT,2974252,publish_temp,1
+17:58:34.144 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.0
+17:58:34.150 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.4
+17:58:41.285 > Gateway - Updating routing table...
+17:58:41.294 > Gateway - No route to node: 1
+17:58:41.294 > Gateway - No route to node: 2
+17:58:41.294 > Gateway - Found route to node 3 via next hop 3
+17:58:51.338 > 
+17:58:51.341 > [RX] Raw message from Node 3: [{"3":[23.0,65.5],"route":1}][dest1,next1]
+17:58:51.341 > RX,2991446,3,42,-107,6,1
+17:58:51.341 > Node ID in message: 3
+17:58:51.583 > 1
+17:58:51.813 > MQTT,2991921,publish_temp,1
+17:58:51.815 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.0
+17:58:51.820 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.5
+17:58:51.887 > Gateway - Updating routing table...
+17:58:51.887 > Gateway - No route to node: 1
+17:58:51.887 > Gateway - No route to node: 2
+17:58:51.887 > Gateway - Found route to node 3 via next hop 3
+17:59:01.317 > Gateway - Updating routing table...
+17:59:01.317 > Gateway - No route to node: 1
+17:59:01.317 > Gateway - No route to node: 2
+17:59:01.317 > Gateway - Found route to node 3 via next hop 3
+17:59:09.382 > 
+17:59:09.382 > [RX] Raw message from Node 3: [{"3":[22.9,65.5],"route":1}][dest1,next1]
+17:59:09.404 > RX,3009502,3,42,-100,8,1
+17:59:09.404 > Node ID in message: 3
+17:59:09.637 > 1
+17:59:09.866 > MQTT,3009976,publish_temp,1
+17:59:09.866 > MQTT published: unirc/iot/loramesh/node3/temperature = 22.9
+17:59:09.866 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.5
+17:59:13.486 > Gateway - Updating routing table...
+17:59:13.492 > Gateway - No route to node: 1
+17:59:13.498 > Gateway - No route to node: 2
+17:59:13.498 > Gateway - Found route to node 3 via next hop 3
+17:59:25.270 > Gateway - Updating routing table...
+17:59:25.270 > Gateway - No route to node: 1
+17:59:25.284 > Gateway - No route to node: 2
+17:59:25.284 > Gateway - Found route to node 3 via next hop 3
+17:59:28.053 > 
+17:59:28.054 > [RX] Raw message from Node 3: [{"3":[22.9,65.6],"route":1}][dest1,next1]
+17:59:28.061 > RX,3028160,3,42,-84,10,1
+17:59:28.061 > Node ID in message: 3
+17:59:28.303 > 1
+17:59:28.518 > MQTT,3028636,publish_temp,1
+17:59:28.518 > MQTT published: unirc/iot/loramesh/node3/temperature = 22.9
+17:59:28.536 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.6
+17:59:35.671 > Gateway - Updating routing table...
+17:59:35.671 > Gateway - No route to node: 1
+17:59:35.671 > Gateway - No route to node: 2
+17:59:35.671 > Gateway - Found route to node 3 via next hop 3
+17:59:46.287 > 
+17:59:46.297 > [RX] Raw message from Node 3: [{"3":[22.9,66.2],"route":1}][dest1,next1]
+17:59:46.305 > RX,3046399,3,42,-88,10,1
+17:59:46.305 > Node ID in message: 3
+17:59:46.533 > 1
+17:59:46.768 > MQTT,3046875,publish_temp,1
+17:59:46.768 > MQTT published: unirc/iot/loramesh/node3/temperature = 22.9
+17:59:46.768 > MQTT published: unirc/iot/loramesh/node3/humidity = 66.2
+17:59:46.847 > Gateway - Updating routing table...
+17:59:46.851 > Gateway - No route to node: 1
+17:59:46.852 > Gateway - No route to node: 2
+17:59:46.852 > Gateway - Found route to node 3 via next hop 3
+17:59:59.813 > Gateway - Updating routing table...
+17:59:59.814 > Gateway - No route to node: 1
+17:59:59.816 > Gateway - No route to node: 2
+17:59:59.816 > Gateway - Found route to node 3 via next hop 3
+18:00:07.185 > 
+18:00:07.185 > [RX] Raw message from Node 3: [{"3":[23.1,67.4],"route":1}][dest1,next1]
+18:00:07.215 > RX,3067301,3,42,-117,-1,1
+18:00:07.215 > Node ID in message: 3
+18:00:07.435 > 1
+18:00:07.668 > MQTT,3067772,publish_temp,1
+18:00:07.670 > MQTT published: unirc/iot/loramesh/node3/temperature = 23.1
+18:00:07.670 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.4
+18:00:12.465 > Gateway - Updating routing table...
+18:00:12.466 > Gateway - No route to node: 1
+18:00:12.471 > Gateway - No route to node: 2
+18:00:12.471 > Gateway - Found route to node 3 via next hop 3
+18:00:14.831 > MQTT,3074941,reconnect_start,wifi=3
+18:00:14.831 > Connecting to MQTT broker...[3081950][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:00:21.852 > failed, rc=-2 retrying in 2 seconds
+18:00:23.852 > Connecting to MQTT broker...[3090970][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:00:30.871 > failed, rc=-2 retrying in 2 seconds
+18:00:32.871 > Connecting to MQTT broker...[3099989][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:00:39.894 > failed, rc=-2 retrying in 2 seconds
+18:00:41.887 > Connecting to MQTT broker...[3109008][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:00:48.910 > failed, rc=-2 retrying in 2 seconds
+18:00:50.909 > Connecting to MQTT broker...[3118027][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:00:57.926 > failed, rc=-2 retrying in 2 seconds
+18:00:59.927 > MQTT,3120034,reconnect_end,45093,0
+18:00:59.998 > Gateway - Updating routing table...
+18:00:59.998 > Gateway - No route to node: 1
+18:00:59.998 > Gateway - No route to node: 2
+18:00:59.998 > Gateway - Found route to node 3 via next hop 3
+18:01:00.924 > 
+18:01:00.924 > [RX] Raw message from Node 3: [{"3":[23.2,67.7],"route":1}][dest1,next1]
+18:01:00.936 > RX,3121035,3,42,-120,-2,1
+18:01:00.936 > Node ID in message: 3
+18:01:01.169 > 1
+18:01:01.467 > MQTT,3121582,reconnect_start,wifi=3
+18:01:01.499 > Connecting to MQTT broker...[3128594][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:01:08.502 > failed, rc=-2 retrying in 2 seconds
+18:01:10.482 > Connecting to MQTT broker...[3137615][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:01:17.519 > failed, rc=-2 retrying in 2 seconds
+18:01:19.515 > Connecting to MQTT broker...[3146634][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:01:26.538 > failed, rc=-2 retrying in 2 seconds
+18:01:28.537 > Connecting to MQTT broker...[3155656][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:01:35.563 > failed, rc=-2 retrying in 2 seconds
+18:01:37.560 > Connecting to MQTT broker...[3164674][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:01:44.571 > failed, rc=-2 retrying in 2 seconds
+18:01:46.570 > MQTT,3166682,reconnect_end,45100,0
+18:01:46.570 > Gateway - Updating routing table...
+18:01:46.586 > Gateway - No route to node: 1
+18:01:46.586 > Gateway - No route to node: 2
+18:01:46.586 > Gateway - Found route to node 3 via next hop 3
+18:01:47.768 > MQTT,3167870,reconnect_start,wifi=3
+18:01:47.768 > Connecting to MQTT broker...[3174880][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:01:54.776 > failed, rc=-2 retrying in 2 seconds
+18:01:56.784 > Connecting to MQTT broker...[3183898][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:02:03.803 > failed, rc=-2 retrying in 2 seconds
+18:02:05.802 > Connecting to MQTT broker...[3192916][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:02:12.823 > failed, rc=-2 retrying in 2 seconds
+18:02:14.820 > Connecting to MQTT broker...[3201938][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:02:21.845 > failed, rc=-2 retrying in 2 seconds
+18:02:23.834 > Connecting to MQTT broker...[3210954][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:02:30.861 > failed, rc=-2 retrying in 2 seconds
+18:02:32.862 > MQTT,3212961,reconnect_end,45091,0
+18:02:32.863 > Gateway - Updating routing table...
+18:02:32.868 > Gateway - No route to node: 1
+18:02:32.868 > Gateway - No route to node: 2
+18:02:32.868 > Gateway - Found route to node 3 via next hop 3
+18:02:35.211 > MQTT,3215311,reconnect_start,wifi=3
+18:02:35.212 > Connecting to MQTT broker...[3222320][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:02:42.224 > failed, rc=-2 retrying in 2 seconds
+18:02:44.215 > Connecting to MQTT broker...[3231337][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:02:51.237 > failed, rc=-2 retrying in 2 seconds
+18:02:53.238 > Connecting to MQTT broker...[3240358][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:03:00.265 > failed, rc=-2 retrying in 2 seconds
+18:03:02.265 > Connecting to MQTT broker...[3249382][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:03:09.305 > failed, rc=-2 retrying in 2 seconds
+18:03:11.286 > Connecting to MQTT broker...[3258401][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:03:18.309 > failed, rc=-2 retrying in 2 seconds
+18:03:20.310 > MQTT,3260408,reconnect_end,45097,0
+18:03:20.314 > Gateway - Updating routing table...
+18:03:20.318 > Gateway - No route to node: 1
+18:03:20.318 > Gateway - No route to node: 2
+18:03:20.324 > Gateway - Found route to node 3 via next hop 3
+18:03:21.311 > 
+18:03:21.312 > [RX] Raw message from Node 3: [{"3":[24.3,65.2],"route":1}][dest1,next1]
+18:03:21.320 > RX,3261409,3,42,-132,-12,1
+18:03:21.320 > Node ID in message: 3
+18:03:21.560 > 1
+18:03:21.857 > MQTT,3261956,reconnect_start,wifi=3
+18:03:21.858 > Connecting to MQTT broker...[3268970][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:03:28.876 > failed, rc=-2 retrying in 2 seconds
+18:03:30.867 > Connecting to MQTT broker...[3277988][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:03:37.883 > failed, rc=-2 retrying in 2 seconds
+18:03:39.882 > Connecting to MQTT broker...[3287008][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:03:46.915 > failed, rc=-2 retrying in 2 seconds
+18:03:48.915 > Connecting to MQTT broker...[3296025][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:03:55.934 > failed, rc=-2 retrying in 2 seconds
+18:03:57.933 > Connecting to MQTT broker...[3305046][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:04:04.956 > failed, rc=-2 retrying in 2 seconds
+18:04:06.957 > MQTT,3307053,reconnect_end,45097,0
+18:04:06.959 > Gateway - Updating routing table...
+18:04:06.964 > Gateway - No route to node: 1
+18:04:06.964 > Gateway - No route to node: 2
+18:04:06.971 > Gateway - Found route to node 3 via next hop 3
+18:04:08.137 > MQTT,3308241,reconnect_start,wifi=3
+18:04:08.137 > Connecting to MQTT broker...[3315255][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:04:15.165 > failed, rc=-2 retrying in 2 seconds
+18:04:17.165 > Connecting to MQTT broker...[3324274][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:04:24.187 > failed, rc=-2 retrying in 2 seconds
+18:04:26.171 > Connecting to MQTT broker...[3333298][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:04:33.209 > failed, rc=-2 retrying in 2 seconds
+18:04:35.208 > Connecting to MQTT broker...[3342317][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:04:42.225 > failed, rc=-2 retrying in 2 seconds
+18:04:44.219 > Connecting to MQTT broker...[3351334][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:04:51.241 > failed, rc=-2 retrying in 2 seconds
+18:04:53.247 > MQTT,3353341,reconnect_end,45100,0
+18:04:53.249 > Gateway - Updating routing table...
+18:04:53.255 > Gateway - No route to node: 1
+18:04:53.255 > Gateway - No route to node: 2
+18:04:53.261 > Gateway - Found route to node 3 via next hop 3
+18:04:55.582 > MQTT,3355691,reconnect_start,wifi=3
+18:04:55.598 > Connecting to MQTT broker...[3362706][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:05:02.617 > failed, rc=-2 retrying in 2 seconds
+18:05:04.616 > Connecting to MQTT broker...[3371722][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:05:11.623 > failed, rc=-2 retrying in 2 seconds
+18:05:13.622 > Connecting to MQTT broker...[3380743][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:05:20.658 > failed, rc=-2 retrying in 2 seconds
+18:05:22.653 > Connecting to MQTT broker...[3389762][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:05:29.670 > failed, rc=-2 retrying in 2 seconds
+18:05:31.670 > Connecting to MQTT broker...[3398779][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:05:38.685 > failed, rc=-2 retrying in 2 seconds
+18:05:40.685 > MQTT,3400786,reconnect_end,45095,0
+18:05:40.701 > Gateway - Updating routing table...
+18:05:40.701 > Gateway - No route to node: 1
+18:05:40.701 > Gateway - No route to node: 2
+18:05:40.706 > Gateway - Found route to node 3 via next hop 3
+18:05:51.619 > MQTT,3411712,reconnect_start,wifi=3
+18:05:51.620 > Connecting to MQTT broker...[3418722][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:05:58.626 > failed, rc=-2 retrying in 2 seconds
+18:06:00.625 > Connecting to MQTT broker...[3427743][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:06:07.658 > failed, rc=-2 retrying in 2 seconds
+18:06:09.656 > Connecting to MQTT broker...[3436760][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:06:16.669 > failed, rc=-2 retrying in 2 seconds
+18:06:18.669 > Connecting to MQTT broker...[3445778][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:06:25.688 > failed, rc=-2 retrying in 2 seconds
+18:06:27.688 > Connecting to MQTT broker...[3454799][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:06:34.714 > failed, rc=-2 retrying in 2 seconds
+18:06:36.716 > MQTT,3456806,reconnect_end,45094,0
+18:06:36.716 > Gateway - Updating routing table...
+18:06:36.719 > Gateway - No route to node: 1
+18:06:36.719 > Gateway - No route to node: 2
+18:06:36.719 > Gateway - No route to node: 3
+18:06:37.903 > MQTT,3457993,reconnect_start,wifi=3
+18:06:37.904 > Connecting to MQTT broker...[3465001][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:06:44.916 > failed, rc=-2 retrying in 2 seconds
+18:06:46.915 > Connecting to MQTT broker...[3474022][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:06:53.929 > failed, rc=-2 retrying in 2 seconds
+18:06:55.924 > Connecting to MQTT broker...[3483043][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:07:02.959 > failed, rc=-2 retrying in 2 seconds
+18:07:04.957 > Connecting to MQTT broker...[3492060][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:07:11.966 > failed, rc=-2 retrying in 2 seconds
+18:07:13.966 > Connecting to MQTT broker...[3501077][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:07:20.988 > failed, rc=-2 retrying in 2 seconds
+18:07:22.984 > MQTT,3503084,reconnect_end,45091,0
+18:07:22.995 > Gateway - Updating routing table...
+18:07:23.006 > Gateway - No route to node: 1
+18:07:23.006 > Gateway - No route to node: 2
+18:07:23.006 > Gateway - No route to node: 3
+18:07:24.167 > MQTT,3504272,reconnect_start,wifi=3
+18:07:24.182 > Connecting to MQTT broker...[3511280][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:07:31.183 > failed, rc=-2 retrying in 2 seconds
+18:07:33.183 > Connecting to MQTT broker...[3520300][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:07:40.218 > failed, rc=-2 retrying in 2 seconds
+18:07:42.215 > Connecting to MQTT broker...[3529317][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:07:49.238 > failed, rc=-2 retrying in 2 seconds
+18:07:51.230 > Connecting to MQTT broker...[3538339][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:07:58.256 > failed, rc=-2 retrying in 2 seconds
+18:08:00.251 > Connecting to MQTT broker...[3547358][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:08:07.273 > failed, rc=-2 retrying in 2 seconds
+18:08:09.271 > MQTT,3549365,reconnect_end,45093,0
+18:08:09.271 > Gateway - Updating routing table...
+18:08:09.271 > Gateway - No route to node: 1
+18:08:09.271 > Gateway - No route to node: 2
+18:08:09.286 > Gateway - No route to node: 3
+18:08:10.465 > MQTT,3550552,reconnect_start,wifi=3
+18:08:10.467 > Connecting to MQTT broker...[3557563][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:08:17.472 > failed, rc=-2 retrying in 2 seconds
+18:08:19.472 > Connecting to MQTT broker...[3566584][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:08:26.500 > failed, rc=-2 retrying in 2 seconds
+18:08:28.501 > Connecting to MQTT broker...[3575603][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:08:35.520 > failed, rc=-2 retrying in 2 seconds
+18:08:37.520 > Connecting to MQTT broker...[3584624][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:08:44.542 > failed, rc=-2 retrying in 2 seconds
+18:08:46.536 > Connecting to MQTT broker...[3593642][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:08:53.562 > failed, rc=-2 retrying in 2 seconds
+18:08:55.563 > MQTT,3595650,reconnect_end,45098,0
+18:08:55.568 > Gateway - Updating routing table...
+18:08:55.568 > Gateway - No route to node: 1
+18:08:55.568 > Gateway - No route to node: 2
+18:08:55.568 > Gateway - No route to node: 3
+18:08:56.750 > MQTT,3596838,reconnect_start,wifi=3
+18:08:56.750 > Connecting to MQTT broker...[3603856][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:09:03.769 > failed, rc=-2 retrying in 2 seconds
+18:09:05.769 > Connecting to MQTT broker...[3612877][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:09:12.797 > failed, rc=-2 retrying in 2 seconds
+18:09:14.791 > Connecting to MQTT broker...[3621898][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:09:21.820 > failed, rc=-2 retrying in 2 seconds
+18:09:23.817 > Connecting to MQTT broker...[3630919][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:09:30.834 > failed, rc=-2 retrying in 2 seconds
+18:09:32.832 > Connecting to MQTT broker...[3639938][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:09:39.860 > failed, rc=-2 retrying in 2 seconds
+18:09:41.861 > MQTT,3641945,reconnect_end,45108,0
+18:09:41.862 > Gateway - Updating routing table...
+18:09:41.865 > Gateway - No route to node: 1
+18:09:41.865 > Gateway - No route to node: 2
+18:09:41.865 > Gateway - No route to node: 3
+18:09:55.138 > MQTT,3655226,reconnect_start,wifi=3
+18:09:55.143 > Connecting to MQTT broker...[3662235][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:10:02.158 > failed, rc=-2 retrying in 2 seconds
+18:10:04.153 > Connecting to MQTT broker...[3671255][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:10:11.170 > failed, rc=-2 retrying in 2 seconds
+18:10:13.171 > Connecting to MQTT broker...[3680271][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:10:20.187 > failed, rc=-2 retrying in 2 seconds
+18:10:22.186 > Connecting to MQTT broker...[3689288][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:10:29.211 > failed, rc=-2 retrying in 2 seconds
+18:10:31.209 > Connecting to MQTT broker...[3698307][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:10:38.219 > failed, rc=-2 retrying in 2 seconds
+18:10:40.218 > MQTT,3700314,reconnect_end,45088,0
+18:10:40.234 > Gateway - Updating routing table...
+18:10:40.234 > Gateway - No route to node: 1
+18:10:40.234 > Gateway - Found route to node 2 via next hop 2
+18:10:40.234 > Gateway - No route to node: 3
+18:10:41.419 > MQTT,3701502,reconnect_start,wifi=3
+18:10:41.420 > Connecting to MQTT broker...[3708515][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:10:48.439 > failed, rc=-2 retrying in 2 seconds
+18:10:50.425 > Connecting to MQTT broker...[3717536][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:10:57.460 > failed, rc=-2 retrying in 2 seconds
+18:10:59.458 > Connecting to MQTT broker...[3726556][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:11:06.469 > failed, rc=-2 retrying in 2 seconds
+18:11:08.468 > Connecting to MQTT broker...[3735577][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:11:15.498 > failed, rc=-2 retrying in 2 seconds
+18:11:17.496 > Connecting to MQTT broker...[3744598][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:11:24.522 > failed, rc=-2 retrying in 2 seconds
+18:11:26.516 > MQTT,3746606,reconnect_end,45104,0
+18:11:26.516 > Gateway - Updating routing table...
+18:11:26.516 > Gateway - No route to node: 1
+18:11:26.516 > Gateway - Found route to node 2 via next hop 2
+18:11:26.535 > Gateway - No route to node: 3
+18:11:39.237 > MQTT,3759318,reconnect_start,wifi=3
+18:11:39.237 > Connecting to MQTT broker...[3766330][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:11:46.255 > failed, rc=-2 retrying in 2 seconds
+18:11:48.255 > Connecting to MQTT broker...[3775347][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:11:55.266 > failed, rc=-2 retrying in 2 seconds
+18:11:57.266 > Connecting to MQTT broker...[3784364][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:12:04.293 > failed, rc=-2 retrying in 2 seconds
+18:12:06.290 > Connecting to MQTT broker...[3793384][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:12:13.310 > failed, rc=-2 retrying in 2 seconds
+18:12:15.309 > Connecting to MQTT broker...[3802404][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:12:22.327 > failed, rc=-2 retrying in 2 seconds
+18:12:24.329 > MQTT,3804412,reconnect_end,45094,0
+18:12:24.329 > Gateway - Updating routing table...
+18:12:24.329 > Gateway - No route to node: 1
+18:12:24.329 > Gateway - Found route to node 2 via next hop 2
+18:12:24.346 > Gateway - No route to node: 3
+18:12:25.320 > 
+18:12:25.336 > [RX] Raw message from Node 3: [{"3":[24.4,66.5],"route":1}][dest1,next1]
+18:12:25.336 > RX,3805413,3,42,-134,-15,1
+18:12:25.336 > Node ID in message: 3
+18:12:25.570 > 1
+18:12:25.772 > MQTT,3805852,reconnect_start,wifi=3
+18:12:25.772 > Connecting to MQTT broker...[3812867][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:12:32.795 > failed, rc=-2 retrying in 2 seconds
+18:12:34.792 > Connecting to MQTT broker...[3821886][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:12:41.814 > failed, rc=-2 retrying in 2 seconds
+18:12:43.813 > Connecting to MQTT broker...[3830908][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:12:50.825 > failed, rc=-2 retrying in 2 seconds
+18:12:52.826 > Connecting to MQTT broker...[3839929][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:12:59.857 > failed, rc=-2 retrying in 2 seconds
+18:13:01.855 > Connecting to MQTT broker...[3848948][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:13:08.868 > failed, rc=-2 retrying in 2 seconds
+18:13:10.868 > MQTT,3850955,reconnect_end,45103,0
+18:13:10.868 > Gateway - Updating routing table...
+18:13:10.884 > Gateway - No route to node: 1
+18:13:10.884 > Gateway - Found route to node 2 via next hop 2
+18:13:10.884 > Gateway - No route to node: 3
+18:13:12.065 > MQTT,3852143,reconnect_start,wifi=3
+18:13:12.068 > Connecting to MQTT broker...[3859152][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:13:19.070 > failed, rc=-2 retrying in 2 seconds
+18:13:21.074 > Connecting to MQTT broker...[3868171][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:13:28.100 > failed, rc=-2 retrying in 2 seconds
+18:13:30.097 > Connecting to MQTT broker...[3877191][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:13:37.117 > failed, rc=-2 retrying in 2 seconds
+18:13:39.119 > Connecting to MQTT broker...[3886206][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:13:46.133 > failed, rc=-2 retrying in 2 seconds
+18:13:48.132 > Connecting to MQTT broker...[3895223][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:13:55.155 > failed, rc=-2 retrying in 2 seconds
+18:13:57.154 > MQTT,3897230,reconnect_end,45087,0
+18:13:57.154 > Gateway - Updating routing table...
+18:13:57.160 > Gateway - No route to node: 1
+18:13:57.160 > Gateway - Found route to node 2 via next hop 2
+18:13:57.164 > Gateway - No route to node: 3
+18:14:01.520 > MQTT,3901596,reconnect_start,wifi=1
+18:14:01.524 > Connecting to MQTT broker...[3901597][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:01.524 > failed, rc=-2 retrying in 2 seconds
+18:14:03.533 > Connecting to MQTT broker...[3903610][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:03.541 > failed, rc=-2 retrying in 2 seconds
+18:14:05.543 > Connecting to MQTT broker...[3905619][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:05.549 > failed, rc=-2 retrying in 2 seconds
+18:14:07.549 > Connecting to MQTT broker...[3907629][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:07.560 > failed, rc=-2 retrying in 2 seconds
+18:14:09.563 > Connecting to MQTT broker...[3909639][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:09.568 > failed, rc=-2 retrying in 2 seconds
+18:14:11.568 > MQTT,3911649,reconnect_end,10053,0
+18:14:11.568 > Gateway - Updating routing table...
+18:14:11.568 > Gateway - No route to node: 1
+18:14:11.568 > Gateway - Found route to node 2 via next hop 2
+18:14:11.583 > Gateway - Found route to node 3 via next hop 3
+18:14:12.568 > 
+18:14:12.568 > [RX] Raw message from Node 3: temp
+18:14:12.568 > RX,3912650,3,4,-91,9,0
+18:14:12.568 > Failed format check (messaggio non riconosciuto)
+18:14:12.759 > MQTT,3912835,reconnect_start,wifi=1
+18:14:12.760 > Connecting to MQTT broker...[3912835][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:12.769 > failed, rc=-2 retrying in 2 seconds
+18:14:14.769 > Connecting to MQTT broker...[3914848][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:14.773 > failed, rc=-2 retrying in 2 seconds
+18:14:16.780 > Connecting to MQTT broker...[3916858][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:16.794 > failed, rc=-2 retrying in 2 seconds
+18:14:18.793 > Connecting to MQTT broker...[3918868][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:18.800 > failed, rc=-2 retrying in 2 seconds
+18:14:20.800 > Connecting to MQTT broker...[3920878][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:20.808 > failed, rc=-2 retrying in 2 seconds
+18:14:22.813 > MQTT,3922888,reconnect_end,10053,0
+18:14:22.814 > Gateway - Updating routing table...
+18:14:22.818 > Gateway - No route to node: 1
+18:14:22.818 > Gateway - Found route to node 2 via next hop 2
+18:14:22.818 > Gateway - Found route to node 3 via next hop 3
+18:14:23.999 > MQTT,3924077,reconnect_start,wifi=3
+18:14:23.999 > Connecting to MQTT broker...[3931091][E][WiFiGeneric.cpp:1583] hostByName(): DNS Failed for test.mosquitto.org
+18:14:31.019 > failed, rc=-2 retrying in 2 seconds
+18:14:33.019 > Connecting to MQTT broker...connected
+18:14:35.349 > MQTT,3935425,reconnect_end,11348,1
+18:14:35.353 > Gateway - Updating routing table...
+18:14:35.357 > Gateway - No route to node: 1
+18:14:35.357 > Gateway - Found route to node 2 via next hop 2
+18:14:35.364 > Gateway - Found route to node 3 via next hop 3
+18:14:36.352 > 
+18:14:36.354 > [RX] Raw message from Node 3: [{"3":[24.5,67.1],"route":1}][dest1,next1]
+18:14:36.359 > RX,3936428,3,42,-95,9,1
+18:14:36.359 > Node ID in message: 3
+18:14:36.603 > 1
+18:14:36.818 > MQTT,3936900,publish_temp,1
+18:14:36.818 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+18:14:36.832 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.1
+18:14:45.151 > Gateway - Updating routing table...
+18:14:45.159 > Gateway - No route to node: 1
+18:14:45.159 > Gateway - Found route to node 2 via next hop 2
+18:14:45.159 > Gateway - Found route to node 3 via next hop 3
+18:14:58.118 > Gateway - Updating routing table...
+18:14:58.118 > Gateway - No route to node: 1
+18:14:58.122 > Gateway - Found route to node 2 via next hop 2
+18:14:58.122 > Gateway - Found route to node 3 via next hop 3
+18:15:02.633 > 
+18:15:02.641 > [RX] Raw message from Node 3: temp
+18:15:02.641 > RX,3962714,3,4,-93,8,0
+18:15:02.641 > Failed format check (messaggio non riconosciuto)
+18:15:10.514 > 
+18:15:10.534 > [RX] Raw message from Node 3: [{"3":[24.5,67.6],"route":1}][dest1,next1]
+18:15:10.534 > RX,3970588,3,42,-98,9,1
+18:15:10.534 > Node ID in message: 3
+18:15:10.764 > 1
+18:15:10.989 > MQTT,3971062,publish_temp,1
+18:15:11.014 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+18:15:11.014 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.6
+18:15:11.078 > Gateway - Updating routing table...
+18:15:11.087 > Gateway - No route to node: 1
+18:15:11.087 > Gateway - Found route to node 2 via next hop 2
+18:15:11.087 > Gateway - Found route to node 3 via next hop 3
+18:15:20.905 > 
+18:15:20.911 > [RX] Raw message from Node 3: [{"3":[24.6,69.7],"route":1}][dest1,next1]
+18:15:20.911 > RX,3980978,3,42,-88,10,1
+18:15:20.911 > Node ID in message: 3
+18:15:21.154 > 1
+18:15:21.372 > MQTT,3981453,publish_temp,1
+18:15:21.381 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+18:15:21.387 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.7
+18:15:21.461 > Gateway - Updating routing table...
+18:15:21.473 > Gateway - No route to node: 1
+18:15:21.473 > Gateway - Found route to node 2 via next hop 2
+18:15:21.473 > Gateway - Found route to node 3 via next hop 3
+18:15:32.068 > Gateway - Updating routing table...
+18:15:32.070 > Gateway - No route to node: 1
+18:15:32.078 > Gateway - Found route to node 2 via next hop 2
+18:15:32.078 > Gateway - Found route to node 3 via next hop 3
+18:15:40.953 > 
+18:15:40.954 > [RX] Raw message from Node 3: [{"3":[24.7,69.2],"route":1}][dest1,next1]
+18:15:40.959 > RX,4001025,3,42,-90,9,1
+18:15:40.959 > Node ID in message: 3
+18:15:41.202 > 1
+18:15:41.426 > MQTT,4001500,publish_temp,1
+18:15:41.428 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.7
+18:15:41.433 > MQTT published: unirc/iot/loramesh/node3/humidity = 69.2
+18:15:45.053 > Gateway - Updating routing table...
+18:15:45.054 > Gateway - No route to node: 1
+18:15:45.060 > Gateway - Found route to node 2 via next hop 2
+18:15:45.060 > Gateway - Found route to node 3 via next hop 3
+18:15:55.662 > Gateway - Updating routing table...
+18:15:55.662 > Gateway - No route to node: 1
+18:15:55.668 > Gateway - Found route to node 2 via next hop 2
+18:15:55.668 > Gateway - Found route to node 3 via next hop 3
+18:15:59.904 > 
+18:15:59.907 > [RX] Raw message from Node 3: [{"3":[24.7,67.4],"route":1}][dest1,next1]
+18:15:59.909 > RX,4019975,3,42,-125,-7,1
+18:15:59.909 > Node ID in message: 3
+18:16:00.152 > 1
+18:16:00.372 > MQTT,4020450,publish_temp,1
+18:16:00.372 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.7
+18:16:00.372 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.4
+18:16:07.523 > Gateway - Updating routing table...
+18:16:07.523 > Gateway - No route to node: 1
+18:16:07.530 > Gateway - Found route to node 2 via next hop 2
+18:16:07.530 > Gateway - Found route to node 3 via next hop 3
+18:16:18.121 > Gateway - Updating routing table...
+18:16:18.137 > Gateway - No route to node: 1
+18:16:18.137 > Gateway - Found route to node 2 via next hop 2
+18:16:18.137 > Gateway - Found route to node 3 via next hop 3
+18:16:20.102 > 
+18:16:20.103 > [RX] Raw message from Node 3: [{"3":[24.8,68.1],"route":1}][dest1,next1]
+18:16:20.109 > RX,4040173,3,42,-103,9,1
+18:16:20.109 > Node ID in message: 3
+18:16:20.351 > 1
+18:16:20.575 > MQTT,4040648,publish_temp,1
+18:16:20.575 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.8
+18:16:20.581 > MQTT published: unirc/iot/loramesh/node3/humidity = 68.1
+18:16:28.906 > Gateway - Updating routing table...
+18:16:28.906 > Gateway - No route to node: 1
+18:16:28.913 > Gateway - Found route to node 2 via next hop 2
+18:16:28.913 > Gateway - Found route to node 3 via next hop 3
+18:16:38.150 > 
+18:16:38.159 > [RX] Raw message from Node 3: [{"3":[25.0,67.6],"route":1}][dest1,next1]
+18:16:38.160 > RX,4058225,3,42,-79,11,1
+18:16:38.160 > Node ID in message: 3
+18:16:38.403 > 1
+18:16:38.628 > MQTT,4058699,publish_temp,1
+18:16:38.630 > MQTT published: unirc/iot/loramesh/node3/temperature = 25.0
+18:16:38.634 > MQTT published: unirc/iot/loramesh/node3/humidity = 67.6
+18:16:41.062 > Gateway - Updating routing table...
+18:16:41.063 > Gateway - No route to node: 1
+18:16:41.068 > Gateway - Found route to node 2 via next hop 2
+18:16:41.068 > Gateway - Found route to node 3 via next hop 3
+18:16:50.499 > Gateway - Updating routing table...
+18:16:50.499 > Gateway - No route to node: 1
+18:16:50.506 > Gateway - Found route to node 2 via next hop 2
+18:16:50.506 > Gateway - Found route to node 3 via next hop 3
+18:17:00.281 > 
+18:17:00.281 > [RX] Raw message from Node 3: [{"3":[25.2,65.3],"route":1}][dest1,next1]
+18:17:00.281 > RX,4080355,3,42,-43,9,1
+18:17:00.281 > Node ID in message: 3
+18:17:00.531 > 1
+18:17:00.760 > MQTT,4080829,publish_temp,1
+18:17:00.760 > MQTT published: unirc/iot/loramesh/node3/temperature = 25.2
+18:17:00.766 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.3
+18:17:02.017 > Gateway - Updating routing table...
+18:17:02.019 > Gateway - No route to node: 1
+18:17:02.024 > Gateway - Found route to node 2 via next hop 2
+18:17:02.024 > Gateway - Found route to node 3 via next hop 3
+18:17:13.807 > Gateway - Updating routing table...
+18:17:13.809 > Gateway - No route to node: 1
+18:17:13.814 > Gateway - Found route to node 2 via next hop 2
+18:17:13.814 > Gateway - Found route to node 3 via next hop 3
+18:17:22.030 > 
+18:17:22.030 > [RX] Raw message from Node 3: [{"3":[25.2,64.5],"route":1}][dest1,next1]
+18:17:22.030 > RX,4102100,3,42,-42,9,1
+18:17:22.030 > Node ID in message: 3
+18:17:22.280 > 1
+18:17:22.504 > MQTT,4102574,publish_temp,1
+18:17:22.506 > MQTT published: unirc/iot/loramesh/node3/temperature = 25.2
+18:17:22.511 > MQTT published: unirc/iot/loramesh/node3/humidity = 64.5
+18:17:26.127 > Gateway - Updating routing table...
+18:17:26.127 > Gateway - No route to node: 1
+18:17:26.127 > Gateway - Found route to node 2 via next hop 2
+18:17:26.127 > Gateway - Found route to node 3 via next hop 3
+18:17:36.722 > Gateway - Updating routing table...
+18:17:36.738 > Gateway - No route to node: 1
+18:17:36.738 > Gateway - Found route to node 2 via next hop 2
+18:17:36.738 > Gateway - Found route to node 3 via next hop 3
+18:17:40.923 > 
+18:17:40.923 > [RX] Raw message from Node 3: [{"3":[25.0,64.7],"route":1}][dest1,next1]
+18:17:40.939 > RX,4121005,3,42,-42,9,1
+18:17:40.939 > Node ID in message: 3
+18:17:41.183 > 1
+18:17:41.411 > MQTT,4121479,publish_temp,1
+18:17:41.413 > MQTT published: unirc/iot/loramesh/node3/temperature = 25.0
+18:17:41.420 > MQTT published: unirc/iot/loramesh/node3/humidity = 64.7
+18:17:47.369 > Gateway - Updating routing table...
+18:17:47.369 > Gateway - No route to node: 1
+18:17:47.369 > Gateway - Found route to node 2 via next hop 2
+18:17:47.369 > Gateway - Found route to node 3 via next hop 3
+18:17:59.166 > Gateway - Updating routing table...
+18:17:59.167 > Gateway - No route to node: 1
+18:17:59.169 > Gateway - Found route to node 2 via next hop 2
+18:17:59.169 > Gateway - Found route to node 3 via next hop 3
+18:18:00.552 > 
+18:18:00.557 > [RX] Raw message from Node 3: [{"3":[24.9,65.2],"route":1}][dest1,next1]
+18:18:00.561 > RX,4140623,3,42,-42,9,1
+18:18:00.561 > Node ID in message: 3
+18:18:00.805 > 1
+18:18:01.021 > MQTT,4141096,publish_temp,1
+18:18:01.021 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.9
+18:18:01.021 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.2
+18:18:11.697 > Gateway - Updating routing table...
+18:18:11.702 > Gateway - No route to node: 1
+18:18:11.707 > Gateway - Found route to node 2 via next hop 2
+18:18:11.707 > Gateway - Found route to node 3 via next hop 3
+18:18:22.417 > 
+18:18:22.417 > [RX] Raw message from Node 3: [{"3":[24.7,65.4],"route":1}][dest1,next1]
+18:18:22.434 > RX,4162496,3,42,-42,9,1
+18:18:22.434 > Node ID in message: 3
+18:18:22.679 > 1
+18:18:22.905 > MQTT,4162971,publish_temp,1
+18:18:22.905 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.7
+18:18:22.911 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.4
+18:18:22.985 > Gateway - Updating routing table...
+18:18:22.986 > Gateway - No route to node: 1
+18:18:22.988 > Gateway - Found route to node 2 via next hop 2
+18:18:22.988 > Gateway - Found route to node 3 via next hop 3
+18:18:35.947 > Gateway - Updating routing table...
+18:18:35.948 > Gateway - No route to node: 1
+18:18:35.953 > Gateway - Found route to node 2 via next hop 2
+18:18:35.953 > Gateway - Found route to node 3 via next hop 3
+18:18:42.835 > 
+18:18:42.835 > [RX] Raw message from Node 3: [{"3":[24.6,65.8],"route":1}][dest1,next1]
+18:18:42.835 > RX,4182904,3,42,-41,9,1
+18:18:42.835 > Node ID in message: 3
+18:18:43.087 > 1
+18:18:43.314 > MQTT,4183379,publish_temp,1
+18:18:43.315 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.6
+18:18:43.321 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.8
+18:18:48.101 > Gateway - Updating routing table...
+18:18:48.106 > Gateway - No route to node: 1
+18:18:48.108 > Gateway - Found route to node 2 via next hop 2
+18:18:48.108 > Gateway - Found route to node 3 via next hop 3
+18:19:01.066 > Gateway - Updating routing table...
+18:19:01.066 > Gateway - No route to node: 1
+18:19:01.068 > Gateway - Found route to node 2 via next hop 2
+18:19:01.068 > Gateway - Found route to node 3 via next hop 3
+18:19:02.725 > 
+18:19:02.725 > [RX] Raw message from Node 3: [{"3":[24.5,65.5],"route":1}][dest1,next1]
+18:19:02.725 > RX,4202791,3,42,-42,9,1
+18:19:02.725 > Node ID in message: 3
+18:19:02.971 > 1
+18:19:03.200 > MQTT,4203266,publish_temp,1
+18:19:03.204 > MQTT published: unirc/iot/loramesh/node3/temperature = 24.5
+18:19:03.211 > MQTT published: unirc/iot/loramesh/node3/humidity = 65.5

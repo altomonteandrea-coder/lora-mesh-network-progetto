@@ -1,0 +1,188 @@
+15:01:32.560 > Updating routing table...
+15:01:32.578 > Checkpoint - route is null for node: 1
+15:01:32.582 > Checkpoint - route is null for node: 2
+15:01:32.582 > Checkpoint - route is null for node: 3
+15:01:33.061 > 
+15:01:33.076 > DHT22 -> [{"3":[23.7,64.7],"route":0}]
+15:01:33.078 > No route found to node 1 from node 3
+15:01:33.085 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:01:37.129 > TX,47969,2,0,2,0,N,0,0,0,29,0,0,7,82
+15:01:40.246 > CFGCHG,freq_MHz=868.0,SF=9,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=241-482,toa_dati45B_ms=349,toa_ack_ms=124,ldro=0,period_ms=20000,upd=0,sensor=DHT22,singlehop=1,multihop=1,node=3
+15:01:45.073 > Updating routing table...
+15:01:45.074 > Checkpoint - route is null for node: 1
+15:01:45.080 > Checkpoint - route is null for node: 2
+15:01:45.080 > Checkpoint - route is null for node: 3
+15:01:51.664 > 
+15:01:51.712 > DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+15:01:51.718 > DHT22 -> [{"3":[23.7,64.7],"route":0}]
+15:01:51.718 > No route found to node 1 from node 3
+15:01:51.723 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:01:55.872 > TX,66713,3,0,2,0,N,0,0,0,29,0,0,9,267
+15:01:55.934 > Updating routing table...
+15:01:55.934 > Checkpoint - route is null for node: 1
+15:01:55.941 > Checkpoint - route is null for node: 2
+15:01:55.941 > Checkpoint - route is null for node: 3
+15:02:06.688 > Updating routing table...
+15:02:06.690 > Checkpoint - route is null for node: 1
+15:02:06.694 > Checkpoint - route is null for node: 2
+15:02:06.694 > Checkpoint - route is null for node: 3
+15:02:11.671 > 
+15:02:11.978 > Guru Meditation Error: Core  1 panic'ed (Interrupt wdt timeout on CPU1). 
+15:02:11.986 > 
+15:02:11.986 > Core  1 register dump:
+15:02:11.986 > PC      : 0x400d6ba9  PS      : 0x00060035  A0      : 0x800d4aa8  A1      : 0x3ffb1fc0  
+15:02:11.990 > A2      : 0x00000004  A3      : 0x00000000  A4      : 0x04eb1404  A5      : 0x00000010  
+15:02:11.995 > A6      : 0x00000028  A7      : 0x00000002  A8      : 0x800d6ba9  A9      : 0x3ffb1f90  
+15:02:11.995 > A10     : 0x00000001  A11     : 0x00000000  A12     : 0x00000027  A13     : 0x00060823  
+15:02:12.012 > A14     : 0x00060820  A15     : 0x00000001  SAR     : 0x00000004  EXCCAUSE: 0x00000006  
+15:02:12.012 > EXCVADDR: 0x00000000  LBEG    : 0x4008452d  LEND    : 0x40084535  LCOUNT  : 0x00000027  
+15:02:12.035 > 
+15:02:12.035 > 
+15:02:12.035 > Backtrace: 0x400d6ba6:0x3ffb1fc0 0x400d4aa5:0x3ffb1fe0 0x400d4b8d:0x3ffb2000 0x400d4c1d:0x3ffb2160 0x400d24ee:0x3ffb2190 0x400d25e6:0x3ffb21c0 0x400d2903:0x3ffb2210 0x400d899d:0x3ffb2290
+15:02:12.051 > 
+15:02:12.051 > 
+15:02:12.051 > Core  0 register dump:
+15:02:12.051 > PC      : 0x400fb176  PS      : 0x00060735  A0      : 0x800e1799  A1      : 0x3ffbc7f0  
+15:02:12.051 > A2      : 0x00000000  A3      : 0x40085bc8  A4      : 0x00060520  A5      : 0x3ffbbdd0  
+15:02:12.086 > A6      : 0x007bf3b8  A7      : 0x003fffff  A8      : 0x800e139a  A9      : 0x3ffbc7c0  
+15:02:12.086 > A10     : 0x00000000  A11     : 0x3ffbf3b4  A12     : 0x3ffbf3b4  A13     : 0x00000000  
+15:02:12.086 > A14     : 0x00060520  A15     : 0x00000000  SAR     : 0x0000001d  EXCCAUSE: 0x00000006  
+15:02:12.087 > EXCVADDR: 0x00000000  LBEG    : 0x00000000  LEND    : 0x00000000  LCOUNT  : 0x00000000  
+15:02:12.094 > 
+15:02:12.094 > 
+15:02:12.094 > Backtrace: 0x400fb173:0x3ffbc7f0 0x400e1796:0x3ffbc810 0x400899c4:0x3ffbc830
+15:02:12.111 > 
+15:02:12.111 > 
+15:02:12.111 > 
+15:02:12.111 > 
+15:02:12.111 > ELF file SHA256: b1665700bd17dcce
+15:02:12.111 > 
+15:02:12.181 > Rebooting...
+15:02:12.186 > ets Jun  8 2016 00:22:57
+15:02:12.193 > 
+15:02:12.193 > rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+15:02:12.193 > configsip: 188777542, SPIWP:0xee
+15:02:12.193 > clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+15:02:12.202 > mode:DIO, clock div:2
+15:02:12.204 > load:0x3fff0030,len:1184
+15:02:12.204 > load:0x40078000,len:13232
+15:02:12.204 > load:0x40080400,len:3028
+15:02:12.204 > entry 0x400805e4
+15:02:12.390 > 
+15:02:12.392 > getMaxAllocHeap: 114676 bytes
+15:02:13.281 > DHT22 inizializzato
+15:02:15.392 > DHT22: prima lettura valida 24.0 C (umidita 64.5 %)
+15:02:15.483 > LoRa Mesh Node 3
+15:02:15.489 > Starting LoRa initialization...
+15:02:15.601 > RF95 init succeeded
+15:02:15.712 > Mesh manager init succeeded
+15:02:15.963 > RF95 & Mesh ready
+15:02:15.963 > CFG,freq_MHz=868.0,SF=9,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=241-482,toa_dati45B_ms=349,toa_ack_ms=124,ldro=0,period_ms=20000,upd=0,sensor=DHT22,singlehop=1,multihop=1,node=3
+15:02:15.986 > FORMAT,TX=ms,ciclo,rotta_inizio,sonda,sonda_retx,esito,errore,retx,durata_ms,len,rssi,snr,sf,toa_ms|UPD=ms,dest,errore,retx,durata_ms|RX=ms,from,len,rssi,snr
+15:02:15.999 > COMANDI: period N | retries N | sf N | power N | upd on|off | status
+15:02:15.999 > FreeHeap after setup : 345112
+15:02:16.054 > Updating routing table...
+15:02:16.055 > Checkpoint - route is null for node: 1
+15:02:16.063 > Checkpoint - route is null for node: 2
+15:02:16.063 > Checkpoint - route is null for node: 3
+15:02:20.226 > CFGCHG,freq_MHz=868.0,SF=9,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=241-482,toa_dati45B_ms=349,toa_ack_ms=124,ldro=0,period_ms=20000,upd=0,sensor=DHT22,singlehop=1,multihop=1,node=3
+15:02:31.959 > Updating routing table...
+15:02:31.961 > Checkpoint - route is null for node: 1
+15:02:31.965 > Checkpoint - route is null for node: 2
+15:02:31.965 > Checkpoint - route is null for node: 3
+15:02:34.103 > 
+15:02:34.114 > DHT22 -> [{"3":[24.2,64.3],"route":0}]
+15:02:34.115 > No route found to node 1 from node 3
+15:02:34.120 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:02:38.273 > TX,25921,1,0,2,0,N,0,0,0,29,0,0,9,267
+15:02:42.502 > Updating routing table...
+15:02:42.502 > Checkpoint - route is null for node: 1
+15:02:42.502 > Checkpoint - route is null for node: 2
+15:02:42.502 > Checkpoint - route is null for node: 3
+15:02:53.203 > Updating routing table...
+15:02:53.203 > Checkpoint - route is null for node: 1
+15:02:53.203 > Checkpoint - route is null for node: 2
+15:02:53.203 > Checkpoint - route is null for node: 3
+15:02:53.582 > 
+15:02:53.596 > DHT22 -> [{"3":[24.1,63.6],"route":0}]
+15:02:53.598 > No route found to node 1 from node 3
+15:02:53.601 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:02:57.751 > TX,45400,2,0,2,0,N,0,0,0,29,0,0,9,267
+15:03:05.491 > Updating routing table...
+15:03:05.493 > Checkpoint - route is null for node: 1
+15:03:05.499 > Checkpoint - route is null for node: 2
+15:03:05.499 > Checkpoint - route is null for node: 3
+15:03:15.554 > 
+15:03:15.564 > DHT22 -> [{"3":[24.1,63.4],"route":0}]
+15:03:15.564 > No route found to node 1 from node 3
+15:03:15.572 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:03:19.725 > TX,67370,3,0,2,0,N,0,0,0,29,0,0,9,267
+15:03:19.785 > Updating routing table...
+15:03:19.795 > Checkpoint - route is null for node: 1
+15:03:19.796 > Checkpoint - route is null for node: 2
+15:03:19.796 > Checkpoint - route is null for node: 3
+15:03:29.105 > Updating routing table...
+15:03:29.105 > Checkpoint - route is null for node: 1
+15:03:29.105 > Checkpoint - route is null for node: 2
+15:03:29.105 > Checkpoint - route is null for node: 3
+15:03:36.334 > 
+15:03:36.346 > DHT22 -> [{"3":[24.1,63.2],"route":0}]
+15:03:36.347 > No route found to node 1 from node 3
+15:03:36.352 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:03:40.506 > TX,88149,4,0,2,0,N,0,0,0,29,0,0,9,267
+15:03:41.546 > Updating routing table...
+15:03:41.547 > Checkpoint - route is null for node: 1
+15:03:41.553 > Checkpoint - route is null for node: 2
+15:03:41.553 > Checkpoint - route is null for node: 3
+15:03:52.653 > Updating routing table...
+15:03:52.653 > Checkpoint - route is null for node: 1
+15:03:52.653 > Checkpoint - route is null for node: 2
+15:03:52.653 > Checkpoint - route is null for node: 3
+15:03:58.023 > 
+15:03:58.038 > DHT22 -> [{"3":[24.1,63.6],"route":0}]
+15:03:58.043 > No route found to node 1 from node 3
+15:03:58.047 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:04:02.199 > TX,109841,5,0,2,0,N,0,0,0,29,0,0,9,267
+15:04:03.969 > Updating routing table...
+15:04:03.972 > Checkpoint - route is null for node: 1
+15:04:03.981 > Checkpoint - route is null for node: 2
+15:04:03.981 > Checkpoint - route is null for node: 3
+15:04:16.420 > Updating routing table...
+15:04:16.420 > Checkpoint - route is null for node: 1
+15:04:16.427 > Checkpoint - route is null for node: 2
+15:04:16.427 > Checkpoint - route is null for node: 3
+15:04:18.049 > 
+15:04:18.060 > DHT22 -> [{"3":[24.0,64.0],"route":0}]
+15:04:18.061 > No route found to node 1 from node 3
+15:04:18.067 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:04:22.221 > TX,129863,6,0,2,0,N,0,0,0,29,0,0,9,267
+15:04:27.967 > Updating routing table...
+15:04:27.967 > Checkpoint - route is null for node: 1
+15:04:27.967 > Checkpoint - route is null for node: 2
+15:04:27.967 > Checkpoint - route is null for node: 3
+15:04:38.938 > Updating routing table...
+15:04:38.939 > Checkpoint - route is null for node: 1
+15:04:38.944 > Checkpoint - route is null for node: 2
+15:04:38.944 > Checkpoint - route is null for node: 3
+15:04:39.006 > 
+15:04:39.024 > DHT22 -> [{"3":[24.1,64.2],"route":0}]
+15:04:39.024 > No route found to node 1 from node 3
+15:04:39.026 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:04:43.185 > TX,150825,7,0,2,0,N,0,0,0,29,0,0,9,267
+15:04:50.939 > Updating routing table...
+15:04:50.941 > Checkpoint - route is null for node: 1
+15:04:50.947 > Checkpoint - route is null for node: 2
+15:04:50.947 > Checkpoint - route is null for node: 3
+15:04:58.768 > 
+15:04:58.779 > DHT22 -> [{"3":[24.2,63.7],"route":0}]
+15:04:58.786 > No route found to node 1 from node 3
+15:04:58.786 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+15:05:02.940 > TX,170580,8,0,2,0,N,0,0,0,29,0,0,9,267
+15:05:03.008 > Updating routing table...
+15:05:03.008 > Checkpoint - route is null for node: 1
+15:05:03.014 > Checkpoint - route is null for node: 2
+15:05:03.014 > Checkpoint - route is null for node: 3
+15:05:11.915 > Updating routing table...
+15:05:11.939 > Checkpoint - route is null for node: 1
+15:05:11.939 > Checkpoint - route is null for node: 2
+15:05:11.939 > Checkpoint - route is null for node: 3

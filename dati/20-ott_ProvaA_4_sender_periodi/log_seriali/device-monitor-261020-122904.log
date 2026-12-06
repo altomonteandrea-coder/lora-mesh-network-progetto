@@ -1,0 +1,52 @@
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+
+SIM -> [{"2":[23.6,50.4],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,212174,13,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,212359,3,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+
+SIM -> [{"2":[23.6,50.9],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,226939,14,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,227124,3,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+
+SIM -> [{"2":[23.7,50.5],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,244640,15,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,244825,3,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3
+
+SIM -> [{"2":[23.8,51.0],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,261853,16,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,262038,3,0,0,85
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Found route to node 3 via next hop 3

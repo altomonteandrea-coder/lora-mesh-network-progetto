@@ -1,0 +1,84 @@
+11:40:21.410 > Updating routing table...
+11:40:21.410 > Checkpoint - route is null for node: 1
+11:40:21.410 > Checkpoint - route is null for node: 2
+11:40:21.410 > Checkpoint - route is null for node: 3
+11:40:26.660 > CFG,freq_MHz=868.0,SF=12,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=1155-2310,toa_dati45B_ms=2466,toa_ack_ms=827,ldro=1,period_ms=20000,upd=0,sensor=DHT22,singlehop=1,multihop=1,node=3
+11:40:27.041 > 
+11:40:27.045 > DHT22 -> [{"3":[23.5,53.9],"route":0}]
+11:40:27.045 > No route found to node 1 from node 3
+11:40:27.058 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+11:40:32.280 > TX,30578,1,0,2,0,N,0,0,0,29,0,0,12,1974
+11:40:33.923 > Updating routing table...
+11:40:33.924 > Checkpoint - route is null for node: 1
+11:40:33.929 > Checkpoint - route is null for node: 2
+11:40:33.929 > Checkpoint - route is null for node: 3
+11:40:44.373 > Updating routing table...
+11:40:44.383 > Checkpoint - route is null for node: 1
+11:40:44.383 > Checkpoint - route is null for node: 2
+11:40:44.383 > Checkpoint - route is null for node: 3
+11:40:45.886 > 
+11:40:45.895 > DHT22 -> [{"3":[23.7,53.9],"route":0}]
+11:40:45.895 > No route found to node 1 from node 3
+11:40:45.905 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+11:40:51.123 > TX,49421,2,0,2,0,N,0,0,0,29,0,0,12,1974
+11:40:54.793 > Updating routing table...
+11:40:54.794 > Checkpoint - route is null for node: 1
+11:40:54.800 > Checkpoint - route is null for node: 2
+11:40:54.800 > Checkpoint - route is null for node: 3
+11:41:05.192 > Updating routing table...
+11:41:05.202 > Checkpoint - route is null for node: 1
+11:41:05.202 > Checkpoint - route is null for node: 2
+11:41:05.202 > Checkpoint - route is null for node: 3
+11:41:06.508 > 
+11:41:06.512 > DHT22 -> [{"3":[23.7,53.5],"route":0}]
+11:41:06.512 > No route found to node 1 from node 3
+11:41:06.526 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+11:41:11.741 > TX,70043,3,0,2,0,N,0,0,0,29,0,0,12,1974
+11:41:16.414 > Updating routing table...
+11:41:16.414 > Checkpoint - route is null for node: 1
+11:41:16.414 > Checkpoint - route is null for node: 2
+11:41:16.414 > Checkpoint - route is null for node: 3
+11:41:26.500 > 
+11:41:26.511 > DHT22 -> [{"3":[23.7,53.2],"route":0}]
+11:41:26.511 > No route found to node 1 from node 3
+11:41:26.511 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+11:41:31.737 > TX,90033,4,0,2,0,N,0,0,0,29,0,0,12,1974
+11:41:31.800 > Updating routing table...
+11:41:31.811 > Checkpoint - route is null for node: 1
+11:41:31.811 > Checkpoint - route is null for node: 2
+11:41:31.811 > Checkpoint - route is null for node: 3
+11:41:40.341 > Updating routing table...
+11:41:40.342 > Checkpoint - route is null for node: 1
+11:41:40.348 > Checkpoint - route is null for node: 2
+11:41:40.348 > Checkpoint - route is null for node: 3
+11:41:45.709 > 
+11:41:45.720 > DHT22 -> [{"3":[23.8,53.1],"route":0}]
+11:41:45.721 > No route found to node 1 from node 3
+11:41:45.729 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+11:41:50.945 > TX,109242,5,0,2,0,N,0,0,0,29,0,0,12,1974
+11:41:52.146 > Updating routing table...
+11:41:52.150 > Checkpoint - route is null for node: 1
+11:41:52.158 > Checkpoint - route is null for node: 2
+11:41:52.158 > Checkpoint - route is null for node: 3
+11:42:03.990 > Updating routing table...
+11:42:04.001 > Checkpoint - route is null for node: 1
+11:42:04.004 > Checkpoint - route is null for node: 2
+11:42:04.004 > Checkpoint - route is null for node: 3
+11:42:04.833 > 
+11:42:04.845 > DHT22 -> [{"3":[23.7,53.0],"route":0}]
+11:42:04.848 > No route found to node 1 from node 3
+11:42:04.855 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+11:42:10.059 > TX,128365,6,0,2,0,N,0,0,0,29,0,0,12,1974
+11:42:16.678 > Updating routing table...
+11:42:16.680 > Checkpoint - route is null for node: 1
+11:42:16.687 > Checkpoint - route is null for node: 2
+11:42:16.687 > Checkpoint - route is null for node: 3
+11:42:26.332 > 
+11:42:26.343 > DHT22 -> [{"3":[23.9,52.9],"route":0}]
+11:42:26.346 > No route found to node 1 from node 3
+11:42:26.350 > Route verso nodo 1 assente: invio sonda per farla riscoprire
+11:42:31.568 > TX,149863,7,0,2,0,N,0,0,0,29,0,0,12,1974
+11:42:31.639 > Updating routing table...
+11:42:31.639 > Checkpoint - route is null for node: 1
+11:42:31.645 > Checkpoint - route is null for node: 2
+11:42:31.645 > Checkpoint - route is null for node: 3

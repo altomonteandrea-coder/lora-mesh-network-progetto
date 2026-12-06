@@ -1,0 +1,50 @@
+11:38:09.329 > Gateway - Updating routing table...
+11:38:09.341 > Gateway - No route to node: 1
+11:38:09.345 > Gateway - No route to node: 2
+11:38:09.345 > Gateway - No route to node: 3
+11:38:21.029 > Gateway - Updating routing table...
+11:38:21.031 > Gateway - No route to node: 1
+11:38:21.037 > Gateway - No route to node: 2
+11:38:21.037 > Gateway - No route to node: 3
+11:38:33.812 > CFGCHG,freq_MHz=868.0,SF=12,BW=125kHz,CR=4/5,tx_dBm_req=14,RFO=0,CAD_ms=500,retries=3,ack_timeout_ms=1155-2310,toa_dati45B_ms=2466,toa_ack_ms=827,ldro=1,ping=0,ping_interval_ms=11500,node=1
+11:38:33.899 > Gateway - Updating routing table...
+11:38:33.899 > Gateway - No route to node: 1
+11:38:33.904 > Gateway - No route to node: 2
+11:38:33.904 > Gateway - No route to node: 3
+11:38:46.758 > Gateway - Updating routing table...
+11:38:46.760 > Gateway - No route to node: 1
+11:38:46.766 > Gateway - No route to node: 2
+11:38:46.766 > Gateway - No route to node: 3
+11:38:58.440 > Gateway - Updating routing table...
+11:38:58.453 > Gateway - No route to node: 1
+11:38:58.454 > Gateway - No route to node: 2
+11:38:58.454 > Gateway - No route to node: 3
+11:39:10.138 > Gateway - Updating routing table...
+11:39:10.141 > Gateway - No route to node: 1
+11:39:10.147 > Gateway - No route to node: 2
+11:39:10.147 > Gateway - No route to node: 3
+11:39:21.817 > Gateway - Updating routing table...
+11:39:21.831 > Gateway - No route to node: 1
+11:39:21.831 > Gateway - No route to node: 2
+11:39:21.831 > Gateway - No route to node: 3
+11:39:33.514 > Gateway - Updating routing table...
+11:39:33.515 > Gateway - No route to node: 1
+11:39:33.519 > Gateway - No route to node: 2
+11:39:33.519 > Gateway - Found route to node 3 via next hop 3
+11:39:35.682 > 
+11:39:35.682 > [RX] Raw message from Node 3: temp
+11:39:35.682 > RX,196978,3,4,-44,9,0
+11:39:35.682 > Failed format check (messaggio non riconosciuto)
+11:39:43.637 > 
+11:39:43.637 > [RX] Raw message from Node 3: [{"3":[23.3,54.2],"route":1}][dest1,next1]
+11:39:43.653 > RX,204943,3,42,-36,9,1
+11:39:43.653 > Node ID in message: 3
+11:39:43.874 > 1
+11:39:45.338 > Gateway - Updating routing table...
+11:39:45.338 > Gateway - No route to node: 1
+11:39:45.345 > Gateway - No route to node: 2
+11:39:45.345 > Gateway - Found route to node 3 via next hop 3
+11:39:58.206 > Gateway - Updating routing table...
+11:39:58.206 > Gateway - No route to node: 1
+11:39:58.206 > Gateway - No route to node: 2
+11:39:58.206 > Gateway - Found route to node 3 via next hop 3

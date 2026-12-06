@@ -1,0 +1,63 @@
+UPD,93351,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,96885,1,4,-49,9
+From  1 -> received this: ping
+CMD sconosciuto. Validi: period N | retries N | upd on|off | status
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[25.0,50.0],"route":1}]
+DHT22: nessuna lettura valida finora, dato non inviato
+TX,105351,6,1,-1,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,109495,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,110398,1,4,-48,9
+From  1 -> received this: ping
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,121566,1,4,-40,9
+From  1 -> received this: ping
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[25.0,50.0],"route":1}]
+DHT22: nessuna lettura valida finora, dato non inviato
+TX,122855,7,1,-1,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,126999,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,133908,1,4,-40,9
+From  1 -> received this: ping
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[25.0,50.0],"route":1}]
+DHT22: nessuna lettura valida finora, dato non inviato
+TX,139134,8,1,-1,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,143278,2,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Found route to node 1 via next hop 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+RX,146250,1,4,-39,9
+From  1 -> received this: ping
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"3":[25.0,50.0],"route":1}]
+DHT22: nessuna lettura valida finora, dato non inviato
+TX,154378,9,1,-1,0,N,0,0,0,29,0,0
+[RX] Listening...

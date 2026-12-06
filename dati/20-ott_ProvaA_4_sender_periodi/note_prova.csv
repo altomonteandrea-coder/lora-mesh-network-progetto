@@ -1,0 +1,10 @@
+timestamp_utc,nota
+2026-10-20T10:37:17.685833+00:00,ping off
+2026-10-20T10:37:28.457196+00:00,"A blocco 1 inizio: periodo 16 s su nodo 2 e nodo 3, retries 3, ping off, due sender vicini, gateway in altra stanza"
+2026-10-20T11:02:10.583153+00:00,"   A blocco 1b inizio: periodo 16 s dopo riavvio gateway, ping off dalle 11:00:38 UTC"
+2026-10-20T11:09:03.941457+00:00,"   B blocco 2 inizio: periodo 8 s su nodo 2 e nodo 3, nodo 2 alle 13:07, nodo 3 alle 13:08"
+2026-10-20T11:17:23.136538+00:00,"C blocco 3 inizio: periodo 4 s su nodo 2 e nodo 3, nodo 2 alle 13:17, nodo 3 alle 13:17"
+2026-10-20T11:23:03.983448+00:00,"D blocco 4 inizio: upd off e periodo 2 s su nodo 2 e nodo 3, nodo 2 alle 13:22, nodo 3 alle 13:22. Blocco 3 (4 s, upd on, ciclo reale 4.8 s) terminato"
+2026-10-20T11:25:58.777787+00:00,"   D blocco 4 inizio: upd off e periodo 2 s su nodo 2 e nodo 3, nodo 3 alle 13:23, nodo 2 alle 13:24. Blocco 3 (4 s, upd on, ciclo reale 4.8 s) terminato alle 13:22"
+2026-10-20T11:30:10.450343+00:00,"E blocco 5 inizio: periodo 1.5 s, upd off, entrambi i nodi alle 13:29. Blocco 4 (2 s) terminato alle 13:29"
+2026-10-20T11:39:20.587451+00:00,blocco fine 13:39

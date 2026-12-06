@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with BasicAirData GPS Logger for Android - ver. 3.3.0 -->
+<!-- Track 2 = 29 TrackPoints + 0 Placemarks -->
+
+<!-- Track Statistics (based on Total Time | Time in Movement): -->
+<!--  Distance = 12 m -->
+<!--  Duration = 00:28 | 00:00 -->
+<!--  Altitude Gap = -41 m -->
+<!--  Max Speed = 0 km/h -->
+<!--  Avg Speed = 1,6 |  km/h -->
+<!--  Activity = steady -->
+<!--  Altitudes = Raw -->
+
+<gpx version="1.0"
+     creator="BasicAirData GPS Logger 3.3.0"
+     xmlns="http://www.topografix.com/GPX/1/0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/0 http://www.topografix.com/GPX/1/0/gpx.xsd">
+<name>GPS Logger 20261023-174850</name>
+<desc>Prova 2</desc>
+<time>2026-10-23T15:49:50Z</time>
+<keywords>steady</keywords>
+<bounds minlat="38.18252637" minlon="15.64557002" maxlat="38.18289038" maxlon="15.64611146" />
+
+<trk>
+ <name>Itinerario 20261023-174850</name>
+ <trkseg>
+  <trkpt lat="38.18254790" lon="15.64603006"><ele>58.786</ele><time>2026-10-23T15:48:50.327Z</time></trkpt>
+  <trkpt lat="38.18255186" lon="15.64603423"><ele>58.788</ele><time>2026-10-23T15:48:51.327Z</time></trkpt>
+  <trkpt lat="38.18255778" lon="15.64604048"><ele>58.789</ele><time>2026-10-23T15:48:52.327Z</time></trkpt>
+  <trkpt lat="38.18278641" lon="15.64559060"><ele>35.029</ele><time>2026-10-23T15:48:53.137Z</time><speed>0.000</speed><sat>6</sat></trkpt>
+  <trkpt lat="38.18276555" lon="15.64557002"><ele>34.529</ele><time>2026-10-23T15:48:54.096Z</time><speed>0.000</speed><sat>6</sat></trkpt>
+  <trkpt lat="38.18277359" lon="15.64560086"><ele>34.221</ele><time>2026-10-23T15:48:55.081Z</time><speed>0.000</speed><sat>9</sat></trkpt>
+  <trkpt lat="38.18276448" lon="15.64560290"><ele>29.183</ele><time>2026-10-23T15:48:56.136Z</time><speed>0.000</speed><sat>10</sat></trkpt>
+  <trkpt lat="38.18277885" lon="15.64563602"><ele>30.120</ele><time>2026-10-23T15:48:57.333Z</time><speed>0.000</speed><sat>10</sat></trkpt>
+  <trkpt lat="38.18285566" lon="15.64571139"><ele>35.707</ele><time>2026-10-23T15:48:58.242Z</time><speed>0.000</speed><sat>9</sat></trkpt>
+  <trkpt lat="38.18286222" lon="15.64571443"><ele>35.711</ele><time>2026-10-23T15:48:59.242Z</time></trkpt>
+  <trkpt lat="38.18287533" lon="15.64572052"><ele>35.717</ele><time>2026-10-23T15:49:00.242Z</time></trkpt>
+  <trkpt lat="38.18289038" lon="15.64575449"><ele>37.981</ele><time>2026-10-23T15:49:01.233Z</time><speed>0.000</speed><sat>10</sat></trkpt>
+  <trkpt lat="38.18260933" lon="15.64602887"><ele>19.261</ele><time>2026-10-23T15:49:02.321Z</time><speed>0.000</speed><sat>11</sat></trkpt>
+  <trkpt lat="38.18252637" lon="15.64608978"><ele>10.119</ele><time>2026-10-23T15:49:03.387Z</time><speed>0.000</speed><sat>12</sat></trkpt>
+  <trkpt lat="38.18259272" lon="15.64609278"><ele>6.888</ele><time>2026-10-23T15:49:04.333Z</time><speed>0.000</speed><sat>10</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>11.520</ele><time>2026-10-23T15:49:05.333Z</time><speed>0.000</speed><sat>20</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>9.956</ele><time>2026-10-23T15:49:06.333Z</time><speed>0.000</speed><sat>18</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>13.154</ele><time>2026-10-23T15:49:08Z</time><speed>0.000</speed><sat>23</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>16.097</ele><time>2026-10-23T15:49:09Z</time><speed>0.000</speed><sat>22</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>16.926</ele><time>2026-10-23T15:49:10Z</time><speed>0.000</speed><sat>20</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>17.492</ele><time>2026-10-23T15:49:11Z</time><speed>0.000</speed><sat>17</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>18.172</ele><time>2026-10-23T15:49:12Z</time><speed>0.000</speed><sat>13</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>18.304</ele><time>2026-10-23T15:49:13Z</time><speed>0.000</speed><sat>6</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>18.537</ele><time>2026-10-23T15:49:14Z</time><speed>0.000</speed><sat>6</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>18.600</ele><time>2026-10-23T15:49:15Z</time><speed>0.000</speed><sat>7</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>17.844</ele><time>2026-10-23T15:49:16Z</time><speed>0.000</speed><sat>5</sat></trkpt>
+  <trkpt lat="38.18261065" lon="15.64607585"><ele>18.050</ele><time>2026-10-23T15:49:17Z</time><speed>0.000</speed><sat>6</sat></trkpt>
+  <trkpt lat="38.18264178" lon="15.64611146"><ele>18.044</ele><time>2026-10-23T15:49:18Z</time><speed>0.000</speed><sat>6</sat></trkpt>
+  <trkpt lat="38.18264178" lon="15.64611146"><ele>18.079</ele><time>2026-10-23T15:49:19Z</time><speed>0.000</speed><sat>6</sat></trkpt>
+ </trkseg>
+</trk>
+
+</gpx>
+ 

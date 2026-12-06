@@ -1,0 +1,104 @@
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 188777542, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+getMaxAllocHeap: 114676 bytes
+DHT22 inizializzato
+DHT22: tentativo 1 senza frame valido (t=nan h=nan)
+DHT22: tentativo 2 senza frame valido (t=nan h=nan)
+DHT22: tentativo 3 senza frame valido (t=nan h=nan)
+DHT22: tentativo 4 senza frame valido (t=nan h=nan)
+DHT22: tentativo 5 senza frame valido (t=nan h=nan)
+LoRa Mesh Node 2
+Starting LoRa initialization...
+RF95 init succeeded
+Mesh manager init succeeded
+RF95 & Mesh ready
+CFG,freq_MHz=868.0,SF=7,BW=125kHz,CR=4/5,tx_dBm_req=-1,RFO=1,CAD_ms=500,retries=3,ack_timeout_ms=200-400(default RadioHead),period_ms=16000,upd=1,sensor=DHT22,singlehop=1,multihop=1,node=2
+FORMAT,TX=ms,ciclo,rotta_inizio,sonda,sonda_retx,esito,errore,retx,durata_ms,len,rssi,snr|UPD=ms,dest,errore,retx,durata_ms|RX=ms,from,len,rssi,snr
+COMANDI: period N | retries N | upd on|off | status
+FreeHeap after setup : 345524
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"2":[25.0,50.0],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,31659,1,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,35803,3,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"2":[25.0,50.0],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,47595,2,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,51738,3,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"2":[25.0,50.0],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,64380,3,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,68523,3,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"2":[25.0,50.0],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,81884,4,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,86027,3,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3
+
+DHT22: frame non valido (t=nan h=nan), uso ultimo valore valido
+DHT22 -> [{"2":[25.0,50.0],"route":0}]
+No route found to node 1 from node 2
+Route verso nodo 1 assente: invio sonda per farla riscoprire
+TX,99082,5,0,2,0,N,0,0,0,29,0,0
+[RX] Listening...
+UPD,103225,3,2,0,4044
+MH - Error in sending! Cause: no route
+Updating routing table...
+Checkpoint - route is null for node: 1
+Checkpoint - route is null for node: 2
+Checkpoint - route is null for node: 3

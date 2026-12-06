@@ -1,0 +1,17 @@
+timestamp_utc,evento,dettaglio
+2026-10-06T08:04:28.886607+00:00,avvio,tentativo di connessione a test.mosquitto.org:1883
+2026-10-06T08:04:29.307112+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T08:04:30.485676+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T08:04:32.729368+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T08:04:36.935510+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T08:04:45.254994+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T08:05:00.460711+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T08:05:15.822369+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T08:05:31.264436+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T08:05:46.528478+00:00,connesso,test.mosquitto.org:1883
+2026-10-06T09:14:31.384127+00:00,stop_utente,
+2026-10-06T11:07:39.615314+00:00,avvio,tentativo di connessione a test.mosquitto.org:1883
+2026-10-06T11:07:40.093168+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T11:07:41.305211+00:00,disconnesso,"rc=7 (0 = richiesta dal client, altro = caduta)"
+2026-10-06T11:07:43.503400+00:00,connesso,test.mosquitto.org:1883
+2026-10-06T11:38:16.738170+00:00,stop_utente,

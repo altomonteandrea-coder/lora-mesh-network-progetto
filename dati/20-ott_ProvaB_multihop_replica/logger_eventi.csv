@@ -1,0 +1,4 @@
+timestamp_utc,evento,dettaglio
+2026-10-20T07:39:30.801977+00:00,avvio,tentativo di connessione a test.mosquitto.org:1883
+2026-10-20T07:39:31.242538+00:00,connesso,test.mosquitto.org:1883
+2026-10-20T08:28:22.633772+00:00,stop_utente,
